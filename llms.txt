@@ -1,0 +1,53 @@
+# The Fog: how stage fog and haze work - fog machines, hazers, low fog, dry ice, CO2, health and fire alarms
+
+> An independent, cited field guide to stage fog and haze: why a light beam needs something in the air, how fog machines, hazers and low foggers work, what is in the fluid, what studies and standards say about breathing it, why it sets off smoke detectors, and its life on stage, in clubs, on film and in art.
+
+Independent cited field guide, 21,719 words, 218 sources, updated December 2026. Independent. Not affiliated with any maker, venue, union or agency. General information, not medical, legal or safety advice. General information, not legal advice.
+
+## Sections
+- [What fog and haze are](https://fog.cold.fyi/basics/): Stage fog and haze are clouds of tiny liquid droplets, almost never real smoke, made on purpose so light has something to bounce off. Fog is thick and meant to be seen; haze is thin, even and meant to disappear, leaving only the beams. Low fog is the same idea chilled until it sinks, and the cold cloud from dry ice or liquid nitrogen is water vapor condensed by a cryogen.
+- [From smoke pots to hazers](https://fog.cold.fyi/history/): For most of theater history, smoke on stage meant burning something - black powder, resin, chemical salts - and steam meant a boiler. Dry ice arrived after it went commercial in 1925, purpose-built glycol fog machines in the 1970s, and the hazers whose descendants are still sold today in the mid-1990s, as moving lights and DMX control spread through the industry.
+- [How fog machines and hazers work](https://fog.cold.fyi/machines/): A fog machine pumps a water-and-glycol fluid onto a hot metal block, where it flashes into a dense white cloud, and pauses whenever the block cools too far to keep up. A hazer makes a much finer mist that hangs far longer. Some heat their fluid, some push oil or water-based fluid through a nozzle with compressed air or CO2, a few use ultrasonic vibration, and a fan spreads the result through the room. Almost every modern machine takes DMX, the same data signal that runs the lights, so a lighting desk can cue it. The makers' maintenance advice comes down to keeping the hot block clear, using only the fluid the machine was built for and never letting it run dry.
+- [Low fog, dry ice and CO2](https://fog.cold.fyi/low/): Low fog is ordinary fog made colder than the air around it, so it pours across the floor instead of rising. The cold comes from dry ice in hot water, from liquid CO2 or liquid nitrogen, from a refrigeration unit, or, in newer machines, from ultrasonic misting. CO2 jets and handheld cryo guns are a different trick: a blast of liquid CO2 that freezes the moisture in the air into a white plume for a few seconds. All of them put cold, heavy gas into a room, and regulators and gas-industry bodies warn about oxygen displacement in low spots like orchestra pits, poor ventilation and cold burns.
+- [Is fog safe? What the studies and standards say](https://fog.cold.fyi/health/): Studies found no evidence that fog at Broadway levels caused occupational asthma, but tied heavy or peak exposure to airway irritation, and one British Columbia study tied working nearest the machine to lower lung function. Actors' Equity sets exposure limits of 40 milligrams per cubic meter of air (mg per cubic meter) for glycol, 25 for mineral oil and 50 for glycerol. What can kill outright is the gas behind low fog: carbon dioxide and nitrogen, which push oxygen out of low spaces.
+- [Fog and fire alarms](https://fog.cold.fyi/alarms/): Smoke detectors react to particles in the air, sensing them through a drop in current or through scattered light, and haze puts particles in the air on purpose. Any venue that uses effects has to square them with its fire alarm, and fire codes treat that as a regulated job: permits, a fire watch while any part of the system is affected, and only authorized people acting under the local fire authority's procedure.
+- [Fog on stage, at concerts and in clubs](https://fog.cold.fyi/stage/): Light is invisible until something in the air catches it, so designers put haze in the room to turn beams, lasers and projection into shapes an audience can see. Theaters use it to fill and frame the stage, rock tours took to dry ice in the early 1970s, and clubs use fog to make a dancefloor dark and private. It has limits. Wind steals it outdoors, actors' unions cap how much of it performers breathe, and some people think it has become a habit.
+- [Fog in film and TV](https://fog.cold.fyi/screen/): On a set, haze is called atmosphere, and cinematographers use it to show beams, lift shadows and push backgrounds away the way distance does outdoors. The look runs from Blade Runner's smoky shafts in 1982 to Roger Deakins's stages full of mist, and from dry ice in early TV studios to the liquid nitrogen that froze the "Thriller" set. Industry safety bulletins govern its use, and some of the fog on screen is now added later on a computer.
+- [Fog as art and attraction](https://fog.cold.fyi/art/): In 1970 Fujiko Nakaya wrapped a pavilion at the Osaka World Expo in a cloud made of nothing but water, a piece one museum calls the world's first natural fog sculpture. Since then fog has been a sculpture, a building, a walk-through projection screen and a fixture of haunted attractions, where the fire marshal has a say in how much of it fills a maze.
+- [What comes next](https://fog.cold.fyi/next/): Makers now sell water-based and sugar-based fluids they pitch as low-residue, machines that report their own fluid levels over a network, and calibration tables that let a small particulate sensor put a number on the haze in a room. Around them sit school health guidance that asks for fewer chemicals, a carbon dioxide supply that has broken down more than once since 2018, and fog standards that are being reaffirmed rather than rewritten.
+
+## Tools and data
+- Fog machines, hazers, low foggers and CO2 jets: the kinds and well-known models: https://fog.cold.fyi/gear/ (data https://fog.cold.fyi/gear.json)
+- Fog and haze fluids: what they are made of: https://fog.cold.fyi/fluids/ (data https://fog.cold.fyi/fluids.json)
+- Fog and haze rules: standards, codes and official guidance: https://fog.cold.fyi/rules/ (data https://fog.cold.fyi/rules.json)
+- Famous fog: moments in shows, concerts, clubs, films and art: https://fog.cold.fyi/scenes/ (data https://fog.cold.fyi/scenes.json)
+- https://fog.cold.fyi/sections.json, https://fog.cold.fyi/sources.json, https://fog.cold.fyi/timeline.json
+- Everything on one page: https://fog.cold.fyi/all/
+
+## Sister guides
+- https://alarm.cold.fyi/ - The Alarm: how cities raise the alarm
+- https://rider.cold.fyi/ - The Rider: what's really in an artist rider
+- https://screen.cold.fyi/ - The Screen: how screens and show visuals work
+- https://tape.cold.fyi/ - The Tape: how magnetic tape works
+- https://neon.cold.fyi/ - The Neon: how signs light up the world
+- https://merch.cold.fyi/ - The Merch: the band t-shirt economy
+- https://split.cold.fyi/ - The Split: how a song gets paid
+- https://flyer.cold.fyi/ - The Flyer: gig posters and party flyers
+- https://stack.cold.fyi/ - The Stack: how sound systems work
+- https://run.cold.fyi/ - The Run: how touring works
+- https://exit.cold.fyi/ - The Exit: the American highway exit and the strip mall
+- https://finale.cold.fyi/ - The Finale: how fireworks work
+- https://beam.cold.fyi/ - The Beam: how lasers work
+- https://noise.cold.fyi/ - The Noise: every sound in a city
+- https://wristband.cold.fyi/ - The Wristband: how music festivals work
+- https://showfile.cold.fyi/ - The Show File: how a dance music show is made
+- https://flip.cold.fyi/ - The Flip: how sampling works
+- https://groove.cold.fyi/ - The Groove: how a vinyl record is made
+- https://radiowheel.cold.fyi/ - The Radio Wheel: every GTA radio station, song and talk show
+- https://polo.cold.fyi/ - Polo: how Coachella works
+- https://lastcall.cold.fyi/ - Last Call: how nightlife works
+- https://tickets.cold.fyi/ - The Ticket: how a concert ticket gets from artist to fan
+- https://airwaves.cold.fyi/ - The Airwaves: every radio signal over a city
+- https://streetcode.cold.fyi/ - Street Code: every mark on the street
+- https://works.cold.fyi/ - How a City Works: the systems under every street
+- https://penamnesty.cold.fyi/ - The Pens Went Away: pharma swag

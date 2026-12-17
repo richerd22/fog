@@ -1,0 +1,110 @@
+[
+ {
+  "term": "Fog",
+  "definition": "A mixture of liquid droplets in the air that reduces visibility and reflects light; on stage, a dense cloud meant to be seen.",
+  "section": "basics",
+  "source_url": "https://www.ontario.ca/document/safety-guidelines-live-performance-industry/fog-and-haze-effects"
+ },
+ {
+  "term": "Haze",
+  "definition": "Very fine, widely dispersed solid or liquid particles that give the air a milky look; used to reveal light beams without being noticed.",
+  "section": "basics",
+  "source_url": "https://www.ontario.ca/document/safety-guidelines-live-performance-industry/fog-and-haze-effects"
+ },
+ {
+  "term": "Smoke",
+  "definition": "In safety guidance, small solid particles produced by burning; on stage, often a loose name for fog.",
+  "section": "basics",
+  "source_url": "https://www.ontario.ca/document/safety-guidelines-live-performance-industry/fog-and-haze-effects"
+ },
+ {
+  "term": "Low fog",
+  "definition": "Fog made denser than the surrounding air, usually by chilling, so it hugs the floor.",
+  "section": "basics",
+  "source_url": "https://www.av.technology/?p=80778"
+ },
+ {
+  "term": "Dry ice fog",
+  "definition": "Fog made by immersing solid carbon dioxide in water or steam, producing a cloud heavier than air.",
+  "section": "basics",
+  "source_url": "https://www.hse.gov.uk/PUBNS/etis3.pdf"
+ },
+ {
+  "term": "Cryogen",
+  "definition": "A substance used to make low temperatures, such as dry ice, liquid carbon dioxide or liquid nitrogen.",
+  "section": "basics",
+  "source_url": "https://www.ontario.ca/document/safety-guidelines-live-performance-industry/fog-and-haze-effects"
+ },
+ {
+  "term": "Tyndall effect",
+  "definition": "Scattering of light by particles in a colloid, which makes a beam visible along its path; named for the 19th-century physicist John Tyndall.",
+  "section": "basics",
+  "source_url": "https://www.chm.bris.ac.uk/webprojects2002/pdavies/Tyndall.html"
+ },
+ {
+  "term": "Mie scattering",
+  "definition": "Scattering by particles larger than the wavelength of light, such as haze and cloud droplets; it depends only weakly on color, so clouds look white.",
+  "section": "basics",
+  "source_url": "https://acd-ext.gsfc.nasa.gov/anonftp/acd/daac_ozone/Lecture4/Text/Lecture_4/raymie.html"
+ },
+ {
+  "term": "Rayleigh scattering",
+  "definition": "Scattering by particles much smaller than the wavelength, such as air molecules; it favors blue light and makes the sky blue.",
+  "section": "basics",
+  "source_url": "https://acd-ext.gsfc.nasa.gov/anonftp/acd/daac_ozone/Lecture4/Text/Lecture_4/raymie.html"
+ },
+ {
+  "term": "Hazer",
+  "definition": "A machine that produces a thin haze of refined mineral oil, glycol or another fluid.",
+  "section": "basics",
+  "source_url": "https://webstore.ansi.org/preview-pages/ESTA/preview_Introduction+to+Modern+Atmospheric+Effects.pdf"
+ },
+ {
+  "term": "Cracker",
+  "definition": "An oil-based hazer that atomizes mineral oil mechanically, in the simplest designs by bubbling high-pressure air through it.",
+  "section": "basics",
+  "source_url": "https://www.av.technology/?p=80778"
+ },
+ {
+  "term": "Heat exchanger",
+  "definition": "The thermostat-controlled metal block in a fog machine where fluid vaporizes on contact.",
+  "section": "basics",
+  "source_url": "https://spectrum.rosco.com/how-a-fog-machine-works"
+ },
+ {
+  "term": "Flashing",
+  "definition": "The rapid expansion of fluid as it vaporizes in a fog machine's heat exchanger before mixing with room air.",
+  "section": "basics",
+  "source_url": "https://spectrum.rosco.com/how-a-fog-machine-works"
+ },
+ {
+  "term": "Pea souper",
+  "definition": "Traditional low fog made by dropping dry ice into boiling water; also the name of Le Maitre's dry ice machine.",
+  "section": "history",
+  "source_url": "https://www.av.technology/?p=80778"
+ },
+ {
+  "term": "Squib",
+  "definition": "An early stage firework of sulfurous brimstone, coal and saltpeter, lit for thunder in productions including Macbeth.",
+  "section": "history",
+  "source_url": "https://folger.edu/blogs/collation/this-post-stinks"
+ },
+ {
+  "term": "Lycopodium",
+  "definition": "Dried clubmoss spores used on stage for lightning, flashes and torches, first at the Paris Opera in 1765.",
+  "section": "history",
+  "source_url": "https://folger.edu/blogs/collation/this-post-stinks"
+ },
+ {
+  "term": "Sal ammoniac",
+  "definition": "Ammonium chloride, once heated in electric cones to make stage smoke.",
+  "section": "history",
+  "source_url": "https://webstore.ansi.org/preview-pages/ESTA/preview_Introduction+to+Modern+Atmospheric+Effects.pdf"
+ },
+ {
+  "term": "DMX512",
+  "definition": "The lighting control protocol conceived at the 1986 USITT Conference in Oakland, California, now used to cue fog machines and hazers.",
+  "section": "history",
+  "source_url": "https://www.usitt.org/news/40-years-of-dmx512"
+ }
+]

@@ -1,0 +1,42 @@
+[
+ {
+  "q": "What is the difference between fog and haze?",
+  "a": "Fog is a dense cloud of liquid droplets meant to be seen; haze is a thin, even atmosphere meant to go unnoticed while it makes light beams visible. Fog thins out faster and takes more fluid to keep up.",
+  "section": "basics"
+ },
+ {
+  "q": "Is stage smoke real smoke?",
+  "a": "Almost never. Modern effects are fogs of tiny liquid droplets, usually water with glycol, glycerin or mineral oil, and safety guidelines bar smoke made by burning things.",
+  "section": "basics"
+ },
+ {
+  "q": "Why can't you see a light beam without haze?",
+  "a": "You see only light that reaches your eye. In clean air nothing scatters the beam sideways toward you, so all you see is the spot where it lands.",
+  "section": "basics"
+ },
+ {
+  "q": "How long does haze stay in the air?",
+  "a": "Longer than fog, and oil-based haze outlasts water-based haze; glycerin fluids also tend to last longer. Makers advertise long hang times but publish no standard figure.",
+  "section": "basics"
+ },
+ {
+  "q": "What is a cracked-oil hazer?",
+  "a": "An oil-based hazer that breaks mineral oil into a fine mist mechanically, in the simplest designs by forcing air through the oil, instead of boiling fluid on a heater.",
+  "section": "basics"
+ },
+ {
+  "q": "Who invented the fog machine?",
+  "a": "No single inventor has a clean claim. Purpose-built glycol fog machines date to the 1970s, with Rosco, Le Maitre and others among the early makers.",
+  "section": "history"
+ },
+ {
+  "q": "How did old theaters make fog?",
+  "a": "With fire and water: black powder and squibs for smoke, chemical salts heated in cones, and steam from kettles and boilers, as at Bayreuth in 1876.",
+  "section": "history"
+ },
+ {
+  "q": "Why did a fog fluid win an Academy Award?",
+  "a": "Rosco says the Academy recognized it in 1984 for an improved non-toxic fluid for creating fog and smoke for motion picture production, an alternative to potentially hazardous petroleum-based fluids.",
+  "section": "history"
+ }
+]

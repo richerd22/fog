@@ -1,0 +1,130 @@
+[
+ {
+  "name": "Rosco Fog Fluid",
+  "maker": "Rosco",
+  "base": "glycol and water",
+  "use": "fog",
+  "notes": "SDS (June 2022) lists triethylene glycol, 1,3-butylene glycol, propylene glycol and deionized water; not classified as hazardous under OSHA 29 CFR 1910.1200 when used for its intended purposes.",
+  "source_url": "https://au.rosco.com/sites/default/files/content/resource/2023-08/Rosco_Fog_Fluid_SDS_063022_V1.pdf"
+ },
+ {
+  "name": "Rosco New Hazemaker Fluid",
+  "maker": "Rosco",
+  "base": "glycol and water",
+  "use": "haze",
+  "notes": "SDS (February 7, 2019) lists polyethylene glycol 200 and deionized water; chemical family 'aqueous glycol solution'; recommended use given as 'Fog fluid'.",
+  "source_url": "https://cn.rosco.com/sites/default/files/content/resource/2019-03/Rosco_Hazemaker_SDS.pdf"
+ },
+ {
+  "name": "Rosco Delta Haze Fluid",
+  "maker": "Rosco",
+  "base": "glycol and water",
+  "use": "haze",
+  "notes": "MSDS (April 1, 2015) lists water, triethylene glycol and propylene glycol; chemical family 'aqueous glycol solution'; recommended use given as 'Fog fluid'.",
+  "source_url": "https://www.rosco.com/sites/default/files/content/resource/2016-08/deltahaze.pdf"
+ },
+ {
+  "name": "MDG Neutral Fluid",
+  "maker": "MDG",
+  "base": "mineral oil",
+  "use": "fog and haze",
+  "notes": "Maker calls it a highly refined and filtered white mineral oil-base fog and haze fluid, for theONE, ATMe, ATMOSPHERE and other MDG units.",
+  "source_url": "https://www.mdgfog.com/en/mdg-neutral-fluid"
+ },
+ {
+  "name": "MDG Low Fog Fluid",
+  "maker": "MDG",
+  "base": "glycol and water",
+  "use": "fog",
+  "notes": "Maker describes a glycol-water base fog fluid for ICE FOG Compack, ICE FOG Q, IFQ and IFC ADV, Mini Max and Mega Max.",
+  "source_url": "https://www.mdgfog.com/en/fluids"
+ },
+ {
+  "name": "MDG Dense Fog Fluid",
+  "maker": "MDG",
+  "base": "glycol and water",
+  "use": "fog",
+  "notes": "Maker describes a glycol-water base fog fluid for Mini Max and Mega Max.",
+  "source_url": "https://www.mdgfog.com/en/fluids"
+ },
+ {
+  "name": "MDG WB2 Fog Fluid",
+  "maker": "MDG",
+  "base": "glycol and water",
+  "use": "fog",
+  "notes": "Maker describes a glycol-water base fog fluid for M3 and M5 ADV, Mini Max and Mega Max.",
+  "source_url": "https://www.mdgfog.com/en/fluids"
+ },
+ {
+  "name": "PureHaze Fluid",
+  "maker": "Le Maitre",
+  "base": "sugar and water",
+  "use": "haze",
+  "notes": "Maker says it is sugar and water-based with 90% active ingredient, a concentrated sugar-based solution.",
+  "source_url": "https://lemaitreltd.com/products/smoke-fog-haze/smoke-fog-haze-fluids/purehaze-fluid"
+ },
+ {
+  "name": "Standard Smoke/Fog Fluid",
+  "maker": "Le Maitre",
+  "base": "water-based",
+  "use": "fog",
+  "notes": "Maker says water-based; for G300 SMART, G300 and GForce 1, 2 and 3; ingredients not listed on the product page.",
+  "source_url": "https://lemaitreltd.com/products/smoke-fog-haze/smoke-fog-haze-fluids/standard-smoke-fog-fluid"
+ },
+ {
+  "name": "Low Smoke Fluid",
+  "maker": "Le Maitre",
+  "base": "water-based",
+  "use": "low fog",
+  "notes": "Maker says water-based; forms a bond with liquid CO2 in a chiller (Freezefog Pro, LSG, LSX/CO2) to make dry, low-lying fog; ingredients not listed on the product page.",
+  "source_url": "https://lemaitreltd.com/products/smoke-fog-haze/smoke-fog-haze-fluids/low-smoke-fluid/"
+ },
+ {
+  "name": "Maxi Fog Fluid",
+  "maker": "Ultratec",
+  "base": "glycol",
+  "use": "fog",
+  "notes": "SDS (July 2015) lists triethylene glycol 15-40% and dipropylene glycol 10-30%; exact percentages withheld as a trade secret; recommended use theatrical fog; not classified as hazardous.",
+  "source_url": "https://www.fullcompass.com/common/files/34690-MAXIFOGFLUIDDataSheet.pdf"
+ },
+ {
+  "name": "Diffusion Fluid",
+  "maker": "Reel Efx",
+  "base": "refined oil",
+  "use": "fog",
+  "notes": "SDS (version 1.5, 2017) describes a highly refined oil-based fluid, CAS 8042-47-5, used as a blending base in applications including theatrical fog; not classified as dangerous under EC/GHS criteria.",
+  "source_url": "https://goknight.com/content/documentation/11-df50-diff-fluid-2017.pdf"
+ },
+ {
+  "name": "Oil-Less Diffusion Fluid",
+  "maker": "Reel Efx",
+  "base": "glycol",
+  "use": "fog",
+  "notes": "SDS (version 1.5, 2017) lists 100% triethylene glycol, used to generate theatrical fog.",
+  "source_url": "https://goknight.com/content/documentation/12-df50-oil-less-2017.pdf"
+ },
+ {
+  "name": "HZL Water Base Haze Liquid",
+  "maker": "Antari (via Elation)",
+  "base": "water-based",
+  "use": "haze",
+  "notes": "Distributor page calls it a water-based hazer liquid for Antari HZ-series compressor hazers only; marked discontinued; ingredients not listed on the page.",
+  "source_url": "https://www.elationlighting.com/hzl-water-base-haze-liquid"
+ },
+ {
+  "name": "Neutronic Haze Fluid",
+  "maker": "Froggy's Fog",
+  "base": "water-based",
+  "use": "haze",
+  "notes": "Maker cites pharmaceutical grade chemicals and lab-grade UV-filtered deionized water; no active ingredient named on the page.",
+  "source_url": "https://www.froggysfog.com/neutronic-haze-fluid-water-based-haze-fluid.html"
+ },
+ {
+  "name": "High Performance Haze Fluid (HFG)",
+  "maker": "Chauvet",
+  "base": "not listed",
+  "use": "haze",
+  "notes": "SDS (prepared August 2015, updated July 2019) lists no hazardous ingredients and gives no composition; not considered hazardous according to regulatory guidelines.",
+  "source_url": "https://www.montgomeryschoolsmd.org/siteassets/district/departments/facilities/safety/sds---chauvet-high-performance-haze-fluid.pdf"
+ }
+]

@@ -1,0 +1,47 @@
+[
+ {
+  "q": "Why does a fog machine keep stopping?",
+  "a": "The pump runs only while the heat exchanger, the hot block inside, is hot enough. Cold fluid cools the block, so the machine stops or slows the pump until it recovers.",
+  "section": "machines"
+ },
+ {
+  "q": "What is the difference between a fogger and a hazer?",
+  "a": "A fogger makes a dense cloud by flashing fluid on a hot block. A hazer makes a much finer, longer-hanging mist meant to show light beams, sometimes using compressed air or CO2 instead of heat.",
+  "section": "machines"
+ },
+ {
+  "q": "Is there a standard output rating for fog machines?",
+  "a": "No. Rosco says there is no standard for fog machine output and rates its machines by how much fluid they use; other makers publish air-volume figures in units that do not line up.",
+  "section": "machines"
+ },
+ {
+  "q": "Can you control a hazer from a lighting desk?",
+  "a": "Yes. Most professional units take DMX512, the data signal that runs the lights, usually on two or three channels for output and fan. Some add RDM, which lets the desk find and address them remotely.",
+  "section": "machines"
+ },
+ {
+  "q": "Why does low fog stay on the floor?",
+  "a": "It is chilled below room temperature, and when dry ice is used the carrying gas is carbon dioxide, about 1.5 times as heavy as air.",
+  "section": "low"
+ },
+ {
+  "q": "Is dry ice fog safe to breathe?",
+  "a": "It can be dangerous. Regulators warn that carbon dioxide or nitrogen from low fog can pool in pits and low areas and push out oxygen, and they call for ventilation and oxygen monitoring.",
+  "section": "low"
+ },
+ {
+  "q": "How long does dry ice fog last?",
+  "a": "Not long. Rosco has written that even a 50-pound block of dry ice in water does not sustain a low-lying effect for more than 15 minutes, and the fog rises as it warms.",
+  "section": "low"
+ },
+ {
+  "q": "What is a CO2 jet?",
+  "a": "A valve and nozzle fed from a siphon tank that fires liquid CO2, freezing moisture in the air into a white plume that clears in seconds.",
+  "section": "low"
+ },
+ {
+  "q": "Can you make low fog without dry ice?",
+  "a": "Yes. Makers use liquid CO2 chillers, refrigeration units, and ultrasonic misters running water and fog fluid.",
+  "section": "low"
+ }
+]

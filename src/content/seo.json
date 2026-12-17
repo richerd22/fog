@@ -1,0 +1,80 @@
+{
+ "title": "The Fog: how stage fog and haze work - fog machines, hazers, low fog, dry ice, CO2, health and fire alarms",
+ "description": "An independent, cited field guide to stage fog and haze: why a light beam needs something in the air, how fog machines, hazers and low foggers work, what is in the fluid, what studies and standards say about breathing it, why it sets off smoke detectors, and its life on stage, in clubs, on film and in art.",
+ "paths": [
+  {
+   "who": "Running the lights",
+   "title": "The haze",
+   "blurb": "Why beams need haze, how the machines work and what the fluid is.",
+   "slugs": [
+    "basics",
+    "machines",
+    "stage"
+   ]
+  },
+  {
+   "who": "Keeping the room safe",
+   "title": "The fine print",
+   "blurb": "What the studies say, the rules, and why detectors go off.",
+   "slugs": [
+    "health",
+    "alarms",
+    "low"
+   ]
+  },
+  {
+   "who": "Shooting a scene",
+   "title": "The atmosphere",
+   "blurb": "Smoke on set, dry ice on TV and fog as art.",
+   "slugs": [
+    "screen",
+    "art",
+    "history"
+   ]
+  },
+  {
+   "who": "Here for the stories",
+   "title": "The cloud",
+   "blurb": "Smoke pots, rock tours, a building made of water and what comes next.",
+   "slugs": [
+    "history",
+    "stage",
+    "next"
+   ]
+  }
+ ],
+ "faq": [
+  {
+   "q": "What is the difference between fog and haze?",
+   "a": "Fog is a thick white cloud you can see on its own. Haze is a much finer mist that hangs in the air for longer and is meant to be nearly invisible, so it shows the light beams passing through it rather than itself."
+  },
+  {
+   "q": "Why do concerts use haze?",
+   "a": "Light is invisible until something in the air catches it. Haze gives beams, lasers and projection something to hit, so the audience sees the shapes of the light."
+  },
+  {
+   "q": "What is fog fluid made of?",
+   "a": "Most fog fluids are water mixed with glycols or glycerin; some hazers use highly refined mineral oil, and some newer fluids are water-based. Each maker's safety data sheet lists what is in its fluid."
+  },
+  {
+   "q": "How does low fog stay on the floor?",
+   "a": "Low fog is fog made colder than the air around it, so it sinks and pours across the floor until it warms and rises. The cold comes from dry ice, liquid CO2 or nitrogen, or a chiller."
+  },
+  {
+   "q": "Is stage fog safe to breathe?",
+   "a": "The large study commissioned by Actors' Equity and The Broadway League led to exposure limits for glycol and mineral oil in the air, and standards like ANSI E1.5 cover what goes into fluids. Dry ice, CO2 and nitrogen bring a separate risk of displacing oxygen. This is general information, not medical advice."
+  },
+  {
+   "q": "Why does haze set off smoke alarms?",
+   "a": "Smoke detectors sense particles in the air, and haze is particles in the air. Venues that use effects work under their local fire authority's rules, which can involve permits and a fire watch."
+  },
+  {
+   "q": "What is DMX?",
+   "a": "DMX512 is the data signal that runs stage lighting, and most modern fog machines and hazers can be controlled with it. It was conceived at the 1986 USITT conference."
+  },
+  {
+   "q": "Who made the first fog sculpture?",
+   "a": "Fujiko Nakaya wrapped the Pepsi Pavilion at Osaka's 1970 World Expo in a cloud of pure water, which Haus der Kunst calls the world's first natural fog sculpture."
+  }
+ ]
+}

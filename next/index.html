@@ -1,0 +1,416 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>What comes next | The Fog</title><meta name="description" content="Makers now sell water-based and sugar-based fluids they pitch as low-residue, machines that report their own fluid levels over a network, and calibration tables that let a small particulate sensor put a number on the haze in a room. Around them sit school health guidance that asks for fewer chemical"><link rel="canonical" href="https://fog.cold.fyi/next/"><meta name="robots" content="index, follow, max-image-preview:large">
+<meta name="theme-color" content="#0b0c10"><meta property="og:type" content="article"><meta property="og:site_name" content="cold.fyi">
+<meta property="og:title" content="What comes next | The Fog"><meta property="og:description" content="Makers now sell water-based and sugar-based fluids they pitch as low-residue, machines that report their own fluid levels over a network, and calibration tables that let a small particulate sensor put a number on the haze in a room. Around them sit school health guidance that asks for fewer chemical"><meta property="og:url" content="https://fog.cold.fyi/next/">
+<meta property="og:image" content="https://fog.cold.fyi/og.png"><meta property="og:image:width" content="1200"><meta property="og:image:height" content="630"><meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="/favicon.svg" type="image/svg+xml"><link rel="apple-touch-icon" href="/apple-touch-icon.png"><link rel="alternate" type="text/plain" href="/llms.txt" title="llms.txt">
+<link rel="preload" href="/fonts/anton-latin-400-normal.woff2" as="font" type="font/woff2" crossorigin><link rel="preload" href="/fonts/source-serif-4-latin-400-normal.woff2" as="font" type="font/woff2" crossorigin>
+<script>try{var t=localStorage.getItem('fog-theme');if(t)document.documentElement.dataset.theme=t}catch(e){}</script>
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "Article", "headline": "What comes next", "description": "Makers now sell water-based and sugar-based fluids they pitch as low-residue, machines that report their own fluid levels over a network, and calibration tables that let a small particulate sensor put a number on the haze in a room. Around them sit school health guidance that asks for fewer chemical", "url": "https://fog.cold.fyi/next/", "inLanguage": "en", "datePublished": "2026-12-16", "dateModified": "2026-12-17", "image": "https://fog.cold.fyi/og.png", "author": {"@type": "Organization", "name": "Third Polar Arch", "url": "https://thirdpolararch.com"}, "publisher": {"@type": "Organization", "name": "Third Polar Arch", "url": "https://thirdpolararch.com"}, "isPartOf": {"@type": "CreativeWork", "name": "The Fog: how stage fog and haze work", "url": "https://fog.cold.fyi/"}}</script><script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "The Fog", "item": "https://fog.cold.fyi/"}, {"@type": "ListItem", "position": 2, "name": "What comes next", "item": "https://fog.cold.fyi/next/"}]}</script><script type="application/ld+json">{"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "What does water-based fog fluid mean?", "acceptedAnswer": {"@type": "Answer", "text": "On maker pages and safety data sheets it usually means glycols or sugar dissolved in water, not plain water. The safety data sheet lists what is actually in it."}}, {"@type": "Question", "name": "Can fog machines be controlled from a phone?", "acceptedAnswer": {"@type": "Answer", "text": "Some can. Le Maitre's G300-SMART, shown in 2015, can be configured from a phone or tablet, monitored over the internet and reports when fluid is low or out."}}, {"@type": "Question", "name": "Are fog machine standards changing?", "acceptedAnswer": {"@type": "Answer", "text": "ANSI E1.5 and E1.29 went to public review for reaffirmation in late 2023, and ESTA's fog group lists no new fog projects in development."}}]}</script><style>@font-face{font-family:'Anton';font-style:normal;font-weight:400;font-display:swap;src:url(/fonts/anton-latin-400-normal.woff2) format('woff2')}@font-face{font-family:'IBM Plex Mono';font-style:normal;font-weight:600;font-display:swap;src:url(/fonts/ibm-plex-mono-latin-600-normal.woff2) format('woff2')}/* The Fog: a dark stage, one fixture, a gel and the air between. Condensed poster type, haze-gray light. The hub's instrument is a beam that only shows when there is haze. */
+:root{
+  color-scheme:light;
+  --bg:#eceef1; --paper:#f7f8fa; --paper2:#dde1e6; --ink:#101318; --muted:#525b66; --line:rgba(16,19,24,.15); --beam:#b4650a; --beam-ink:#ffffff; --red:#b4650a; --blue:#5b4bd6; --link:#8f4d00; --hl:#ffe4b8; --glow:rgba(0,0,0,0); --case:#0b0c10; --case2:#15171d; --etch:#c4cad2;
+  --f-display:"Anton","Impact","Arial Narrow",sans-serif; --f-body:"Source Serif 4","Iowan Old Style",Georgia,serif;
+  --f-mono:"IBM Plex Mono",ui-monospace,Menlo,monospace;
+  --measure:66ch;
+}
+@media (prefers-color-scheme: dark){:root:not([data-theme="light"]){color-scheme:dark;
+  --bg:#0b0c10; --paper:#13151b; --paper2:#1c1f27; --ink:#eef1f5; --muted:#9aa3ad; --line:rgba(238,241,245,.13); --beam:#ffb547; --beam-ink:#1a1206; --red:#ffb547; --blue:#a99bff; --link:#ffc978; --hl:#3a2a10; --glow:rgba(0,0,0,0); --case:#060709; --case2:#0f1116; --etch:#b7bec7}}
+:root[data-theme="dark"]{color-scheme:dark;
+  --bg:#0b0c10; --paper:#13151b; --paper2:#1c1f27; --ink:#eef1f5; --muted:#9aa3ad; --line:rgba(238,241,245,.13); --beam:#ffb547; --beam-ink:#1a1206; --red:#ffb547; --blue:#a99bff; --link:#ffc978; --hl:#3a2a10; --glow:rgba(0,0,0,0); --case:#060709; --case2:#0f1116; --etch:#b7bec7}
+*{box-sizing:border-box}
+html{-webkit-text-size-adjust:100%}
+body{margin:0;background:var(--bg);color:var(--ink);font:400 1.14rem/1.62 var(--f-body)}
+a{color:var(--link);text-underline-offset:.18em;text-decoration-thickness:1px}
+a:hover{text-decoration-thickness:2px}
+:focus-visible{outline:2px solid var(--beam);outline-offset:2px;border-radius:3px}
+.skip{position:absolute;left:-999px}.skip:focus{left:1rem;top:1rem;background:var(--paper);padding:.5rem 1rem;z-index:9}
+.sr{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0)}
+.progress{position:fixed;top:0;left:0;height:2px;width:0;background:var(--beam);box-shadow:0 0 10px var(--glow);z-index:20}
+.mast{display:flex;justify-content:space-between;align-items:center;gap:1rem;padding:.8rem max(16px,env(safe-area-inset-right,0px)) .8rem max(16px,env(safe-area-inset-left,0px));
+  font:600 .74rem/1 var(--f-mono);letter-spacing:.1em;text-transform:uppercase;background:var(--case);color:#f0e9dc;border-bottom:1px solid color-mix(in srgb,var(--beam) 50%,transparent)}
+.mast a{color:#f0e9dc;text-decoration:none}.mast .sep{margin:0 .5rem;color:#6d655a}.mast .nm{color:var(--beam)}
+.theme-btn{font:600 .68rem/1 var(--f-mono);letter-spacing:.08em;text-transform:uppercase;background:transparent;color:#f0e9dc;border:1px solid rgba(230,235,238,.35);border-radius:3px;padding:.5rem .7rem;cursor:pointer}
+
+/* hero: the dome and the console */
+.hero{padding:clamp(1.5rem,5vw,3.6rem) max(16px,env(safe-area-inset-right,0px)) 2.4rem max(16px,env(safe-area-inset-left,0px));border-bottom:1px solid var(--line);overflow:hidden}
+.hero-in{max-width:78rem;margin:0 auto;display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:clamp(1.2rem,4vw,3.2rem);align-items:center}
+.kicker,.k{font:600 .7rem/1.3 var(--f-mono);letter-spacing:.18em;text-transform:uppercase;color:var(--muted);margin:0 0 .9rem}
+.title{font:400 clamp(3.6rem,13vw,8.6rem)/.88 var(--f-display);letter-spacing:.005em;text-transform:uppercase;margin:0 0 1.2rem}
+.title span{display:block;color:var(--beam);position:relative;width:max-content;max-width:100%}
+.title span::after{content:none}
+@keyframes fire{from{transform:scaleX(0)}to{transform:scaleX(1)}}
+.dek{font:italic 400 clamp(1.2rem,2.4vw,1.5rem)/1.38 var(--f-body);max-width:33rem;margin:0 0 1rem}
+.stats{font:400 .78rem/1.7 var(--f-mono);color:var(--muted)}.stats b{color:var(--ink);font-weight:600}
+.cta{display:flex;flex-wrap:wrap;gap:.5rem;margin-top:1.2rem}
+.cta a{font:600 .74rem/1 var(--f-mono);letter-spacing:.08em;text-transform:uppercase;text-decoration:none;color:var(--ink);border:1px solid var(--ink);border-radius:3px;padding:.85rem 1rem}
+.cta a.primary{background:var(--beam);border-color:var(--beam);color:var(--beam-ink)}
+.hz{max-width:34rem;width:100%;margin:0 auto;display:grid;gap:.8rem}
+#hzc{display:block;width:100%;height:auto;aspect-ratio:640/460;max-width:100%;background:#050608;border-radius:6px;box-shadow:0 0 0 1px rgba(255,255,255,.06),0 24px 50px rgba(0,0,0,.45);cursor:crosshair;touch-action:none}
+.hz-ctl{display:grid;grid-template-columns:auto 1fr 3.2rem;align-items:center;gap:.8rem}
+.hz-ctl label,.hz-ctl output{font:600 .74rem/1 var(--f-mono);letter-spacing:.14em;text-transform:uppercase;color:var(--muted)}
+.hz-ctl output{text-align:right;color:var(--ink)}
+#hz-r{width:100%;accent-color:var(--beam);min-height:2.4rem}
+
+/* contents: the cue list */
+.back{max-width:78rem;margin:2.5rem auto;padding:0 max(16px,env(safe-area-inset-right,0px)) 0 max(16px,env(safe-area-inset-left,0px))}
+.tracks{background:var(--case);color:var(--etch);border:1px solid rgba(230,235,238,.12);border-radius:8px;padding:clamp(1rem,2.6vw,1.6rem)}
+.tracks .sl{font:600 .66rem/1 var(--f-mono);letter-spacing:.18em;text-transform:uppercase;color:var(--beam);margin:0 0 .7rem}
+.tracks ol{list-style:none;margin:0;padding:0}
+.back .tracks ol{columns:22rem;column-gap:2.4rem}
+.tracks li{break-inside:avoid}
+.tracks li.part{padding:1rem 0 .5rem;font:600 .66rem/1 var(--f-mono);letter-spacing:.18em;text-transform:uppercase;color:var(--beam);border-top:1px solid color-mix(in srgb,var(--beam) 35%,transparent);margin-top:.4rem}
+.tracks li a{display:grid;grid-template-columns:2.3rem 1fr auto;gap:.6rem;align-items:baseline;padding:.45rem 0;border-bottom:1px solid rgba(230,235,238,.09);text-decoration:none;color:var(--etch)}
+.tracks .tn{font:600 .66rem/1 var(--f-mono);color:var(--beam)}
+.tracks .tt{font:400 1rem/1.25 var(--f-body);color:#f0e9dc}
+.tracks .td{font:400 .68rem/1 var(--f-mono);color:#6f7a86}
+.tracks li a:hover .tt{color:#fff}.tracks li a.on{background:var(--beam);border-radius:3px;padding-left:.5rem;padding-right:.5rem;border-color:transparent}
+.tracks li a.on .tt,.tracks li a.on .tn,.tracks li a.on .td{color:var(--beam-ink)}
+
+/* lede, paths */
+.col{max-width:var(--measure);margin:0 auto;padding:0 max(16px,env(safe-area-inset-right,0px)) 3rem max(16px,env(safe-area-inset-left,0px));min-width:0;overflow-wrap:anywhere}
+.lede{font-size:1.22rem;padding-top:2rem}.lede p:first-of-type::first-letter{font:400 3.2em/.85 var(--f-display);float:left;margin:.1em .14em 0 0;color:var(--beam)}
+.paths{max-width:78rem;margin:0 auto 3rem;padding:0 max(16px,env(safe-area-inset-right,0px)) 0 max(16px,env(safe-area-inset-left,0px))}
+.paths h2{font:400 1.6rem/1.05 var(--f-display);text-transform:uppercase}
+.pgrid{display:grid;grid-template-columns:repeat(auto-fit,minmax(14rem,1fr));gap:1rem}
+.path{background:var(--paper);border:1px solid var(--line);border-top:2px solid var(--beam);border-radius:6px;padding:1.1rem 1.2rem 1.2rem}
+.path b{font:400 1.2rem/1.15 var(--f-display);text-transform:uppercase;display:block;margin-bottom:.4rem}.path p{font-size:1rem;margin:.2rem 0 .6rem}
+.path a{font:600 .74rem/1.9 var(--f-mono);margin-right:.5rem}
+
+/* sections */
+.layout{display:grid;grid-template-columns:19rem minmax(0,1fr);gap:2rem;max-width:84rem;margin:0 auto;padding-top:1.4rem}
+.layout>.col{width:100%}.layout>.col.wide{max-width:66rem}.col.wide h1{max-width:22ch}
+.layout>.tracks{position:sticky;top:1rem;align-self:start;max-height:calc(100vh - 2rem);overflow:auto;margin-left:max(16px,env(safe-area-inset-left,0px));font-size:.95rem}
+.layout>.tracks .tt{font-size:.93rem}
+h1{font:400 clamp(1.7rem,4.2vw,2.8rem)/1.08 var(--f-display);text-transform:uppercase;letter-spacing:.01em;margin:.5rem 0 1.1rem;text-wrap:balance}
+article h3,.col h2{font:600 clamp(1.4rem,3vw,1.8rem)/1.2 var(--f-body);margin:2.4rem 0 .6rem;text-wrap:balance}
+article h3 .anchor,article h4 .anchor{margin-left:.35rem;color:var(--muted);text-decoration:none;opacity:0;font-size:.7em}
+article h3:hover .anchor{opacity:1}
+article h4{font:600 1.15rem/1.3 var(--f-body);margin:1.6rem 0 .3rem}
+.readmeta{font:400 .76rem/1.4 var(--f-mono);color:var(--muted);margin:0}.readmeta .tn{color:var(--beam);font-weight:600}
+p.short{background:var(--paper);border-left:2px solid var(--beam);padding:1rem 1.2rem;border-radius:0 6px 6px 0;font-size:1.12rem}
+.intoc{background:var(--paper);border:1px solid var(--line);border-radius:6px;padding:.9rem 1.1rem;margin:1rem 0}
+.intoc ol{margin:.2rem 0 0;padding-left:1.2rem;font-size:.98rem;columns:2;column-gap:2rem}.intoc li{break-inside:avoid}
+sup.fn{font:600 .6em/0 var(--f-mono);margin-left:.08em}sup.fn a{text-decoration:none;color:var(--beam)}
+sup.fn .fc{margin-right:.1em}
+article table{width:100%;border-collapse:collapse;font-size:.98rem;margin:1rem 0;display:block;overflow-x:auto}
+article th,article td{text-align:left;padding:.45rem .6rem;border-bottom:1px solid var(--line);vertical-align:top}
+article th{font:600 .7rem/1.3 var(--f-mono);letter-spacing:.08em;text-transform:uppercase;color:var(--muted)}
+blockquote{margin:1.4rem 0;padding:.2rem 0 .2rem 1.2rem;border-left:2px solid var(--blue);font-style:italic}
+.qa{margin:2.6rem 0;background:var(--paper);border-radius:6px;padding:1rem 1.3rem}.qa dt{font-weight:600;margin-top:.8rem}.qa dd{margin:.2rem 0 0}
+.fix{font:400 .8rem/1.4 var(--f-mono)}
+.pn{display:grid;grid-template-columns:1fr 1fr;gap:1rem;margin:2.4rem 0}
+nav.pn a{display:block;padding:1rem;border:1px solid var(--line);border-radius:6px;text-decoration:none;color:var(--ink);font:600 1.05rem/1.25 var(--f-body);background:var(--paper)}
+nav.pn a span{display:block;font:600 .68rem/1.4 var(--f-mono);letter-spacing:.1em;text-transform:uppercase;color:var(--muted)}nav.pn .nx{text-align:right}
+.refs{font-size:.93rem;border-top:1px solid var(--line);margin-top:2rem}.refs li{margin:.25rem 0;overflow-wrap:anywhere}
+.allsec{border-top:1px solid var(--beam);margin-top:3rem;padding-top:1rem}
+
+/* modules: always dark, like the room */
+.mod{background:var(--case);color:#f0e9dc;border:1px solid rgba(230,235,238,.12);border-radius:8px;padding:1.2rem clamp(1rem,3vw,1.6rem);margin:2rem 0;min-width:0;max-width:100%;border-top:1px solid var(--beam);
+  --ink:#f0e9dc;--muted:#a39a8c;--line:rgba(240,233,220,.13);--link:#ff4b2b;--paper:#161412;--beam:#ff4b2b;--beam-ink:#ffffff}
+.mod .kick{font:600 .66rem/1 var(--f-mono);letter-spacing:.18em;text-transform:uppercase;color:var(--beam);margin:0}
+.mod h3{font:400 1.3rem/1.15 var(--f-display);text-transform:uppercase;margin:.6rem 0 .5rem;color:#fff}
+.mod-head p{font-size:.98rem;color:#aab4be;margin:.2rem 0 1rem}
+.tools{display:flex;flex-wrap:wrap;gap:.5rem .8rem;align-items:center;margin:.4rem 0 .8rem}
+.tools input{font:400 1rem/1.2 var(--f-mono);padding:.6rem .7rem;border:1px solid var(--line);border-radius:4px;background:#020305;color:#f0e9dc;min-width:min(100%,20rem);flex:1}
+.chips{display:flex;flex-wrap:wrap;gap:.3rem}
+.chips button{font:600 .66rem/1 var(--f-mono);letter-spacing:.08em;text-transform:uppercase;padding:.5rem .65rem;border-radius:3px;border:1px solid var(--line);background:transparent;color:#f0e9dc;cursor:pointer}
+.chips button[aria-pressed="true"]{background:var(--beam);border-color:var(--beam);color:var(--beam-ink)}
+.cnt{font:600 .66rem/1 var(--f-mono);color:var(--beam)}
+.tbl{overflow-x:auto;max-width:100%}
+.dc{width:100%;border-collapse:collapse;font-size:.96rem;min-width:38rem}
+.dc th,.dc td{text-align:left;padding:.55rem .6rem;border-bottom:1px solid var(--line);vertical-align:top}
+.dc th{white-space:nowrap;font:600 .66rem/1.3 var(--f-mono);letter-spacing:.1em;text-transform:uppercase;color:#8d98a4}
+.dc td.nm{font:600 1.02rem/1.25 var(--f-body);color:#fff;min-width:11rem}
+.dc .ex{font:400 .72rem/1.4 var(--f-mono);color:#8d98a4}
+.dc td.k{text-transform:none;letter-spacing:0;font:400 .78rem/1.45 var(--f-mono);color:#c6ced6;overflow-wrap:normal}
+.dc .st{display:inline-block;white-space:nowrap;overflow-wrap:normal;font:600 .6rem/1 var(--f-mono);letter-spacing:.1em;text-transform:uppercase;padding:.3rem .4rem;border:1px solid currentColor;border-radius:2px;color:#8d98a4}
+.dc .st.law{color:#ff4257}.dc .st.condition{color:#ffb347}.dc .st.guidance{color:#6f97ff}.dc .st.standard{color:var(--beam)}
+.dc tr.hide,.gl li.hide,.tl li.hide{display:none}
+a.s{font:400 .7rem/1 var(--f-mono);margin-left:.25rem}
+.tl{list-style:none;margin:0;padding:0;border-left:1px solid var(--beam);max-height:34rem;overflow:auto}
+.tl li{padding:.4rem 0 .6rem 1rem;position:relative;font-size:.98rem}.tl li::before{content:"";position:absolute;left:-.3rem;top:.8rem;width:.55rem;height:.55rem;border-radius:50%;background:var(--beam);box-shadow:0 0 8px color-mix(in srgb,var(--beam) 70%,transparent)}
+.tl .d{display:block;font:600 .66rem/1.5 var(--f-mono);color:var(--beam)}
+.gl{list-style:none;margin:0;padding:0;columns:20rem;column-gap:2rem}.gl li{break-inside:avoid;margin:0 0 .7rem;font-size:.98rem}.gl dfn{font:600 1.05rem/1.2 var(--f-body);font-style:normal;color:#fff;display:block}
+.res li{margin:.4rem 0;font-size:.98rem}
+#quiz .q{margin:0 0 1.2rem}#quiz .q p{margin:.2rem 0 .5rem;font-size:1.06rem}
+#quiz button{display:block;width:100%;text-align:left;font:400 1rem/1.3 var(--f-body);background:#0c1118;color:#f0e9dc;border:1px solid var(--line);border-radius:4px;padding:.6rem .8rem;margin:.3rem 0;cursor:pointer}
+#quiz button.right{border-color:var(--beam);background:#0a2415}#quiz button.wrong{border-color:#ff4257;background:#2a0a10}
+#quiz .why{font-size:.96rem;color:#aab4be}
+
+/* footer */
+.foot{background:var(--case);color:var(--etch);margin-top:3rem;padding:2rem max(16px,env(safe-area-inset-right,0px)) 3rem max(16px,env(safe-area-inset-left,0px));font-size:.93rem;border-top:1px solid color-mix(in srgb,var(--beam) 50%,transparent)}
+.foot-in{max-width:78rem;margin:0 auto}.foot a{color:#f0e9dc}.foot .k{color:var(--beam)}
+.sis{list-style:none;padding:0;columns:18rem;column-gap:2rem;margin:0 0 1.4rem}.sis li{margin:.2rem 0}.sis span{color:var(--etch)}
+
+@media (max-width:980px){.layout{grid-template-columns:minmax(0,1fr)}.layout>.tracks{position:static;max-height:none;margin:0 max(16px,env(safe-area-inset-right,0px)) 1rem max(16px,env(safe-area-inset-left,0px));order:2}}
+@media (max-width:760px){.hero-in{grid-template-columns:minmax(0,1fr)}.intoc ol{columns:1}.pn{grid-template-columns:1fr}nav.pn .nx{text-align:left}}
+@media print{.mast,.tracks,.foot,.progress,.cta,.console{display:none}}
+
+.title span{text-shadow:none}
+.hero{background-image:linear-gradient(90deg,transparent,var(--beam) 30%,var(--blue) 70%,transparent);background-repeat:no-repeat;background-size:100% 2px;background-position:0 100%;padding-bottom:3.4rem}
+</style>
+<!-- tpa-meta-pixel: Meta base code. Measurement only - see the footer note. -->
+<script>!function(f,b,e,v,n,t,s){if(f.fbq)return;n=f.fbq=function(){n.callMethod?n.callMethod.apply(n,arguments):n.queue.push(arguments)};if(!f._fbq)f._fbq=n;n.push=n;n.loaded=!0;n.version='2.0';n.queue=[];t=b.createElement(e);t.async=!0;t.src=v;s=b.getElementsByTagName(e)[0];s.parentNode.insertBefore(t,s)}(window,document,'script','https://connect.facebook.net/en_US/fbevents.js');fbq('init','2368576097306858');fbq('track','PageView');</script>
+<noscript><img height="1" width="1" style="display:none" alt="" src="https://www.facebook.com/tr?id=2368576097306858&amp;ev=PageView&amp;noscript=1"/></noscript>
+<style>.px-note{display:block;margin-top:.6em;font-size:.82em;opacity:.72}.px-note a{color:inherit}</style>
+</head><body><a class="skip" href="#main">Skip to the text</a><div class="progress" id="progress" aria-hidden="true"></div>
+<header class="mast"><span><a href="https://cold.fyi">cold.fyi</a><span class="sep">/</span><a href="/" class="nm">The Fog</a></span><button class="theme-btn" id="theme-btn" type="button">House lights</button></header>
+<div class="layout"><nav class="tracks" aria-label="Sections"><p class="sl">Contents</p><ol><li><a href="/basics/"><span class="tn">01</span><span class="tt">What fog and haze are</span><span class="td">9 min</span></a></li><li><a href="/history/"><span class="tn">02</span><span class="tt">From smoke pots to hazers</span><span class="td">9 min</span></a></li><li><a href="/machines/"><span class="tn">03</span><span class="tt">How fog machines and hazers work</span><span class="td">11 min</span></a></li><li><a href="/low/"><span class="tn">04</span><span class="tt">Low fog, dry ice and CO2</span><span class="td">8 min</span></a></li><li><a href="/health/"><span class="tn">05</span><span class="tt">Is fog safe? What the studies and standards say</span><span class="td">12 min</span></a></li><li><a href="/alarms/"><span class="tn">06</span><span class="tt">Fog and fire alarms</span><span class="td">8 min</span></a></li><li><a href="/stage/"><span class="tn">07</span><span class="tt">Fog on stage, at concerts and in clubs</span><span class="td">12 min</span></a></li><li><a href="/screen/"><span class="tn">08</span><span class="tt">Fog in film and TV</span><span class="td">8 min</span></a></li><li><a href="/art/"><span class="tn">09</span><span class="tt">Fog as art and attraction</span><span class="td">8 min</span></a></li><li><a href="/next/" aria-current=page class=on><span class="tn">10</span><span class="tt">What comes next</span><span class="td">8 min</span></a></li><li><a href="/gear/"><span class="tn">DB</span><span class="tt">Machines</span><span class="td"></span></a></li><li><a href="/fluids/"><span class="tn">DB</span><span class="tt">Fluids</span><span class="td"></span></a></li><li><a href="/rules/"><span class="tn">DB</span><span class="tt">Rules and standards</span><span class="td"></span></a></li><li><a href="/scenes/"><span class="tn">DB</span><span class="tt">Fog moments</span><span class="td"></span></a></li><li><a href="/glossary/"><span class="tn">DB</span><span class="tt">Glossary</span><span class="td"></span></a></li><li><a href="/all/"><span class="tn">DB</span><span class="tt">Everything on one page</span><span class="td"></span></a></li></ol></nav><main class="col" id="main">
+<p class="readmeta"><span class="tn">10</span> · about 8 min · updated December 2026</p>
+<h1>What comes next</h1>
+<nav class="intoc" aria-label="On this page"><p class="k">In this chapter</p><ol><li><a href="#what-is-water-based-fog-fluid">What is water-based fog fluid?</a></li><li><a href="#do-low-residue-fluids-actually-leave-nothing-behind">Do low-residue fluids actually leave nothing behind?</a></li><li><a href="#is-fog-fluid-bad-for-indoor-air">Is fog fluid bad for indoor air?</a></li><li><a href="#how-is-the-haze-in-a-room-measured">How is the haze in a room measured?</a></li><li><a href="#can-fog-machines-be-controlled-by-phone-or-over-a-network">Can fog machines be controlled by phone or over a network?</a></li><li><a href="#is-there-a-co2-shortage-and-does-it-affect-effects">Is there a CO2 shortage, and does it affect effects?</a></li><li><a href="#what-are-standards-bodies-working-on">What are standards bodies working on?</a></li><li><a href="#what-about-sustainability">What about sustainability?</a></li></ol></nav>
+<article><p class="short"><strong>The short version:</strong> Makers now sell water-based and sugar-based fluids they pitch as low-residue, machines that report their own fluid levels over a network, and calibration tables that let a small particulate sensor put a number on the haze in a room. Around them sit school health guidance that asks for fewer chemicals, a carbon dioxide supply that has broken down more than once since 2018, and fog standards that are being reaffirmed rather than rewritten.</p>
+<h3 id="what-is-water-based-fog-fluid">What is water-based fog fluid?<a class="anchor" href="#what-is-water-based-fog-fluid" aria-label="Link to this">#</a></h3>
+<p>On maker pages and safety data sheets, "water-based" means glycols or sugar dissolved in water, not plain water. Rosco's Fog Fluid lists triethylene glycol, 1,3-butylene glycol, propylene glycol and deionized water.<sup class="fn"><a href="#src-193" data-n="193">193</a></sup> MDG describes three of its fog fluids as "a glycol-water base."<sup class="fn"><a href="#src-194" data-n="194">194</a></sup> Le Maitre calls its Standard Smoke/Fog Fluid and its Low Smoke Fluid water-based, and neither product page lists ingredients.<sup class="fn"><a href="#src-195" data-n="195">195</a></sup><sup class="fn"><span class="fc" aria-hidden="true">,</span><a href="#src-75" data-n="75">75</a></sup></p>
+<p>Haze fluids split along a different line: water-based or oil-based. Le Maitre describes PureHaze as a "concentrated sugar based solution," sugar and water-based with 90 percent active ingredient, and says oil-based hazers "can leave a messy, slippery residue on sets."<sup class="fn"><a href="#src-196" data-n="196">196</a></sup> MDG's Neutral Fluid is "a highly refined and filtered white mineral oil-base fog and haze fluid."<sup class="fn"><a href="#src-197" data-n="197">197</a></sup> Reel Efx sells two Diffusion Fluids, one built on a highly refined oil and an "oil-less" version that is 100 percent triethylene glycol.<sup class="fn"><a href="#src-198" data-n="198">198</a></sup><sup class="fn"><span class="fc" aria-hidden="true">,</span><a href="#src-199" data-n="199">199</a></sup> <a href="/fluids/">The fluids page</a> lists the rest, with what each maker says is inside.</p>
+<table>
+<thead>
+<tr>
+<th>Fluid type</th>
+<th>Example from a maker or safety data sheet</th>
+<th>Listed base</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Glycol and water fog</td>
+<td>Rosco Fog Fluid</td>
+<td>Three glycols plus deionized water<sup class="fn"><a href="#src-193" data-n="193">193</a></sup></td>
+</tr>
+<tr>
+<td>Glycol fog, partial disclosure</td>
+<td>Ultratec Maxi Fog Fluid</td>
+<td>Triethylene glycol 15-40%, dipropylene glycol 10-30%; exact percentages withheld as a trade secret<sup class="fn"><a href="#src-200" data-n="200">200</a></sup></td>
+</tr>
+<tr>
+<td>Polyethylene glycol haze</td>
+<td>Rosco New Hazemaker Fluid</td>
+<td>Polyethylene glycol 200 and deionized water<sup class="fn"><a href="#src-201" data-n="201">201</a></sup></td>
+</tr>
+<tr>
+<td>Sugar-based haze</td>
+<td>Le Maitre PureHaze</td>
+<td>Sugar and water, 90% active ingredient<sup class="fn"><a href="#src-196" data-n="196">196</a></sup></td>
+</tr>
+<tr>
+<td>Mineral oil fog and haze</td>
+<td>MDG Neutral Fluid</td>
+<td>White mineral oil<sup class="fn"><a href="#src-197" data-n="197">197</a></sup></td>
+</tr>
+<tr>
+<td>Low fog with chiller</td>
+<td>Le Maitre Low Smoke Fluid</td>
+<td>Water-based, bonds with liquid CO2<sup class="fn"><a href="#src-75" data-n="75">75</a></sup></td>
+</tr>
+</tbody>
+</table>
+<h3 id="do-low-residue-fluids-actually-leave-nothing-behind">Do low-residue fluids actually leave nothing behind?<a class="anchor" href="#do-low-residue-fluids-actually-leave-nothing-behind" aria-label="Link to this">#</a></h3>
+<p>The makers say so. Le Maitre says its sugar-based haze solution "results in no side effects."<sup class="fn"><a href="#src-196" data-n="196">196</a></sup> Elation's page for the Antari HZL water-based haze liquid, now marked discontinued, calls it "much drier than the oil based version" and says it "leaves no long lasting residue or contamination."<sup class="fn"><a href="#src-202" data-n="202">202</a></sup> Froggy's Fog makes its Neutronic haze fluid with "lab-grade UV-Filtered de-ionized water" and says it stays clean, dry and odorless.<sup class="fn"><a href="#src-203" data-n="203">203</a></sup> Le Maitre's Low Smoke Fluid bonds with liquid CO2 in a chiller to make a dry, low-lying fog like dry ice fog, minus dry ice's wet residue.<sup class="fn"><a href="#src-75" data-n="75">75</a></sup></p>
+<p>Independent testing has measured the air, not the floor. A 2018 film-industry study of 12 fluids looked only at airborne concentrations; its single remark on residue is that one fluid "leaves residue (as evident on surfaces)."<sup class="fn"><a href="#src-17" data-n="17">17</a></sup></p>
+<h3 id="is-fog-fluid-bad-for-indoor-air">Is fog fluid bad for indoor air?<a class="anchor" href="#is-fog-fluid-bad-for-indoor-air" aria-label="Link to this">#</a></h3>
+<p>The safety data sheets carry the makers' own warnings. Rosco's New Hazemaker and Delta Haze sheets both say people with active asthma should limit their exposure to the fog, and the Delta Haze sheet adds that asthma or reactive airway sufferers may have asthma-like effects.<sup class="fn"><a href="#src-201" data-n="201">201</a></sup><sup class="fn"><span class="fc" aria-hidden="true">,</span><a href="#src-204" data-n="204">204</a></sup> Rosco's Fog Fluid sheet calls for general and local exhaust ventilation "If misted or used in confined space."<sup class="fn"><a href="#src-193" data-n="193">193</a></sup> Exposure studies and union limits get the full treatment in <a href="/health/">the health chapter</a>.</p>
+<p>Schools get stricter advice. Washington State's Department of Health wrote its guidelines, updated in May 2023, for K-12 school theater productions.<sup class="fn"><a href="#src-205" data-n="205">205</a></sup> They say studies show increased acute symptoms, including nasal, respiratory and mucous membrane irritation, and that little is known about the chronic hazards of many fogging chemicals.<sup class="fn"><a href="#src-205" data-n="205">205</a></sup> They discourage optional chemicals such as theatrical fog in schools, and "Use must be discontinued immediately if any students or staff experience discomfort."<sup class="fn"><a href="#src-205" data-n="205">205</a></sup></p>
+<p>The guidelines name ingredients to avoid: diethylene glycol, ethylene glycol, 1,4 butylene glycol, polyethylene glycol and mineral oil. A product whose safety data sheet does not list specific ingredients should not be used, and only fluids and gases the equipment maker specifies are approved.<sup class="fn"><a href="#src-205" data-n="205">205</a></sup> Only adults should handle fogging chemicals, trained operators should run the machine, it should never be aimed at the audience or anyone nearby, and the box office should post notice that fog will be used.<sup class="fn"><a href="#src-205" data-n="205">205</a></sup> Fog goes only where and when it is needed, limited or skipped in rehearsals, with water mists or steam recommended where the effect can be short-lived.<sup class="fn"><a href="#src-205" data-n="205">205</a></sup></p>
+<h3 id="how-is-the-haze-in-a-room-measured">How is the haze in a room measured?<a class="anchor" href="#how-is-the-haze-in-a-room-measured" aria-label="Link to this">#</a></h3>
+<p>With a light-scattering aerosol monitor and a correction number. Ramboll, formerly ENVIRON, collected the original exposure measurements behind the theater guidance levels and publishes calibration factors developed and approved by Actors' Equity Association and the Broadway League. The user multiplies the monitor's dust reading by the factor for that exact fog fluid and machine combination.<sup class="fn"><a href="#src-206" data-n="206">206</a></sup> The June 2023 edition covers the Thermo Scientific PDR-1000AN monitor and, since November 2020, the Sensirion SPS30, a small particulate matter sensor.<sup class="fn"><a href="#src-206" data-n="206">206</a></sup> The tables cover glycol, glycerol and mineral oil fluids, plus several e-liquid and vape products tested for second-hand exposure only, after being exhaled.<sup class="fn"><a href="#src-206" data-n="206">206</a></sup></p>
+<p>Film crews have their own numbers. In April 2018 Aura Health and Safety Corporation, working with the University of British Columbia and funded by IATSE Local 891, tested whether an easy-to-use monitor, the DustTrak DRX 8533, could estimate airborne glycol and glycerin fog. It ran seven fog machines with 12 fluids against NIOSH lab methods.<sup class="fn"><a href="#src-17" data-n="17">17</a></sup> Correction factors for the glycol fluids ran from about 0.75 to 7.6, glycerin-based fluids came out lower, and the report warns the factors may vary across settings.<sup class="fn"><a href="#src-17" data-n="17">17</a></sup></p>
+<p>A few fluid makers sell on it. Le Maitre says it has contributed to reports by bodies including ESTA and Environ on equipment guidelines, calibration and health effects.<sup class="fn"><a href="#src-195" data-n="195">195</a></sup> Froggy's Fog says ENVIRON independently tested its Neutronic fluid, with calibration factors approved by Actors' Equity.<sup class="fn"><a href="#src-203" data-n="203">203</a></sup></p>
+<h3 id="can-fog-machines-be-controlled-by-phone-or-over-a-network">Can fog machines be controlled by phone or over a network?<a class="anchor" href="#can-fog-machines-be-controlled-by-phone-or-over-a-network" aria-label="Link to this">#</a></h3>
+<p>Yes. Le Maitre showed the G300-SMART at LDI in October 2015 with "IoT capability via Wi-Fi." Its configuration can be set from a phone or tablet, and the unit can be monitored and controlled over the internet and diagnosed wirelessly.<sup class="fn"><a href="#src-207" data-n="207">207</a></sup> It also reports when fluid is low or out, alongside ordinary DMX in and out and 0-10V control.<sup class="fn"><a href="#src-207" data-n="207">207</a></sup></p>
+<p>MDG says its theONE "is the first atmospheric generator with networking capabilities," with a DMX/RDM connector and an RJ45 node that speaks Pathport, ACN, Art-Net, ETCNet 2 and 3 and SHOWNet.<sup class="fn"><a href="#src-208" data-n="208">208</a></sup> The same machine switches between haze and fog, runs on 9-kilogram bottles of CO2 or nitrogen that can be swapped without interrupting output, and lists a particle size of 0.5 to 0.7 micron.<sup class="fn"><a href="#src-208" data-n="208">208</a></sup> At full haze it burns 65 milliliters of fluid an hour, which MDG says stretches its 20-liter container to about 308 hours, against about 20 hours of fog; automatic systems purge the heater and refill the internal reservoir.<sup class="fn"><a href="#src-208" data-n="208">208</a></sup> Other machine types and well-known models are on <a href="/gear/">the gear page</a>.</p>
+<p>Outside the theater the same idea runs on weather data. Nakaya's Fog Bridge uses an anemometer and a computer program to run its pumps to suit the weather, and the Blur Building's "smart weather system" tracked temperature, humidity and wind to regulate water pressure.<sup class="fn"><a href="#src-172" data-n="172">172</a></sup><sup class="fn"><span class="fc" aria-hidden="true">,</span><a href="#src-177" data-n="177">177</a></sup> Both are in <a href="/art/">the art chapter</a>.</p>
+<table>
+<thead>
+<tr>
+<th>Capability</th>
+<th>Example</th>
+<th>Year</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Wi-Fi setup and remote diagnostics</td>
+<td>Le Maitre G300-SMART</td>
+<td>2015<sup class="fn"><a href="#src-207" data-n="207">207</a></sup></td>
+</tr>
+<tr>
+<td>Ethernet lighting protocols, RDM</td>
+<td>MDG theONE</td>
+<td>-<sup class="fn"><a href="#src-208" data-n="208">208</a></sup></td>
+</tr>
+<tr>
+<td>Low-cost particulate sensor calibration</td>
+<td>Sensirion SPS30 table</td>
+<td>2020<sup class="fn"><a href="#src-206" data-n="206">206</a></sup></td>
+</tr>
+<tr>
+<td>Weather-driven pump control</td>
+<td>Fog Bridge #72494</td>
+<td>2013<sup class="fn"><a href="#src-172" data-n="172">172</a></sup><sup class="fn"><span class="fc" aria-hidden="true">,</span><a href="#src-174" data-n="174">174</a></sup></td>
+</tr>
+</tbody>
+</table>
+<h3 id="is-there-a-co2-shortage-and-does-it-affect-effects">Is there a CO2 shortage, and does it affect effects?<a class="anchor" href="#is-there-a-co2-shortage-and-does-it-affect-effects" aria-label="Link to this">#</a></h3>
+<p>Industrial CO2 supply has broken down several times. Most commercial CO2 comes from ethanol, ammonia and hydrogen plants; in the US, "Fermentation from ethanol plants is the largest single source."<sup class="fn"><a href="#src-209" data-n="209">209</a></sup> Where supply leans on ammonia there are planned downtimes, peaking in winter, and dry ice is the same gas in solid form.<sup class="fn"><a href="#src-209" data-n="209">209</a></sup></p>
+<p>In summer 2018 the UK ran short. Defra's press office called it "a short term production issue that CO2 producers are actively addressing."<sup class="fn"><a href="#src-210" data-n="210">210</a></sup> The Food and Drink Federation blamed outages at production facilities, a heatwave that pushed up demand for drinks and frozen products, and shortages in Europe that cut imports, and said the episode "showed up a lack of resilience in the CO2 supply chain."<sup class="fn"><a href="#src-211" data-n="211">211</a></sup> Food and drink got most of the coverage, but at least one live show felt it: in June 2018 Glasgow Science Centre dropped its new summer science show about gases because it could not get dry ice.<sup class="fn"><a href="#src-212" data-n="212">212</a></sup></p>
+<p>It happened again in September 2021, when a major producer of food-grade CO2 closed its two plants. The government struck a three-week deal for CF Fertilisers to restart CO2 production at Billingham while the market adapted to global gas prices; the company produces around 60 percent of UK CO2.<sup class="fn"><a href="#src-211" data-n="211">211</a></sup><sup class="fn"><span class="fc" aria-hidden="true">,</span><a href="#src-213" data-n="213">213</a></sup></p>
+<p>The US has had its own squeeze, with ammonia plants down for scheduled maintenance, ethanol plants that went offline in the pandemic still idle, and a contamination problem at Jackson Dome, an extinct volcano deep under Mississippi's capital where CO2 is collected.<sup class="fn"><a href="#src-214" data-n="214">214</a></sup> Between 2017 and 2021, the EPA says, many US water systems got force majeure notices from CO2 suppliers, who blamed a lack of ethanol feedstock as plants temporarily shut down.<sup class="fn"><a href="#src-209" data-n="209">209</a></sup> CO2 jets and dry ice fog draw on the same supply chain, covered in <a href="/low/">the low fog chapter</a>.</p>
+<h3 id="what-are-standards-bodies-working-on">What are standards bodies working on?<a class="anchor" href="#what-are-standards-bodies-working-on" aria-label="Link to this">#</a></h3>
+<p>Mostly keeping what exists current. ESTA's Fog and Smoke Working Group, chaired by Stephen Vanciel and Karl Ruling, lists five published American National Standards: E1.5 on theatrical fog made with glycol and glycerin solutions, E1.14 on what fog equipment manuals should include, E1.23 on the design and execution of fog effects, E1.29 on product safety for fog generators, and E1.40 on theatrical dust effects.<sup class="fn"><a href="#src-215" data-n="215">215</a></sup> E1.29 covers generators that make aerosols of water, aqueous glycol or glycerin solutions, or highly refined mineral oil.<sup class="fn"><a href="#src-215" data-n="215">215</a></sup> No new fog projects are listed in development.<sup class="fn"><a href="#src-215" data-n="215">215</a></sup></p>
+<p>E1.5 went out for reaffirmation in 2008, when E1.29 was still a new draft. Both came up for reaffirmation in 2018 and again in late 2023, when public review ran through December 11.<sup class="fn"><a href="#src-216" data-n="216">216</a></sup><sup class="fn"><span class="fc" aria-hidden="true">,</span><a href="#src-217" data-n="217">217</a></sup><sup class="fn"><span class="fc" aria-hidden="true">,</span><a href="#src-218" data-n="218">218</a></sup> E1.5 covers fogs not likely to harm healthy performers, technicians or audience members aged 18 to 64. The 2008 E1.29 draft was based on the UL 998 standard for humidifiers and covered generators rated 600 volts or less.<sup class="fn"><a href="#src-216" data-n="216">216</a></sup> <a href="/rules/">The rules page</a> has the full list.</p>
+<h3 id="what-about-sustainability">What about sustainability?<a class="anchor" href="#what-about-sustainability" aria-label="Link to this">#</a></h3>
+<p>Plain water is the low-chemical end of the scale. Nakaya asked for "pure water fog" in 1969 because water fog did not have the pollution problems of chemical fog, and her outdoor fog evaporates back into the water cycle.<sup class="fn"><a href="#src-170" data-n="170">170</a></sup><sup class="fn"><span class="fc" aria-hidden="true">,</span><a href="#src-171" data-n="171">171</a></sup> Washington's school guidance points the same way indoors, recommending water mists or steam where the effect can be short-lived.<sup class="fn"><a href="#src-205" data-n="205">205</a></sup></p></article>
+<section class="qa"><h2>Quick answers</h2><dl><dt>What does water-based fog fluid mean?</dt><dd>On maker pages and safety data sheets it usually means glycols or sugar dissolved in water, not plain water. The safety data sheet lists what is actually in it.</dd><dt>Can fog machines be controlled from a phone?</dt><dd>Some can. Le Maitre&#x27;s G300-SMART, shown in 2015, can be configured from a phone or tablet, monitored over the internet and reports when fluid is low or out.</dd><dt>Are fog machine standards changing?</dt><dd>ANSI E1.5 and E1.29 went to public review for reaffirmation in late 2023, and ESTA&#x27;s fog group lists no new fog projects in development.</dd></dl></section>
+<p class="fix"><a href="mailto:hello@thirdpolararch.com?subject=fog.cold.fyi%20-%20next">Spot a mistake? Tell us.</a></p>
+<nav class="pn"><a href="/art/"><span>Previous</span>Fog as art and attraction</a><a class="nx" href="/"><span>Back to</span>The front page</a></nav>
+<section class="refs"><h2>Sources for this chapter</h2><ol><li id="src-17" value="17"><a href="https://tsp.esta.org/tsp/working_groups/FS/docs/Aura%20Health%20and%20Safety%20Corporation_IA170101%20Fog%20Final%20Rev%201%20April%209%202018.pdf" rel="noopener" target="_blank">Aura Health and Safety Corporation for IATSE: Calibration Factors for Haze and Fog in the Film Industry (April 2018)</a></li><li id="src-75" value="75"><a href="https://lemaitreltd.com/products/smoke-fog-haze/smoke-fog-haze-fluids/low-smoke-fluid/" rel="noopener" target="_blank">Le Maitre: Low Smoke Fluid</a></li><li id="src-170" value="170"><a href="https://www.getty.edu/podcasts/recording-artists/fujiko-nakaya/" rel="noopener" target="_blank">Getty Podcasts: Experiments in Art and Technology: Fujiko Nakaya</a></li><li id="src-171" value="171"><a href="https://nakaya.hausderkunst.de/art-and-nature" rel="noopener" target="_blank">Haus der Kunst: Art and Nature</a></li><li id="src-172" value="172"><a href="https://www.meefog.com/2023/01/20/exploratorium" rel="noopener" target="_blank">Mee Industries: Exploratorium Commissions Renowned Artist for a Fog Sculpture in Collaboration with Mee Industries</a></li><li id="src-174" value="174"><a href="https://www.smithsonianmag.com/science-nature/an-artist-creates-artificial-fog-in-san-francisco-24339206/" rel="noopener" target="_blank">Smithsonian Magazine: An Artist Creates Artificial Fog in San Francisco</a></li><li id="src-177" value="177"><a href="https://dsrny.com/project/blur-building" rel="noopener" target="_blank">DS+R: Blur Building</a></li><li id="src-193" value="193"><a href="https://au.rosco.com/sites/default/files/content/resource/2023-08/Rosco_Fog_Fluid_SDS_063022_V1.pdf" rel="noopener" target="_blank">Rosco: Rosco Fog Fluid Safety Data Sheet</a></li><li id="src-194" value="194"><a href="https://www.mdgfog.com/en/fluids" rel="noopener" target="_blank">MDG: Fluids</a></li><li id="src-195" value="195"><a href="https://lemaitreltd.com/products/smoke-fog-haze/smoke-fog-haze-fluids/standard-smoke-fog-fluid" rel="noopener" target="_blank">Le Maitre: Standard Smoke/Fog Fluid</a></li><li id="src-196" value="196"><a href="https://lemaitreltd.com/products/smoke-fog-haze/smoke-fog-haze-fluids/purehaze-fluid" rel="noopener" target="_blank">Le Maitre: PureHaze Fluid</a></li><li id="src-197" value="197"><a href="https://www.mdgfog.com/en/mdg-neutral-fluid" rel="noopener" target="_blank">MDG: MDG Neutral Fluid</a></li><li id="src-198" value="198"><a href="https://goknight.com/content/documentation/11-df50-diff-fluid-2017.pdf" rel="noopener" target="_blank">Reel Efx: Reel Efx Diffusion Fluid Safety Data Sheet</a></li><li id="src-199" value="199"><a href="https://goknight.com/content/documentation/12-df50-oil-less-2017.pdf" rel="noopener" target="_blank">Reel Efx: Reel Efx Oil-Less Diffusion Fluid Safety Data Sheet</a></li><li id="src-200" value="200"><a href="https://www.fullcompass.com/common/files/34690-MAXIFOGFLUIDDataSheet.pdf" rel="noopener" target="_blank">Ultratec Special Effects: Maxi Fog Fluid Safety Data Sheet</a></li><li id="src-201" value="201"><a href="https://cn.rosco.com/sites/default/files/content/resource/2019-03/Rosco_Hazemaker_SDS.pdf" rel="noopener" target="_blank">Rosco: Rosco New Hazemaker Fluid Safety Data Sheet</a></li><li id="src-202" value="202"><a href="https://www.elationlighting.com/hzl-water-base-haze-liquid" rel="noopener" target="_blank">Elation Lighting: HZL Water Base Haze Liquid</a></li><li id="src-203" value="203"><a href="https://www.froggysfog.com/neutronic-haze-fluid-water-based-haze-fluid.html" rel="noopener" target="_blank">Froggy&#x27;s Fog: Neutronic Haze Fluid</a></li><li id="src-204" value="204"><a href="https://www.rosco.com/sites/default/files/content/resource/2016-08/deltahaze.pdf" rel="noopener" target="_blank">Rosco: Material Safety Data Sheet, Rosco Delta Haze Fluid</a></li><li id="src-205" value="205"><a href="https://doh.wa.gov/sites/default/files/2023-05/333-312.pdf" rel="noopener" target="_blank">Washington State Department of Health: Guidelines for Use of Theatrical Fog</a></li><li id="src-206" value="206"><a href="https://tsp.esta.org/tsp/working_groups/FS/docs/Ramboll_calibration_factors_Updated_June2023.pdf" rel="noopener" target="_blank">Ramboll (hosted by ESTA): Theatrical Smoke, Fog and Haze Testing: Calibration Factors</a></li><li id="src-207" value="207"><a href="https://lemaitreltd.com/news/le-maitre-unveils-new-smoke-machine-wi-fi-and-iot-capability-and-x2-flame-unit-with-moving-head-technology-at-ldi-2015" rel="noopener" target="_blank">Le Maitre: Le Maitre Unveils New Smoke Machine Wi-Fi and IoT Capability and X2 Flame Unit with Moving-Head technology at LDI 2015</a></li><li id="src-208" value="208"><a href="https://www.mdgfog.com/en/theone" rel="noopener" target="_blank">MDG: theONE</a></li><li id="src-209" value="209"><a href="https://epa.gov/system/files/documents/2023-03/Carbon%20Dioxide%20Supply%20Chain%20Profile.pdf" rel="noopener" target="_blank">US EPA: Carbon Dioxide Supply Chain - Full Profile</a></li><li id="src-210" value="210"><a href="https://deframedia.blog.gov.uk/2018/06/30/co2-shortage-saturday-30-june/" rel="noopener" target="_blank">Defra Press Office: CO2 shortage - Saturday 30 June</a></li><li id="src-211" value="211"><a href="https://fdf.org.uk/fdf/resources/publications/reports/falling-flat-lessons-from-the-2018-uk-co2-shortage" rel="noopener" target="_blank">Food and Drink Federation: Falling flat: lessons from the 2018 UK CO2 shortage</a></li><li id="src-212" value="212"><a href="https://www.expressandstar.com/news/science-and-technology/2018/06/27/glasgow-science-centre-has-cancelled-its-summer-programme-as-it-cant-get-co2" rel="noopener" target="_blank">Express &amp; Star: Glasgow Science Centre has cancelled its summer programme as it can&#x27;t get CO2</a></li><li id="src-213" value="213"><a href="https://www.gov.uk/government/news/government-secures-agreement-to-ensure-co2-supplies" rel="noopener" target="_blank">GOV.UK: Government secures agreement to ensure CO2 supplies</a></li><li id="src-214" value="214"><a href="https://www.npr.org/2022/09/22/1124491808/beer-carbon-dioxide-shortage" rel="noopener" target="_blank">NPR: A carbon dioxide shortage threatens the beer industry</a></li><li id="src-215" value="215"><a href="https://tsp.esta.org/tsp/working_groups/FS/fs.html" rel="noopener" target="_blank">ESTA Technical Standards Program: Fog &amp; Smoke Working Group - Chairpersons &amp; Publications</a></li><li id="src-216" value="216"><a href="https://www.livedesignonline.com/news/two-new-esta-fog-and-smoke-documents-available-free-public-review" rel="noopener" target="_blank">Live Design: Two New ESTA Fog And Smoke Documents Available For Free Public Review</a></li><li id="src-217" value="217"><a href="https://tsp.esta.org/tsp/news/news_details.php?newsID=651" rel="noopener" target="_blank">ESTA Technical Standards Program: ESTA Posts Four Documents for Public Review</a></li><li id="src-218" value="218"><a href="https://tsp.esta.org/tsp/StandardsWatch/Swatch11a2023.pdf" rel="noopener" target="_blank">ESTA: Standards Watch, Early November 2023</a></li></ol></section>
+</main></div><footer class="foot"><div class="foot-in"><p class="k">More deep dives from cold.fyi</p><ul class="sis"><li><a href="https://alarm.cold.fyi/">The Alarm</a> <span>- how cities raise the alarm</span></li><li><a href="https://rider.cold.fyi/">The Rider</a> <span>- what&#x27;s really in an artist rider</span></li><li><a href="https://screen.cold.fyi/">The Screen</a> <span>- how screens and show visuals work</span></li><li><a href="https://tape.cold.fyi/">The Tape</a> <span>- how magnetic tape works</span></li><li><a href="https://neon.cold.fyi/">The Neon</a> <span>- how signs light up the world</span></li><li><a href="https://merch.cold.fyi/">The Merch</a> <span>- the band t-shirt economy</span></li><li><a href="https://split.cold.fyi/">The Split</a> <span>- how a song gets paid</span></li><li><a href="https://flyer.cold.fyi/">The Flyer</a> <span>- gig posters and party flyers</span></li><li><a href="https://stack.cold.fyi/">The Stack</a> <span>- how sound systems work</span></li><li><a href="https://run.cold.fyi/">The Run</a> <span>- how touring works</span></li><li><a href="https://exit.cold.fyi/">The Exit</a> <span>- the American highway exit and the strip mall</span></li><li><a href="https://finale.cold.fyi/">The Finale</a> <span>- how fireworks work</span></li><li><a href="https://beam.cold.fyi/">The Beam</a> <span>- how lasers work</span></li><li><a href="https://noise.cold.fyi/">The Noise</a> <span>- every sound in a city</span></li><li><a href="https://wristband.cold.fyi/">The Wristband</a> <span>- how music festivals work</span></li><li><a href="https://showfile.cold.fyi/">The Show File</a> <span>- how a dance music show is made</span></li><li><a href="https://flip.cold.fyi/">The Flip</a> <span>- how sampling works</span></li><li><a href="https://groove.cold.fyi/">The Groove</a> <span>- how a vinyl record is made</span></li><li><a href="https://radiowheel.cold.fyi/">The Radio Wheel</a> <span>- every GTA radio station, song and talk show</span></li><li><a href="https://polo.cold.fyi/">Polo</a> <span>- how Coachella works</span></li><li><a href="https://lastcall.cold.fyi/">Last Call</a> <span>- how nightlife works</span></li><li><a href="https://tickets.cold.fyi/">The Ticket</a> <span>- how a concert ticket gets from artist to fan</span></li><li><a href="https://airwaves.cold.fyi/">The Airwaves</a> <span>- every radio signal over a city</span></li><li><a href="https://streetcode.cold.fyi/">Street Code</a> <span>- every mark on the street</span></li><li><a href="https://works.cold.fyi/">How a City Works</a> <span>- the systems under every street</span></li><li><a href="https://penamnesty.cold.fyi/">The Pens Went Away</a> <span>- pharma swag</span></li></ul>
+<p>made with &lt;3 in boston · <a href="https://thirdpolararch.com">Third Polar Arch</a> · Independent. Not affiliated with any maker, venue, union or agency named here. General information, not medical, legal or safety advice. Follow the maker's manual, the safety data sheet and your local fire authority. General information, not legal advice.
+<a href="/corrections/">Corrections</a> · <a href="/sources/">All 218 sources</a> · <a href="/llms.txt">llms.txt</a> · <a href="mailto:hello@thirdpolararch.com?subject=fog.cold.fyi">hello@thirdpolararch.com</a></p><span class="px-note">A Meta pixel counts visits from our ads - <a href="https://thirdpolararch.com/privacy">what we collect</a>.</span></div></footer>
+<script>(function () {
+  "use strict";
+  var $ = function (id) { return document.getElementById(id); };
+  var all = function (sel, root) { return [].slice.call((root || document).querySelectorAll(sel)); };
+  var norm = function (s) { return (s || "").normalize("NFKD").replace(/[̀-ͯ]/g, "").toLowerCase(); };
+  function readJSON(id) { try { return JSON.parse($(id).textContent); } catch (e) { return null; } }
+  function store(k, v) { try { if (v === undefined) return localStorage.getItem(k); localStorage.setItem(k, v); } catch (e) { return null; } }
+
+  /* theme: system by default, remembered per viewer */
+  var tb = $("theme-btn"), root = document.documentElement;
+  function isDark() { var t = root.dataset.theme; return t ? t === "dark" : window.matchMedia("(prefers-color-scheme: dark)").matches; }
+  function label() { if (tb) tb.textContent = isDark() ? "House lights" : "Lights down"; }
+  if (tb) { label(); tb.addEventListener("click", function () { var n = isDark() ? "light" : "dark"; root.dataset.theme = n; store("fog-theme", n); label(); }); }
+
+  /* reading progress */
+  var pr = $("progress");
+  if (pr) window.addEventListener("scroll", function () {
+    var h = document.documentElement, max = h.scrollHeight - h.clientHeight;
+    pr.style.width = (max > 0 ? (h.scrollTop / max) * 100 : 0) + "%";
+  }, { passive: true });
+
+  /* footnotes: hover or focus shows the source title */
+  all("sup.fn a").forEach(function (a) {
+    var li = $("src-" + a.dataset.n); if (li) a.title = li.textContent.trim();
+  });
+
+  /* chip groups + search filter helper */
+  function filter(input, chipsSel, items, attrS, attrK) {
+    var q = $(input), k = "", chips = all(chipsSel);
+    function go() {
+      var t = norm(q ? q.value.trim() : ""), n = 0;
+      items.forEach(function (el) {
+        var m = (!t || norm(el.dataset[attrS] || el.textContent).indexOf(t) > -1) && (!k || el.dataset[attrK] === k);
+        el.classList.toggle("hide", !m); if (m) n++;
+      });
+      return n;
+    }
+    chips.forEach(function (b) { b.addEventListener("click", function () { k = b.dataset[attrK]; chips.forEach(function (x) { x.setAttribute("aria-pressed", x === b ? "true" : "false"); }); after(go()); }); });
+    var cnt = null, after = function (n) { if (cnt) cnt.textContent = n + " of " + items.length; };
+    if (q) q.addEventListener("input", function () { after(go()); });
+    return function (c) { cnt = c; after(go()); };
+  }
+  [["ge", "#gear"], ["fl", "#fluids"], ["ru", "#rules"], ["sc", "#scenes"]].forEach(function (t) {
+    var rows = all("#" + t[0] + "-list tr");
+    if (rows.length) filter(t[0] + "-q", t[1] + " .chips button", rows, "s", "k")($(t[0] + "-cnt"));
+  });
+  var gl = all("#gl-list li");
+  if (gl.length) filter("gl-q", "#glossary .chips button", gl, "s", "x")(null);
+  var tl = all("#tl-list li");
+  if (tl.length) filter(null, "#timeline .chips button", tl, "s", "era")(null);
+
+  /* the haze: one fixture over a dark stage; the beam only shows when there is something in the air */
+  var hz = $("hzc");
+  if (hz) {
+    var g = hz.getContext("2d"), W = hz.width, H = hz.height, rng = $("hz-r"), out = $("hz-o");
+    var still = window.matchMedia && window.matchMedia("(prefers-reduced-motion: reduce)").matches;
+    var level = 0, shown = 0, aim = 0.18, target = 0.18, t0 = performance.now(), last = 0;
+    /* a soft cloud texture, drawn once, scrolled for drift */
+    var tex = document.createElement("canvas"); tex.width = 256; tex.height = 192;
+    var tg = tex.getContext("2d"), seed = 7;
+    function rnd() { seed = (seed * 16807) % 2147483647; return seed / 2147483647; }
+    tg.fillStyle = "#000"; tg.fillRect(0, 0, 256, 192);
+    for (var k = 0; k < 180; k++) {
+      var x = rnd() * 256, y = rnd() * 192, r = 14 + rnd() * 46, a = .05 + rnd() * .09;
+      for (var ox = -256; ox <= 256; ox += 256) for (var oy = -192; oy <= 192; oy += 192) {
+        var gr = tg.createRadialGradient(x + ox, y + oy, 0, x + ox, y + oy, r);
+        gr.addColorStop(0, "rgba(255,255,255," + a + ")"); gr.addColorStop(1, "rgba(255,255,255,0)");
+        tg.fillStyle = gr; tg.fillRect(x + ox - r, y + oy - r, r * 2, r * 2);
+      }
+    }
+    function fog(x, y, w, h, off, alpha) {
+      g.globalAlpha = alpha;
+      var sx = ((off % 256) + 256) % 256;
+      for (var ix = -1; ix < Math.ceil(w / 512) + 1; ix++) g.drawImage(tex, x + ix * 512 - sx * 2, y, 512, h);
+      g.globalAlpha = 1;
+    }
+    function frame(now) {
+      var dt = Math.min(64, now - (last || now)); last = now;
+      shown += (level - shown) * Math.min(1, dt / 220);
+      aim += (target - aim) * Math.min(1, dt / 260);
+      var T = still ? 0 : (now - t0) / 1000, hzv = shown / 100;
+      g.globalCompositeOperation = "source-over";
+      g.fillStyle = "#050608"; g.fillRect(0, 0, W, H);
+      /* truss and fixture */
+      var fx = W * .5, fy = 34, ang = aim, floorY = H - 48, len = (floorY - fy) / Math.cos(ang);
+      var ex = fx + Math.sin(ang) * len, spread = .16;
+      var lx = fx + Math.sin(ang - spread) * len, rx = fx + Math.sin(ang + spread) * len;
+      g.fillStyle = "#14171d"; g.fillRect(0, 18, W, 8);
+      /* floor */
+      var fl = g.createLinearGradient(0, floorY, 0, H); fl.addColorStop(0, "#14161b"); fl.addColorStop(1, "#08090c");
+      g.fillStyle = fl; g.fillRect(0, floorY, W, H - floorY);
+      /* the pool of light on the floor always shows */
+      var pw = Math.abs(rx - lx) * .62 + 30;
+      var pool = g.createRadialGradient(ex, floorY + 6, 0, ex, floorY + 6, pw);
+      pool.addColorStop(0, "rgba(255,214,150,.85)"); pool.addColorStop(.55, "rgba(255,190,110,.25)"); pool.addColorStop(1, "rgba(255,190,110,0)");
+      g.save(); g.translate(0, floorY + 6); g.scale(1, .22); g.translate(0, -(floorY + 6)); g.fillStyle = pool; g.fillRect(ex - pw, floorY + 6 - pw, pw * 2, pw * 2); g.restore();
+      /* room haze: faint everywhere */
+      if (hzv > 0) { g.globalCompositeOperation = "screen"; fog(0, 0, W, floorY, T * 9, hzv * .1); }
+      /* the beam: only what the haze catches */
+      if (hzv > 0) {
+        g.save(); g.beginPath(); g.moveTo(fx - 6, fy); g.lineTo(fx + 6, fy); g.lineTo(rx, floorY + 4); g.lineTo(lx, floorY + 4); g.closePath(); g.clip();
+        var bg = g.createLinearGradient(fx, fy, ex, floorY);
+        bg.addColorStop(0, "rgba(255,226,180," + (.34 * hzv) + ")"); bg.addColorStop(1, "rgba(255,190,110," + (.2 * hzv) + ")");
+        g.globalCompositeOperation = "screen"; g.fillStyle = bg; g.fillRect(0, 0, W, H);
+        fog(0, 0, W, floorY + 4, T * 14, Math.min(1, hzv * 1.6)); fog(0, 0, W, floorY + 4, -T * 6 + 90, Math.min(1, hzv * .9));
+        g.restore();
+      }
+      g.globalCompositeOperation = "source-over";
+      /* the fixture itself */
+      g.save(); g.translate(fx, fy); g.rotate(-ang);
+      g.fillStyle = "#2a2e36"; g.fillRect(-13, -14, 26, 22); g.fillStyle = "#ffe2b4"; g.fillRect(-9, 6, 18, 4); g.restore();
+      g.fillStyle = "#3a3f49"; g.fillRect(fx - 3, 18, 6, 12);
+      if (!still || Math.abs(level - shown) > .5 || Math.abs(target - aim) > .002) requestAnimationFrame(frame);
+      else running = false;
+    }
+    var running = false;
+    function kick() { if (!running) { running = true; last = 0; requestAnimationFrame(frame); } }
+    rng.addEventListener("input", function () { level = +rng.value; out.textContent = rng.value + "%"; kick(); });
+    function point(e) { var b = hz.getBoundingClientRect(), x = ((e.clientX - b.left) / b.width) * W; target = Math.max(-.62, Math.min(.62, Math.atan2(x - W * .5, H - 82))); kick(); }
+    hz.addEventListener("pointermove", point); hz.addEventListener("pointerdown", point);
+    kick();
+  }
+  /* quiz */
+  var qd = readJSON("quiz-data"), qz = $("quiz");
+  if (qd && qz) {
+    var score = 0, done = 0;
+    qd.forEach(function (q, i) {
+      var d = document.createElement("div"); d.className = "q";
+      d.innerHTML = "<p><b>" + (i + 1) + ".</b> " + q.q.replace(/</g, "&lt;") + "</p>";
+      q.options.forEach(function (o, j) {
+        var b = document.createElement("button"); b.type = "button"; b.textContent = o;
+        b.addEventListener("click", function () {
+          if (d.dataset.done) return; d.dataset.done = 1; done++;
+          if (j === q.answer) { score++; b.classList.add("right"); } else { b.classList.add("wrong"); d.querySelectorAll("button")[q.answer].classList.add("right"); }
+          var w = document.createElement("p"); w.className = "why";
+          w.innerHTML = q.why.replace(/</g, "&lt;") + (q.section ? ' <a href="/' + q.section + '/">Read more</a>' : "") + (done === qd.length ? " <b>Score: " + score + " of " + qd.length + ".</b>" : "");
+          d.appendChild(w);
+        });
+        d.appendChild(b);
+      });
+      qz.appendChild(d);
+    });
+  }
+})();
+</script></body></html>

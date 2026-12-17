@@ -1,0 +1,86 @@
+[
+ {
+  "date": "1989-10-01",
+  "label": "UK COSHH regulations take effect",
+  "detail": "The rules that later require a hazardous-substance assessment for stage smoke come into force.",
+  "source_url": "https://www.abtt.org.uk/wp-content/uploads/2019/09/SM_dryice1.pdf",
+  "era": "1960-1999"
+ },
+ {
+  "date": "1990",
+  "label": "Equity and the League ask NIOSH to study Broadway smoke",
+  "detail": "NIOSH samples the air at Les Misérables, Miss Saigon, The Phantom of the Opera and Grand Hotel.",
+  "source_url": "https://blogs.cdc.gov/niosh-science-blog/?p=1658",
+  "era": "1960-1999"
+ },
+ {
+  "date": "1994-08-01",
+  "label": "NIOSH report finds no evidence of occupational asthma",
+  "detail": "HETA 90-0355-2449 also notes possible irritation and recommends using less smoke.",
+  "source_url": "https://stacks.cdc.gov/view/cdc/171278",
+  "era": "1960-1999"
+ },
+ {
+  "date": "1997",
+  "label": "Mount Sinai and Environ study begins",
+  "detail": "Equity and the League fund a study of actors' airways and lungs; Live Design dates the start to 1997, Back Stage dates the commission to 1998.",
+  "source_url": "https://www.livedesignonline.com/fog-safety-still-a-concern-for-users-and-manufacturers",
+  "era": "1960-1999"
+ },
+ {
+  "date": "2001-05-14",
+  "label": "ENVIRON issues equipment-based guidelines",
+  "detail": "Peak limits of 40 mg per cubic meter for glycol and 25 for mineral oil, with time and distance charts; revised June 8, 2001.",
+  "source_url": "https://www.actorsequity.org/resources/Producers/safe-and-sanitary/smoke-and-haze/equipment-based.pdf",
+  "era": "2000-now"
+ },
+ {
+  "date": "2001-06-21",
+  "label": "Live Design reports study results: 439 actors, 16 musicals",
+  "detail": "Four shows had exceeded the recommended peak levels.",
+  "source_url": "https://www.livedesignonline.com/news/fog-manufacturers-give-thumbs-new-equity-guidelines",
+  "era": "2000-now"
+ },
+ {
+  "date": "2003",
+  "label": "British Columbia study links fog to lower lung function",
+  "detail": "A study of 111 entertainment workers commissioned by SHAPE finds non-specific respiratory irritation.",
+  "source_url": "https://www.backstage.com/magazine/article/study-shows-smoke-fog-harm-actors-21854/",
+  "era": "2000-now"
+ },
+ {
+  "date": "2006-06",
+  "label": "UK fire guidance for theaters addresses detector isolation",
+  "detail": "Isolation for smoke effects must be controlled in area and duration and reversed once smoke passes.",
+  "source_url": "https://assets.publishing.service.gov.uk/government/uploads/system/uploads/attachment_data/file/14890/fsra-theatre-cinema.pdf",
+  "era": "2000-now"
+ },
+ {
+  "date": "2015-02-13",
+  "label": "ANSI E1.23 reaffirmed",
+  "detail": "The fog effects planning standard is reaffirmed, including coordination with fire detection.",
+  "source_url": "https://tsp.esta.org/tsp/documents/docs/ESTA_ANSI_E1-23-2010-R2015.pdf",
+  "era": "2000-now"
+ },
+ {
+  "date": "2017-12-15",
+  "label": "Literature review for film and TV sets modern limits",
+  "detail": "Glycols 10 mg per cubic meter over eight hours and 40 peak; recommends prohibiting home-brew fluids.",
+  "source_url": "https://tsp.esta.org/tsp/working_groups/FS/docs/Colden-Phylmar_Theatrical%20Fog%20Review%20Final%20Report_for_CSATF.pdf",
+  "era": "2000-now"
+ },
+ {
+  "date": "2018-03-03",
+  "label": "Fatal CO2 release at a Tennessee theater",
+  "detail": "A fog effect system's carbon dioxide fills a below-grade area; about 900 people are evacuated and a technician dies.",
+  "source_url": "https://plsn.com/featured/co2-leak-cited-in-death-of-smoky-mountain-opry-technician",
+  "era": "2000-now"
+ },
+ {
+  "date": "2024-10-29",
+  "label": "London Fire Brigade stops daytime attendance at most automatic alarms",
+  "detail": "False alarms make up 40 percent of its calls.",
+  "source_url": "https://www.london-fire.gov.uk/news/2024-news/october/keeping-communities-safe-london-fire-brigade-introduces-new-policy-which-aims-to-reduce-attendance-at-false-alarms/",
+  "era": "2000-now"
+ }
+]

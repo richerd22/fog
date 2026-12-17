@@ -1,0 +1,170 @@
+[
+ {
+  "q": "Why is a light beam invisible in clean air?",
+  "options": [
+   "The bulb is too dim",
+   "There is nothing in the air to scatter the light toward your eye",
+   "Air absorbs all light",
+   "Beams are always invisible"
+  ],
+  "answer": 1,
+  "why": "You only see a beam when particles in its path scatter some of the light toward you - which is what haze is for.",
+  "section": "basics"
+ },
+ {
+  "q": "What makes haze different from fog?",
+  "options": [
+   "Haze is colored",
+   "Haze is a much finer mist that hangs longer and is meant to be nearly invisible",
+   "Haze is hotter",
+   "Haze only works outdoors"
+  ],
+  "answer": 1,
+  "why": "Fog is the visible white cloud; haze is there to show the light.",
+  "section": "basics"
+ },
+ {
+  "q": "How does a typical fog machine make fog?",
+  "options": [
+   "It burns oil",
+   "It pumps fluid onto a hot block, where it flashes into vapor",
+   "It freezes water",
+   "It sprays powder"
+  ],
+  "answer": 1,
+  "why": "The block's heat turns the water-and-glycol fluid into a dense cloud; the machine pauses when the block cools too far.",
+  "section": "machines"
+ },
+ {
+  "q": "When was DMX512, the signal that runs stage lights, conceived?",
+  "options": [
+   "1966",
+   "At the 1986 USITT conference",
+   "2004",
+   "1999"
+  ],
+  "answer": 1,
+  "why": "It became the American National Standard ANSI E1.11 in 2004.",
+  "section": "machines"
+ },
+ {
+  "q": "Why does low fog hug the floor?",
+  "options": [
+   "It is heavier glycol",
+   "It is colder than the air around it, so it sinks",
+   "It is magnetic",
+   "Fans push it down"
+  ],
+  "answer": 1,
+  "why": "It pours across the floor until it warms and rises like ordinary fog.",
+  "section": "low"
+ },
+ {
+  "q": "According to Rosco, how long does a 50-pound block of dry ice in water sustain low fog?",
+  "options": [
+   "About an hour",
+   "Not more than 15 minutes",
+   "All night",
+   "Five seconds"
+  ],
+  "answer": 1,
+  "why": "Rosco wrote in 2010 that it \"doesn't sustain a low-lying fog effect for more than 15 minutes.\"",
+  "section": "low"
+ },
+ {
+  "q": "What risk do dry ice, CO2 and liquid nitrogen add beyond fog fluid?",
+  "options": [
+   "They stain costumes",
+   "They can displace the oxygen people need to breathe",
+   "They are flammable",
+   "None"
+  ],
+  "answer": 1,
+  "why": "Official guidance warns about cold gas pooling in low areas like pits.",
+  "section": "health"
+ },
+ {
+  "q": "Which standard covers what goes into theatrical fog fluid?",
+  "options": [
+   "ANSI E1.5",
+   "ISO 9001",
+   "DMX512",
+   "NFPA 13"
+  ],
+  "answer": 0,
+  "why": "ANSI E1.5 covers fog fluid ingredients; E1.23 covers exposure.",
+  "section": "health"
+ },
+ {
+  "q": "Why can haze set off smoke detectors?",
+  "options": [
+   "It is warm",
+   "Detectors sense particles in the air, and haze is particles",
+   "It is loud",
+   "It interferes with Wi-Fi"
+  ],
+  "answer": 1,
+  "why": "Venues work under their local fire authority's rules when effects meet detection.",
+  "section": "alarms"
+ },
+ {
+  "q": "What do cinematographers usually call haze on a set?",
+  "options": [
+   "Steam",
+   "Atmosphere",
+   "Mood",
+   "Dust"
+  ],
+  "answer": 1,
+  "why": "Roger Deakins described Blade Runner 2049: \"We also used atmosphere, quite a lot of smoke.\"",
+  "section": "screen"
+ },
+ {
+  "q": "Which artist made what Haus der Kunst calls the world's first natural fog sculpture?",
+  "options": [
+   "Olafur Eliasson",
+   "Fujiko Nakaya",
+   "Anish Kapoor",
+   "Yayoi Kusama"
+  ],
+  "answer": 1,
+  "why": "Nakaya wrapped the Pepsi Pavilion at Osaka's 1970 World Expo in a cloud of water.",
+  "section": "art"
+ },
+ {
+  "q": "What was the Blur Building's primary building material?",
+  "options": [
+   "Glass",
+   "Steel",
+   "Water",
+   "Ice"
+  ],
+  "answer": 2,
+  "why": "It was built for Swiss Expo 2002 on Lake Neuchâtel.",
+  "section": "art"
+ },
+ {
+  "q": "Pink Floyd's 1972 show at London's Rainbow Theatre was described with what?",
+  "options": [
+   "Snow",
+   "\"Smoke haze from flares that have erupted and died\"",
+   "Lasers only",
+   "Bubbles"
+  ],
+  "answer": 1,
+  "why": "From a Sunday Times review.",
+  "section": "stage"
+ },
+ {
+  "q": "What do some newer fog machines report over a network?",
+  "options": [
+   "The weather",
+   "Their own fluid levels",
+   "Ticket sales",
+   "The audience size"
+  ],
+  "answer": 1,
+  "why": "Alongside water- and sugar-based fluids pitched as low-residue.",
+  "section": "next"
+ }
+]

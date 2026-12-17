@@ -1,0 +1,122 @@
+[
+ {
+  "term": "Heat exchanger",
+  "definition": "The hot metal block inside a fog machine; fluid vaporizes the moment it touches it.",
+  "section": "machines",
+  "source_url": "https://spectrum.rosco.com/how-a-fog-machine-works"
+ },
+ {
+  "term": "Flashing",
+  "definition": "The instant vaporization of fog fluid as it hits the hot heat exchanger.",
+  "section": "machines",
+  "source_url": "https://spectrum.rosco.com/how-a-fog-machine-works"
+ },
+ {
+  "term": "Piston pump",
+  "definition": "The pump type most common in professional fog machines, moving fluid from tank to heat exchanger.",
+  "section": "machines",
+  "source_url": "https://spectrum.rosco.com/how-a-fog-machine-works"
+ },
+ {
+  "term": "Duty cycle",
+  "definition": "The share of time a machine can keep producing at a given setting; MDG lists 100 percent for its ATMOSPHERE APS, ATMe and ICE FOG Q.",
+  "section": "machines",
+  "source_url": "https://www.mdgfog.com/en/atmosphereaps?market=1"
+ },
+ {
+  "term": "Throughput",
+  "definition": "How much fluid a machine burns; Rosco rates its machines this way because no output standard exists.",
+  "section": "machines",
+  "source_url": "https://au.rosco.com/node/707"
+ },
+ {
+  "term": "Hazer",
+  "definition": "A machine that makes a fine, long-hanging mist to show light beams; MDG's run 0.5 to 0.7 micron.",
+  "section": "machines",
+  "source_url": "https://www.mdgfog.com/en/atmosphereaps?market=1"
+ },
+ {
+  "term": "Fazer",
+  "definition": "An Antari product-line name; its Z-350 FAZER is a fog machine that can run dense or thin, fast-dissipating fluid.",
+  "section": "machines",
+  "source_url": "https://www.antari.com/products/z-350"
+ },
+ {
+  "term": "Diffusion hazer",
+  "definition": "A hazer that breaks mineral oil into fine particles with air; also called a \"cracked oil\" machine.",
+  "section": "machines",
+  "source_url": "https://manuals.online/reel-efx/fog-machine/df-50/user-manual/23sxh"
+ },
+ {
+  "term": "APS",
+  "definition": "MDG's Automatic Purging System, which clears the heating module to prevent clogging.",
+  "section": "machines",
+  "source_url": "https://www.mdgfog.com/en/atme"
+ },
+ {
+  "term": "DMX512",
+  "definition": "The data signal that runs stage lights, conceived at USITT's 1986 conference and standardized as ANSI E1.11; it runs fog machines and hazers from the same desk.",
+  "section": "machines",
+  "source_url": "https://www.usitt.org/news/40-years-of-dmx512"
+ },
+ {
+  "term": "RDM",
+  "definition": "Remote Device Management, ANSI E1.20 (2006): two-way DMX512, so a desk can find devices and set their addresses remotely.",
+  "section": "machines",
+  "source_url": "https://tsp.esta.org/new/news/news_details.php?newsID=199"
+ },
+ {
+  "term": "Low fog",
+  "definition": "Fog chilled until it is heavier than the air around it, so it hugs the floor.",
+  "section": "low",
+  "source_url": "https://au.rosco.com/node/707"
+ },
+ {
+  "term": "Dry ice",
+  "definition": "Solid carbon dioxide at -78.5 C that sublimates into gas at room temperature.",
+  "section": "low",
+  "source_url": "https://cganet.com/dry-ice-safety/"
+ },
+ {
+  "term": "Sublimation",
+  "definition": "A solid turning straight into gas with no liquid stage, as dry ice does at room temperature.",
+  "section": "low",
+  "source_url": "https://cganet.com/dry-ice-safety/"
+ },
+ {
+  "term": "Ultrasonic low fog",
+  "definition": "Low fog made by vibrating water into mist with ultrasonic transducers, with fog fluid added.",
+  "section": "low",
+  "source_url": "https://www.fullcompass.com/common/files/40985-BigBadLoFoDatasheet.pdf"
+ },
+ {
+  "term": "Siphon tank",
+  "definition": "A CO2 cylinder with an internal tube that draws liquid from the bottom; a CO2 jet needs one to make a plume.",
+  "section": "low",
+  "source_url": "https://www.cryofx.com/what-is-a-co2-jet-cannon"
+ },
+ {
+  "term": "Dewar",
+  "definition": "An insulated low-pressure container for liquid CO2 or nitrogen.",
+  "section": "low",
+  "source_url": "https://www.mdgfog.com/en/ice-fog-q"
+ },
+ {
+  "term": "CO2 jet",
+  "definition": "A valve and nozzle that fires liquid CO2 on a control signal, making a brief white plume.",
+  "section": "low",
+  "source_url": "https://www.cryofx.com/what-is-a-co2-jet-cannon"
+ },
+ {
+  "term": "IDLH",
+  "definition": "Immediately dangerous to life or health; 40,000 ppm for carbon dioxide, per NIOSH.",
+  "section": "low",
+  "source_url": "https://www.cdc.gov/niosh/npg/npgd0103.html"
+ },
+ {
+  "term": "Fire watch",
+  "definition": "A qualified person in attendance while fire protection systems are intentionally out of operation; part of Ontario's rules for interrupting an alarm.",
+  "section": "low",
+  "source_url": "https://www.ontario.ca/document/safety-guidelines-live-performance-industry/fog-and-haze-effects"
+ }
+]

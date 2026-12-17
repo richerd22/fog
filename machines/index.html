@@ -1,0 +1,463 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>How fog machines and hazers work | The Fog</title><meta name="description" content="A fog machine pumps a water-and-glycol fluid onto a hot metal block, where it flashes into a dense white cloud, and pauses whenever the block cools too far to keep up. A hazer makes a much finer mist that hangs far longer. Some heat their fluid, some push oil or water-based fluid through a nozzle wi"><link rel="canonical" href="https://fog.cold.fyi/machines/"><meta name="robots" content="index, follow, max-image-preview:large">
+<meta name="theme-color" content="#0b0c10"><meta property="og:type" content="article"><meta property="og:site_name" content="cold.fyi">
+<meta property="og:title" content="How fog machines and hazers work | The Fog"><meta property="og:description" content="A fog machine pumps a water-and-glycol fluid onto a hot metal block, where it flashes into a dense white cloud, and pauses whenever the block cools too far to keep up. A hazer makes a much finer mist that hangs far longer. Some heat their fluid, some push oil or water-based fluid through a nozzle wi"><meta property="og:url" content="https://fog.cold.fyi/machines/">
+<meta property="og:image" content="https://fog.cold.fyi/og.png"><meta property="og:image:width" content="1200"><meta property="og:image:height" content="630"><meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="/favicon.svg" type="image/svg+xml"><link rel="apple-touch-icon" href="/apple-touch-icon.png"><link rel="alternate" type="text/plain" href="/llms.txt" title="llms.txt">
+<link rel="preload" href="/fonts/anton-latin-400-normal.woff2" as="font" type="font/woff2" crossorigin><link rel="preload" href="/fonts/source-serif-4-latin-400-normal.woff2" as="font" type="font/woff2" crossorigin>
+<script>try{var t=localStorage.getItem('fog-theme');if(t)document.documentElement.dataset.theme=t}catch(e){}</script>
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "Article", "headline": "How fog machines and hazers work", "description": "A fog machine pumps a water-and-glycol fluid onto a hot metal block, where it flashes into a dense white cloud, and pauses whenever the block cools too far to keep up. A hazer makes a much finer mist that hangs far longer. Some heat their fluid, some push oil or water-based fluid through a nozzle wi", "url": "https://fog.cold.fyi/machines/", "inLanguage": "en", "datePublished": "2026-12-16", "dateModified": "2026-12-17", "image": "https://fog.cold.fyi/og.png", "author": {"@type": "Organization", "name": "Third Polar Arch", "url": "https://thirdpolararch.com"}, "publisher": {"@type": "Organization", "name": "Third Polar Arch", "url": "https://thirdpolararch.com"}, "isPartOf": {"@type": "CreativeWork", "name": "The Fog: how stage fog and haze work", "url": "https://fog.cold.fyi/"}}</script><script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "The Fog", "item": "https://fog.cold.fyi/"}, {"@type": "ListItem", "position": 2, "name": "How fog machines and hazers work", "item": "https://fog.cold.fyi/machines/"}]}</script><script type="application/ld+json">{"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "Why does a fog machine keep stopping?", "acceptedAnswer": {"@type": "Answer", "text": "The pump runs only while the heat exchanger, the hot block inside, is hot enough. Cold fluid cools the block, so the machine stops or slows the pump until it recovers."}}, {"@type": "Question", "name": "What is the difference between a fogger and a hazer?", "acceptedAnswer": {"@type": "Answer", "text": "A fogger makes a dense cloud by flashing fluid on a hot block. A hazer makes a much finer, longer-hanging mist meant to show light beams, sometimes using compressed air or CO2 instead of heat."}}, {"@type": "Question", "name": "Is there a standard output rating for fog machines?", "acceptedAnswer": {"@type": "Answer", "text": "No. Rosco says there is no standard for fog machine output and rates its machines by how much fluid they use; other makers publish air-volume figures in units that do not line up."}}, {"@type": "Question", "name": "Can you control a hazer from a lighting desk?", "acceptedAnswer": {"@type": "Answer", "text": "Yes. Most professional units take DMX512, the data signal that runs the lights, usually on two or three channels for output and fan. Some add RDM, which lets the desk find and address them remotely."}}]}</script><style>@font-face{font-family:'Anton';font-style:normal;font-weight:400;font-display:swap;src:url(/fonts/anton-latin-400-normal.woff2) format('woff2')}@font-face{font-family:'IBM Plex Mono';font-style:normal;font-weight:600;font-display:swap;src:url(/fonts/ibm-plex-mono-latin-600-normal.woff2) format('woff2')}/* The Fog: a dark stage, one fixture, a gel and the air between. Condensed poster type, haze-gray light. The hub's instrument is a beam that only shows when there is haze. */
+:root{
+  color-scheme:light;
+  --bg:#eceef1; --paper:#f7f8fa; --paper2:#dde1e6; --ink:#101318; --muted:#525b66; --line:rgba(16,19,24,.15); --beam:#b4650a; --beam-ink:#ffffff; --red:#b4650a; --blue:#5b4bd6; --link:#8f4d00; --hl:#ffe4b8; --glow:rgba(0,0,0,0); --case:#0b0c10; --case2:#15171d; --etch:#c4cad2;
+  --f-display:"Anton","Impact","Arial Narrow",sans-serif; --f-body:"Source Serif 4","Iowan Old Style",Georgia,serif;
+  --f-mono:"IBM Plex Mono",ui-monospace,Menlo,monospace;
+  --measure:66ch;
+}
+@media (prefers-color-scheme: dark){:root:not([data-theme="light"]){color-scheme:dark;
+  --bg:#0b0c10; --paper:#13151b; --paper2:#1c1f27; --ink:#eef1f5; --muted:#9aa3ad; --line:rgba(238,241,245,.13); --beam:#ffb547; --beam-ink:#1a1206; --red:#ffb547; --blue:#a99bff; --link:#ffc978; --hl:#3a2a10; --glow:rgba(0,0,0,0); --case:#060709; --case2:#0f1116; --etch:#b7bec7}}
+:root[data-theme="dark"]{color-scheme:dark;
+  --bg:#0b0c10; --paper:#13151b; --paper2:#1c1f27; --ink:#eef1f5; --muted:#9aa3ad; --line:rgba(238,241,245,.13); --beam:#ffb547; --beam-ink:#1a1206; --red:#ffb547; --blue:#a99bff; --link:#ffc978; --hl:#3a2a10; --glow:rgba(0,0,0,0); --case:#060709; --case2:#0f1116; --etch:#b7bec7}
+*{box-sizing:border-box}
+html{-webkit-text-size-adjust:100%}
+body{margin:0;background:var(--bg);color:var(--ink);font:400 1.14rem/1.62 var(--f-body)}
+a{color:var(--link);text-underline-offset:.18em;text-decoration-thickness:1px}
+a:hover{text-decoration-thickness:2px}
+:focus-visible{outline:2px solid var(--beam);outline-offset:2px;border-radius:3px}
+.skip{position:absolute;left:-999px}.skip:focus{left:1rem;top:1rem;background:var(--paper);padding:.5rem 1rem;z-index:9}
+.sr{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0)}
+.progress{position:fixed;top:0;left:0;height:2px;width:0;background:var(--beam);box-shadow:0 0 10px var(--glow);z-index:20}
+.mast{display:flex;justify-content:space-between;align-items:center;gap:1rem;padding:.8rem max(16px,env(safe-area-inset-right,0px)) .8rem max(16px,env(safe-area-inset-left,0px));
+  font:600 .74rem/1 var(--f-mono);letter-spacing:.1em;text-transform:uppercase;background:var(--case);color:#f0e9dc;border-bottom:1px solid color-mix(in srgb,var(--beam) 50%,transparent)}
+.mast a{color:#f0e9dc;text-decoration:none}.mast .sep{margin:0 .5rem;color:#6d655a}.mast .nm{color:var(--beam)}
+.theme-btn{font:600 .68rem/1 var(--f-mono);letter-spacing:.08em;text-transform:uppercase;background:transparent;color:#f0e9dc;border:1px solid rgba(230,235,238,.35);border-radius:3px;padding:.5rem .7rem;cursor:pointer}
+
+/* hero: the dome and the console */
+.hero{padding:clamp(1.5rem,5vw,3.6rem) max(16px,env(safe-area-inset-right,0px)) 2.4rem max(16px,env(safe-area-inset-left,0px));border-bottom:1px solid var(--line);overflow:hidden}
+.hero-in{max-width:78rem;margin:0 auto;display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:clamp(1.2rem,4vw,3.2rem);align-items:center}
+.kicker,.k{font:600 .7rem/1.3 var(--f-mono);letter-spacing:.18em;text-transform:uppercase;color:var(--muted);margin:0 0 .9rem}
+.title{font:400 clamp(3.6rem,13vw,8.6rem)/.88 var(--f-display);letter-spacing:.005em;text-transform:uppercase;margin:0 0 1.2rem}
+.title span{display:block;color:var(--beam);position:relative;width:max-content;max-width:100%}
+.title span::after{content:none}
+@keyframes fire{from{transform:scaleX(0)}to{transform:scaleX(1)}}
+.dek{font:italic 400 clamp(1.2rem,2.4vw,1.5rem)/1.38 var(--f-body);max-width:33rem;margin:0 0 1rem}
+.stats{font:400 .78rem/1.7 var(--f-mono);color:var(--muted)}.stats b{color:var(--ink);font-weight:600}
+.cta{display:flex;flex-wrap:wrap;gap:.5rem;margin-top:1.2rem}
+.cta a{font:600 .74rem/1 var(--f-mono);letter-spacing:.08em;text-transform:uppercase;text-decoration:none;color:var(--ink);border:1px solid var(--ink);border-radius:3px;padding:.85rem 1rem}
+.cta a.primary{background:var(--beam);border-color:var(--beam);color:var(--beam-ink)}
+.hz{max-width:34rem;width:100%;margin:0 auto;display:grid;gap:.8rem}
+#hzc{display:block;width:100%;height:auto;aspect-ratio:640/460;max-width:100%;background:#050608;border-radius:6px;box-shadow:0 0 0 1px rgba(255,255,255,.06),0 24px 50px rgba(0,0,0,.45);cursor:crosshair;touch-action:none}
+.hz-ctl{display:grid;grid-template-columns:auto 1fr 3.2rem;align-items:center;gap:.8rem}
+.hz-ctl label,.hz-ctl output{font:600 .74rem/1 var(--f-mono);letter-spacing:.14em;text-transform:uppercase;color:var(--muted)}
+.hz-ctl output{text-align:right;color:var(--ink)}
+#hz-r{width:100%;accent-color:var(--beam);min-height:2.4rem}
+
+/* contents: the cue list */
+.back{max-width:78rem;margin:2.5rem auto;padding:0 max(16px,env(safe-area-inset-right,0px)) 0 max(16px,env(safe-area-inset-left,0px))}
+.tracks{background:var(--case);color:var(--etch);border:1px solid rgba(230,235,238,.12);border-radius:8px;padding:clamp(1rem,2.6vw,1.6rem)}
+.tracks .sl{font:600 .66rem/1 var(--f-mono);letter-spacing:.18em;text-transform:uppercase;color:var(--beam);margin:0 0 .7rem}
+.tracks ol{list-style:none;margin:0;padding:0}
+.back .tracks ol{columns:22rem;column-gap:2.4rem}
+.tracks li{break-inside:avoid}
+.tracks li.part{padding:1rem 0 .5rem;font:600 .66rem/1 var(--f-mono);letter-spacing:.18em;text-transform:uppercase;color:var(--beam);border-top:1px solid color-mix(in srgb,var(--beam) 35%,transparent);margin-top:.4rem}
+.tracks li a{display:grid;grid-template-columns:2.3rem 1fr auto;gap:.6rem;align-items:baseline;padding:.45rem 0;border-bottom:1px solid rgba(230,235,238,.09);text-decoration:none;color:var(--etch)}
+.tracks .tn{font:600 .66rem/1 var(--f-mono);color:var(--beam)}
+.tracks .tt{font:400 1rem/1.25 var(--f-body);color:#f0e9dc}
+.tracks .td{font:400 .68rem/1 var(--f-mono);color:#6f7a86}
+.tracks li a:hover .tt{color:#fff}.tracks li a.on{background:var(--beam);border-radius:3px;padding-left:.5rem;padding-right:.5rem;border-color:transparent}
+.tracks li a.on .tt,.tracks li a.on .tn,.tracks li a.on .td{color:var(--beam-ink)}
+
+/* lede, paths */
+.col{max-width:var(--measure);margin:0 auto;padding:0 max(16px,env(safe-area-inset-right,0px)) 3rem max(16px,env(safe-area-inset-left,0px));min-width:0;overflow-wrap:anywhere}
+.lede{font-size:1.22rem;padding-top:2rem}.lede p:first-of-type::first-letter{font:400 3.2em/.85 var(--f-display);float:left;margin:.1em .14em 0 0;color:var(--beam)}
+.paths{max-width:78rem;margin:0 auto 3rem;padding:0 max(16px,env(safe-area-inset-right,0px)) 0 max(16px,env(safe-area-inset-left,0px))}
+.paths h2{font:400 1.6rem/1.05 var(--f-display);text-transform:uppercase}
+.pgrid{display:grid;grid-template-columns:repeat(auto-fit,minmax(14rem,1fr));gap:1rem}
+.path{background:var(--paper);border:1px solid var(--line);border-top:2px solid var(--beam);border-radius:6px;padding:1.1rem 1.2rem 1.2rem}
+.path b{font:400 1.2rem/1.15 var(--f-display);text-transform:uppercase;display:block;margin-bottom:.4rem}.path p{font-size:1rem;margin:.2rem 0 .6rem}
+.path a{font:600 .74rem/1.9 var(--f-mono);margin-right:.5rem}
+
+/* sections */
+.layout{display:grid;grid-template-columns:19rem minmax(0,1fr);gap:2rem;max-width:84rem;margin:0 auto;padding-top:1.4rem}
+.layout>.col{width:100%}.layout>.col.wide{max-width:66rem}.col.wide h1{max-width:22ch}
+.layout>.tracks{position:sticky;top:1rem;align-self:start;max-height:calc(100vh - 2rem);overflow:auto;margin-left:max(16px,env(safe-area-inset-left,0px));font-size:.95rem}
+.layout>.tracks .tt{font-size:.93rem}
+h1{font:400 clamp(1.7rem,4.2vw,2.8rem)/1.08 var(--f-display);text-transform:uppercase;letter-spacing:.01em;margin:.5rem 0 1.1rem;text-wrap:balance}
+article h3,.col h2{font:600 clamp(1.4rem,3vw,1.8rem)/1.2 var(--f-body);margin:2.4rem 0 .6rem;text-wrap:balance}
+article h3 .anchor,article h4 .anchor{margin-left:.35rem;color:var(--muted);text-decoration:none;opacity:0;font-size:.7em}
+article h3:hover .anchor{opacity:1}
+article h4{font:600 1.15rem/1.3 var(--f-body);margin:1.6rem 0 .3rem}
+.readmeta{font:400 .76rem/1.4 var(--f-mono);color:var(--muted);margin:0}.readmeta .tn{color:var(--beam);font-weight:600}
+p.short{background:var(--paper);border-left:2px solid var(--beam);padding:1rem 1.2rem;border-radius:0 6px 6px 0;font-size:1.12rem}
+.intoc{background:var(--paper);border:1px solid var(--line);border-radius:6px;padding:.9rem 1.1rem;margin:1rem 0}
+.intoc ol{margin:.2rem 0 0;padding-left:1.2rem;font-size:.98rem;columns:2;column-gap:2rem}.intoc li{break-inside:avoid}
+sup.fn{font:600 .6em/0 var(--f-mono);margin-left:.08em}sup.fn a{text-decoration:none;color:var(--beam)}
+sup.fn .fc{margin-right:.1em}
+article table{width:100%;border-collapse:collapse;font-size:.98rem;margin:1rem 0;display:block;overflow-x:auto}
+article th,article td{text-align:left;padding:.45rem .6rem;border-bottom:1px solid var(--line);vertical-align:top}
+article th{font:600 .7rem/1.3 var(--f-mono);letter-spacing:.08em;text-transform:uppercase;color:var(--muted)}
+blockquote{margin:1.4rem 0;padding:.2rem 0 .2rem 1.2rem;border-left:2px solid var(--blue);font-style:italic}
+.qa{margin:2.6rem 0;background:var(--paper);border-radius:6px;padding:1rem 1.3rem}.qa dt{font-weight:600;margin-top:.8rem}.qa dd{margin:.2rem 0 0}
+.fix{font:400 .8rem/1.4 var(--f-mono)}
+.pn{display:grid;grid-template-columns:1fr 1fr;gap:1rem;margin:2.4rem 0}
+nav.pn a{display:block;padding:1rem;border:1px solid var(--line);border-radius:6px;text-decoration:none;color:var(--ink);font:600 1.05rem/1.25 var(--f-body);background:var(--paper)}
+nav.pn a span{display:block;font:600 .68rem/1.4 var(--f-mono);letter-spacing:.1em;text-transform:uppercase;color:var(--muted)}nav.pn .nx{text-align:right}
+.refs{font-size:.93rem;border-top:1px solid var(--line);margin-top:2rem}.refs li{margin:.25rem 0;overflow-wrap:anywhere}
+.allsec{border-top:1px solid var(--beam);margin-top:3rem;padding-top:1rem}
+
+/* modules: always dark, like the room */
+.mod{background:var(--case);color:#f0e9dc;border:1px solid rgba(230,235,238,.12);border-radius:8px;padding:1.2rem clamp(1rem,3vw,1.6rem);margin:2rem 0;min-width:0;max-width:100%;border-top:1px solid var(--beam);
+  --ink:#f0e9dc;--muted:#a39a8c;--line:rgba(240,233,220,.13);--link:#ff4b2b;--paper:#161412;--beam:#ff4b2b;--beam-ink:#ffffff}
+.mod .kick{font:600 .66rem/1 var(--f-mono);letter-spacing:.18em;text-transform:uppercase;color:var(--beam);margin:0}
+.mod h3{font:400 1.3rem/1.15 var(--f-display);text-transform:uppercase;margin:.6rem 0 .5rem;color:#fff}
+.mod-head p{font-size:.98rem;color:#aab4be;margin:.2rem 0 1rem}
+.tools{display:flex;flex-wrap:wrap;gap:.5rem .8rem;align-items:center;margin:.4rem 0 .8rem}
+.tools input{font:400 1rem/1.2 var(--f-mono);padding:.6rem .7rem;border:1px solid var(--line);border-radius:4px;background:#020305;color:#f0e9dc;min-width:min(100%,20rem);flex:1}
+.chips{display:flex;flex-wrap:wrap;gap:.3rem}
+.chips button{font:600 .66rem/1 var(--f-mono);letter-spacing:.08em;text-transform:uppercase;padding:.5rem .65rem;border-radius:3px;border:1px solid var(--line);background:transparent;color:#f0e9dc;cursor:pointer}
+.chips button[aria-pressed="true"]{background:var(--beam);border-color:var(--beam);color:var(--beam-ink)}
+.cnt{font:600 .66rem/1 var(--f-mono);color:var(--beam)}
+.tbl{overflow-x:auto;max-width:100%}
+.dc{width:100%;border-collapse:collapse;font-size:.96rem;min-width:38rem}
+.dc th,.dc td{text-align:left;padding:.55rem .6rem;border-bottom:1px solid var(--line);vertical-align:top}
+.dc th{white-space:nowrap;font:600 .66rem/1.3 var(--f-mono);letter-spacing:.1em;text-transform:uppercase;color:#8d98a4}
+.dc td.nm{font:600 1.02rem/1.25 var(--f-body);color:#fff;min-width:11rem}
+.dc .ex{font:400 .72rem/1.4 var(--f-mono);color:#8d98a4}
+.dc td.k{text-transform:none;letter-spacing:0;font:400 .78rem/1.45 var(--f-mono);color:#c6ced6;overflow-wrap:normal}
+.dc .st{display:inline-block;white-space:nowrap;overflow-wrap:normal;font:600 .6rem/1 var(--f-mono);letter-spacing:.1em;text-transform:uppercase;padding:.3rem .4rem;border:1px solid currentColor;border-radius:2px;color:#8d98a4}
+.dc .st.law{color:#ff4257}.dc .st.condition{color:#ffb347}.dc .st.guidance{color:#6f97ff}.dc .st.standard{color:var(--beam)}
+.dc tr.hide,.gl li.hide,.tl li.hide{display:none}
+a.s{font:400 .7rem/1 var(--f-mono);margin-left:.25rem}
+.tl{list-style:none;margin:0;padding:0;border-left:1px solid var(--beam);max-height:34rem;overflow:auto}
+.tl li{padding:.4rem 0 .6rem 1rem;position:relative;font-size:.98rem}.tl li::before{content:"";position:absolute;left:-.3rem;top:.8rem;width:.55rem;height:.55rem;border-radius:50%;background:var(--beam);box-shadow:0 0 8px color-mix(in srgb,var(--beam) 70%,transparent)}
+.tl .d{display:block;font:600 .66rem/1.5 var(--f-mono);color:var(--beam)}
+.gl{list-style:none;margin:0;padding:0;columns:20rem;column-gap:2rem}.gl li{break-inside:avoid;margin:0 0 .7rem;font-size:.98rem}.gl dfn{font:600 1.05rem/1.2 var(--f-body);font-style:normal;color:#fff;display:block}
+.res li{margin:.4rem 0;font-size:.98rem}
+#quiz .q{margin:0 0 1.2rem}#quiz .q p{margin:.2rem 0 .5rem;font-size:1.06rem}
+#quiz button{display:block;width:100%;text-align:left;font:400 1rem/1.3 var(--f-body);background:#0c1118;color:#f0e9dc;border:1px solid var(--line);border-radius:4px;padding:.6rem .8rem;margin:.3rem 0;cursor:pointer}
+#quiz button.right{border-color:var(--beam);background:#0a2415}#quiz button.wrong{border-color:#ff4257;background:#2a0a10}
+#quiz .why{font-size:.96rem;color:#aab4be}
+
+/* footer */
+.foot{background:var(--case);color:var(--etch);margin-top:3rem;padding:2rem max(16px,env(safe-area-inset-right,0px)) 3rem max(16px,env(safe-area-inset-left,0px));font-size:.93rem;border-top:1px solid color-mix(in srgb,var(--beam) 50%,transparent)}
+.foot-in{max-width:78rem;margin:0 auto}.foot a{color:#f0e9dc}.foot .k{color:var(--beam)}
+.sis{list-style:none;padding:0;columns:18rem;column-gap:2rem;margin:0 0 1.4rem}.sis li{margin:.2rem 0}.sis span{color:var(--etch)}
+
+@media (max-width:980px){.layout{grid-template-columns:minmax(0,1fr)}.layout>.tracks{position:static;max-height:none;margin:0 max(16px,env(safe-area-inset-right,0px)) 1rem max(16px,env(safe-area-inset-left,0px));order:2}}
+@media (max-width:760px){.hero-in{grid-template-columns:minmax(0,1fr)}.intoc ol{columns:1}.pn{grid-template-columns:1fr}nav.pn .nx{text-align:left}}
+@media print{.mast,.tracks,.foot,.progress,.cta,.console{display:none}}
+
+.title span{text-shadow:none}
+.hero{background-image:linear-gradient(90deg,transparent,var(--beam) 30%,var(--blue) 70%,transparent);background-repeat:no-repeat;background-size:100% 2px;background-position:0 100%;padding-bottom:3.4rem}
+</style>
+<!-- tpa-meta-pixel: Meta base code. Measurement only - see the footer note. -->
+<script>!function(f,b,e,v,n,t,s){if(f.fbq)return;n=f.fbq=function(){n.callMethod?n.callMethod.apply(n,arguments):n.queue.push(arguments)};if(!f._fbq)f._fbq=n;n.push=n;n.loaded=!0;n.version='2.0';n.queue=[];t=b.createElement(e);t.async=!0;t.src=v;s=b.getElementsByTagName(e)[0];s.parentNode.insertBefore(t,s)}(window,document,'script','https://connect.facebook.net/en_US/fbevents.js');fbq('init','2368576097306858');fbq('track','PageView');</script>
+<noscript><img height="1" width="1" style="display:none" alt="" src="https://www.facebook.com/tr?id=2368576097306858&amp;ev=PageView&amp;noscript=1"/></noscript>
+<style>.px-note{display:block;margin-top:.6em;font-size:.82em;opacity:.72}.px-note a{color:inherit}</style>
+</head><body><a class="skip" href="#main">Skip to the text</a><div class="progress" id="progress" aria-hidden="true"></div>
+<header class="mast"><span><a href="https://cold.fyi">cold.fyi</a><span class="sep">/</span><a href="/" class="nm">The Fog</a></span><button class="theme-btn" id="theme-btn" type="button">House lights</button></header>
+<div class="layout"><nav class="tracks" aria-label="Sections"><p class="sl">Contents</p><ol><li><a href="/basics/"><span class="tn">01</span><span class="tt">What fog and haze are</span><span class="td">9 min</span></a></li><li><a href="/history/"><span class="tn">02</span><span class="tt">From smoke pots to hazers</span><span class="td">9 min</span></a></li><li><a href="/machines/" aria-current=page class=on><span class="tn">03</span><span class="tt">How fog machines and hazers work</span><span class="td">11 min</span></a></li><li><a href="/low/"><span class="tn">04</span><span class="tt">Low fog, dry ice and CO2</span><span class="td">8 min</span></a></li><li><a href="/health/"><span class="tn">05</span><span class="tt">Is fog safe? What the studies and standards say</span><span class="td">12 min</span></a></li><li><a href="/alarms/"><span class="tn">06</span><span class="tt">Fog and fire alarms</span><span class="td">8 min</span></a></li><li><a href="/stage/"><span class="tn">07</span><span class="tt">Fog on stage, at concerts and in clubs</span><span class="td">12 min</span></a></li><li><a href="/screen/"><span class="tn">08</span><span class="tt">Fog in film and TV</span><span class="td">8 min</span></a></li><li><a href="/art/"><span class="tn">09</span><span class="tt">Fog as art and attraction</span><span class="td">8 min</span></a></li><li><a href="/next/"><span class="tn">10</span><span class="tt">What comes next</span><span class="td">8 min</span></a></li><li><a href="/gear/"><span class="tn">DB</span><span class="tt">Machines</span><span class="td"></span></a></li><li><a href="/fluids/"><span class="tn">DB</span><span class="tt">Fluids</span><span class="td"></span></a></li><li><a href="/rules/"><span class="tn">DB</span><span class="tt">Rules and standards</span><span class="td"></span></a></li><li><a href="/scenes/"><span class="tn">DB</span><span class="tt">Fog moments</span><span class="td"></span></a></li><li><a href="/glossary/"><span class="tn">DB</span><span class="tt">Glossary</span><span class="td"></span></a></li><li><a href="/all/"><span class="tn">DB</span><span class="tt">Everything on one page</span><span class="td"></span></a></li></ol></nav><main class="col" id="main">
+<p class="readmeta"><span class="tn">03</span> · about 11 min · updated December 2026</p>
+<h1>How fog machines and hazers work</h1>
+<nav class="intoc" aria-label="On this page"><p class="k">In this chapter</p><ol><li><a href="#how-does-a-fog-machine-actually-make-fog">How does a fog machine actually make fog?</a></li><li><a href="#why-does-a-fog-machine-stop-and-wait-to-reheat">Why does a fog machine stop and wait to reheat?</a></li><li><a href="#what-does-duty-cycle-mean-on-a-fog-machine-or-hazer">What does "duty cycle" mean on a fog machine or hazer?</a></li><li><a href="#how-is-fog-machine-output-measured">How is fog machine output measured?</a></li><li><a href="#how-is-a-hazer-different-from-a-fog-machine">How is a hazer different from a fog machine?</a></li><li><a href="#what-is-a-fazer">What is a "fazer"?</a></li><li><a href="#how-do-fans-spread-fog-and-haze-around-a-room">How do fans spread fog and haze around a room?</a></li><li><a href="#how-do-you-control-a-fog-machine-or-hazer-from-a-lighting-desk">How do you control a fog machine or hazer from a lighting desk?</a></li><li><a href="#how-do-makers-say-to-clean-and-maintain-a-fog-machine">How do makers say to clean and maintain a fog machine?</a></li></ol></nav>
+<article><p class="short"><strong>The short version:</strong> A fog machine pumps a water-and-glycol fluid onto a hot metal block, where it flashes into a dense white cloud, and pauses whenever the block cools too far to keep up. A hazer makes a much finer mist that hangs far longer. Some heat their fluid, some push oil or water-based fluid through a nozzle with compressed air or CO2, a few use ultrasonic vibration, and a fan spreads the result through the room. Almost every modern machine takes DMX, the same data signal that runs the lights, so a lighting desk can cue it. The makers' maintenance advice comes down to keeping the hot block clear, using only the fluid the machine was built for and never letting it run dry.</p>
+<h3 id="how-does-a-fog-machine-actually-make-fog">How does a fog machine actually make fog?<a class="anchor" href="#how-does-a-fog-machine-actually-make-fog" aria-label="Link to this">#</a></h3>
+<p>A fog machine boils fluid on a heated metal block called the heat exchanger. Rosco describes it as metal with a heating element inside, held at temperature by a thermostat; the fluid vaporizes on contact, which the trade calls "flashing."<sup class="fn"><a href="#src-19" data-n="19">19</a></sup> The usual metal is aluminum, which "heats quickly" but also "gives up its heat easily."<sup class="fn"><a href="#src-19" data-n="19">19</a></sup> Around the block sit a tank, a pump and a nozzle, and the fog leaves that nozzle fast and hot.<sup class="fn"><a href="#src-48" data-n="48">48</a></sup></p>
+<p>The fluid is mostly water. Rosco's own is a blend of low-molecular-weight glycols and deionized water, with components on the US Food and Drug Administration's GRAS list.<sup class="fn"><a href="#src-49" data-n="49">49</a></sup> More glycol or glycerin makes a thicker cloud, some glycols make a fog that clears faster, and the deionized water keeps minerals from clogging the block.<sup class="fn"><a href="#src-19" data-n="19">19</a></sup> The <a href="/fluids/">fluids page</a> goes through what is in them brand by brand.</p>
+<p>Each formula needs its own temperature. Too cool and the fog comes out "wet," leaves residue and can "spit hot fluid"; too hot and the fluid can burn or break down into harmful byproducts.<sup class="fn"><a href="#src-19" data-n="19">19</a></sup> Ontario's live performance safety guideline makes the regulator's version of the point: the thermostat is not to be bypassed or modified, because a machine with faulty temperature controls may allow combustion.<sup class="fn"><a href="#src-1" data-n="1">1</a></sup></p>
+<h3 id="why-does-a-fog-machine-stop-and-wait-to-reheat">Why does a fog machine stop and wait to reheat?<a class="anchor" href="#why-does-a-fog-machine-stop-and-wait-to-reheat" aria-label="Link to this">#</a></h3>
+<p>Cold fluid pulls heat out of the block faster than the heater can put it back. The pump starts only once the heat exchanger reaches "its peak operating temperature," and pumping too fast makes the block "cool down too rapidly."<sup class="fn"><a href="#src-19" data-n="19">19</a></sup> Safety circuits hold the pump off below operating temperature, and a light on the remote usually shows when the machine is ready.<sup class="fn"><a href="#src-48" data-n="48">48</a></sup></p>
+<p>Some machines stop the pump and wait; others slow it as the block cools so the output never quite quits.<sup class="fn"><a href="#src-19" data-n="19">19</a></sup> Professional machines mostly use piston pumps, chosen for efficiency, long life and volume.<sup class="fn"><a href="#src-19" data-n="19">19</a></sup></p>
+<p>Warm-up runs from nothing to eight minutes:</p>
+<table>
+<thead>
+<tr>
+<th>Machine</th>
+<th>Type</th>
+<th>Warm-up, as stated</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Look Solutions Unique 2</td>
+<td>Hazer</td>
+<td>approx. 60 seconds<sup class="fn"><a href="#src-50" data-n="50">50</a></sup></td>
+</tr>
+<tr>
+<td>Chauvet DJ Hurricane 1300</td>
+<td>Fogger</td>
+<td>5 minutes<sup class="fn"><a href="#src-51" data-n="51">51</a></sup></td>
+</tr>
+<tr>
+<td>Look Solutions Viper NT</td>
+<td>Fogger</td>
+<td>about 7 minutes (retailer listing)<sup class="fn"><a href="#src-52" data-n="52">52</a></sup></td>
+</tr>
+<tr>
+<td>MDG ATMOSPHERE APS and ATMe</td>
+<td>Hazer</td>
+<td>8 minutes maximum<sup class="fn"><a href="#src-53" data-n="53">53</a></sup><sup class="fn"><span class="fc" aria-hidden="true">,</span><a href="#src-15" data-n="15">15</a></sup></td>
+</tr>
+<tr>
+<td>Antari HZ-500</td>
+<td>Hazer (compressor)</td>
+<td>none; an air compressor replaces the heater<sup class="fn"><a href="#src-54" data-n="54">54</a></sup></td>
+</tr>
+</tbody>
+</table>
+<h3 id="what-does-duty-cycle-mean-on-a-fog-machine-or-hazer">What does "duty cycle" mean on a fog machine or hazer?<a class="anchor" href="#what-does-duty-cycle-mean-on-a-fog-machine-or-hazer" aria-label="Link to this">#</a></h3>
+<p>Duty cycle is the share of time a machine can keep producing at a given setting. MDG lists a 100 percent duty cycle, continuous or momentary, for its ATMOSPHERE APS, ATMe and ICE FOG Q.<sup class="fn"><a href="#src-53" data-n="53">53</a></sup><sup class="fn"><span class="fc" aria-hidden="true">,</span><a href="#src-15" data-n="15">15</a></sup><sup class="fn"><span class="fc" aria-hidden="true">,</span><a href="#src-55" data-n="55">55</a></sup> Rosco puts it in output terms: its Vapour Plus runs about 60 seconds flat out and continuously at around 45 percent.<sup class="fn"><a href="#src-19" data-n="19">19</a></sup> Le Maitre's G300 lists 1.5 cc of fluid a second continuous and 8 cc a second in bursts, with a 5-liter bottle lasting about 55 minutes.<sup class="fn"><a href="#src-56" data-n="56">56</a></sup></p>
+<p>Older designs ask for breaks. The manual for the Reel EFX DF-50 diffusion hazer suggests 10 minutes on and 15 to 20 off, says not to run it continuously, and fits a thermal sensor that shuts it down if the surrounding air gets too hot.<sup class="fn"><a href="#src-57" data-n="57">57</a></sup></p>
+<h3 id="how-is-fog-machine-output-measured">How is fog machine output measured?<a class="anchor" href="#how-is-fog-machine-output-measured" aria-label="Link to this">#</a></h3>
+<p>Nobody measures it the same way. Rosco says there is no industry-standard output rating, so it rates its machines by throughput, meaning how much fluid they burn.<sup class="fn"><a href="#src-49" data-n="49">49</a></sup> Other makers publish air-volume figures in units that cannot be lined up against each other:</p>
+<table>
+<thead>
+<tr>
+<th>Machine</th>
+<th>Figure as published</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Chauvet DJ Hurricane 1300</td>
+<td>20,000 cfm; 125 ml of fluid per minute<sup class="fn"><a href="#src-51" data-n="51">51</a></sup></td>
+</tr>
+<tr>
+<td>Le Maitre G300</td>
+<td>51,000 cubic meters per hour<sup class="fn"><a href="#src-56" data-n="56">56</a></sup></td>
+</tr>
+<tr>
+<td>Antari HZ-500</td>
+<td>3,000 cubic feet per minute<sup class="fn"><a href="#src-54" data-n="54">54</a></sup></td>
+</tr>
+<tr>
+<td>Le Maitre Neutron XS</td>
+<td>fan output up to 50 cubic meters per hour; 25 cc of fluid per hour<sup class="fn"><a href="#src-58" data-n="58">58</a></sup></td>
+</tr>
+<tr>
+<td>Look Solutions Unique 2</td>
+<td>fan 6,000+ liters per minute; up to 50 hours on fluid<sup class="fn"><a href="#src-50" data-n="50">50</a></sup></td>
+</tr>
+<tr>
+<td>MDG ATMOSPHERE APS</td>
+<td>55 ml of fluid per hour at 20 psi; 46 hours from a 2.5-liter tank<sup class="fn"><a href="#src-53" data-n="53">53</a></sup></td>
+</tr>
+</tbody>
+</table>
+<h3 id="how-is-a-hazer-different-from-a-fog-machine">How is a hazer different from a fog machine?<a class="anchor" href="#how-is-a-hazer-different-from-a-fog-machine" aria-label="Link to this">#</a></h3>
+<p>A hazer makes a thinner, finer atmosphere that lasts longer and shows light beams without hiding the stage. MDG gives a particle size of 0.5 to 0.7 micron for its ATMOSPHERE APS and ATMe, which run on MDG Neutral, a refined, filtered white mineral-oil fluid pushed by CO2.<sup class="fn"><a href="#src-53" data-n="53">53</a></sup><sup class="fn"><span class="fc" aria-hidden="true">,</span><a href="#src-15" data-n="15">15</a></sup> MDG calls the APS the industry standard "for more than two decades" and dates its first Atmosphere to 1994.<sup class="fn"><a href="#src-53" data-n="53">53</a></sup><sup class="fn"><span class="fc" aria-hidden="true">,</span><a href="#src-43" data-n="43">43</a></sup> What haze does to a beam is in <a href="/basics/">the basics chapter</a>; the beams themselves are at https://beam.cold.fyi/.</p>
+<p>Hazers come in a few families:</p>
+<table>
+<thead>
+<tr>
+<th>Family</th>
+<th>How it works</th>
+<th>Example</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Heated water-based</td>
+<td>A vaporizer heats a concentrated fluid; a separately controlled fan carries it out</td>
+<td>Look Solutions Unique 2: pump and fan "fully and separately controllable," UNIQUE-fluid only<sup class="fn"><a href="#src-50" data-n="50">50</a></sup></td>
+</tr>
+<tr>
+<td>Heated "sugar-based"</td>
+<td>Microprocessor-controlled, cleans itself on start-up</td>
+<td>Le Maitre Neutron XS, S.T.A.R. (Sequentially Tracked Automatic Re-Issue) technology, sugar-based fluid<sup class="fn"><a href="#src-58" data-n="58">58</a></sup></td>
+</tr>
+<tr>
+<td>Oil, gas-driven</td>
+<td>Mineral-oil fluid pushed by CO2; the heating module purges itself</td>
+<td>MDG ATMOSPHERE APS and ATMe<sup class="fn"><a href="#src-53" data-n="53">53</a></sup><sup class="fn"><span class="fc" aria-hidden="true">,</span><a href="#src-15" data-n="15">15</a></sup></td>
+</tr>
+<tr>
+<td>Compressor</td>
+<td>An air compressor instead of a heater, so no warm-up</td>
+<td>Antari HZ-500 and HZ-1000<sup class="fn"><a href="#src-54" data-n="54">54</a></sup><sup class="fn"><span class="fc" aria-hidden="true">,</span><a href="#src-59" data-n="59">59</a></sup></td>
+</tr>
+<tr>
+<td>Diffusion, or "cracked oil"</td>
+<td>Breaks mineral oil into a fine mist with air: drawn in at the back, out the front with oil particles from a triple-filtration process</td>
+<td>Reel EFX DF-50, food-grade mineral oil, droplets about 1 micron or smaller<sup class="fn"><a href="#src-57" data-n="57">57</a></sup><sup class="fn"><span class="fc" aria-hidden="true">,</span><a href="#src-44" data-n="44">44</a></sup></td>
+</tr>
+<tr>
+<td>Compressed-air glycol</td>
+<td>Glycol fluid and compressed air, no heat, in place of mineral oil</td>
+<td>Rosco Hazemaker<sup class="fn"><a href="#src-49" data-n="49">49</a></sup></td>
+</tr>
+</tbody>
+</table>
+<p>The DF-50's manual calls its haze odorless and barely visible, lasting three hours or more in a closed room.<sup class="fn"><a href="#src-57" data-n="57">57</a></sup> Le Maitre pitched its Radiance in 2005 as the step after the Neutron XS. The fluid dropped glycol for glycerol, the machine won LDI 2005 Product of the Year for scenic and special effects, and it started shipping on August 15, 2005. Carnival Cruise Lines bought 80 for its fleet.<sup class="fn"><a href="#src-60" data-n="60">60</a></sup></p>
+<h3 id="what-is-a-fazer">What is a "fazer"?<a class="anchor" href="#what-is-a-fazer" aria-label="Link to this">#</a></h3>
+<p>A product-line name, not a category. Antari files its Z-350 FAZER under "FAZE MACHINE" but describes a fog machine: about 4.5 minutes to warm up, a 1.3-liter tank, 3 ml of fluid a minute at full output, two DMX channels, and a choice of Antari's dense "FLG" fluids or its "extremely thin and fast dissipating" FLH.<sup class="fn"><a href="#src-61" data-n="61">61</a></sup> Its compressor hazers are another animal. The HZ-1000 promises "Instant Operation without Waiting Time," single or dual compressor modes and 2.2 ml of fluid a minute flat out.<sup class="fn"><a href="#src-59" data-n="59">59</a></sup></p>
+<h3 id="how-do-fans-spread-fog-and-haze-around-a-room">How do fans spread fog and haze around a room?<a class="anchor" href="#how-do-fans-spread-fog-and-haze-around-a-room" aria-label="Link to this">#</a></h3>
+<p>On most hazers the fan is its own control, separate from the output. The Unique 2 runs pump and fan each from 1 to 99 percent in 99 steps, and its manual says the thickest haze comes from pump at 99 percent and fan at 1 percent.<sup class="fn"><a href="#src-50" data-n="50">50</a></sup> The Antari HZ-1000 has a built-in high-velocity fan with an adjustable diverter.<sup class="fn"><a href="#src-59" data-n="59">59</a></sup> The Radiance put DMX control of output and its internal fan on board, and a touring version came with Le Maitre's Versa Fan in the road case.<sup class="fn"><a href="#src-60" data-n="60">60</a></sup></p>
+<p>Ducting is a separate argument. Rosco's fog machines take 4-inch hose (6-inch on the Model 4500) through an optional adaptor, and Rosco warns against smaller hose or hose fixed straight to the machine face.<sup class="fn"><a href="#src-49" data-n="49">49</a></sup> Look Solutions tells Unique owners not to put ducting on the nozzle at all.<sup class="fn"><a href="#src-50" data-n="50">50</a></sup> At stadium scale the fan becomes the effect: the effects company ffp has described 16 Look Solutions Orka foggers set behind a wind machine for Rammstein, making "a gigantic stream of fog."<sup class="fn"><a href="#src-62" data-n="62">62</a></sup></p>
+<h3 id="how-do-you-control-a-fog-machine-or-hazer-from-a-lighting-desk">How do you control a fog machine or hazer from a lighting desk?<a class="anchor" href="#how-do-you-control-a-fog-machine-or-hazer-from-a-lighting-desk" aria-label="Link to this">#</a></h3>
+<p>With DMX512, the data protocol that runs the lights. It was conceived at the 1986 USITT conference in Oakland, California,<sup class="fn"><a href="#src-46" data-n="46">46</a></sup> and its 1990 version became the American National Standard ANSI E1.11-2004, "USITT DMX512-A," approved on November 8, 2004.<sup class="fn"><a href="#src-63" data-n="63">63</a></sup><sup class="fn"><span class="fc" aria-hidden="true">,</span><a href="#src-64" data-n="64">64</a></sup> RDM (Remote Device Management, ANSI E1.20), approved on March 31, 2006, makes the link two-way, so a desk can find devices and set their addresses without anyone climbing a ladder.<sup class="fn"><a href="#src-65" data-n="65">65</a></sup><sup class="fn"><span class="fc" aria-hidden="true">,</span><a href="#src-66" data-n="66">66</a></sup> Fog gear needs only a handful of channels:</p>
+<ul>
+<li>Look Solutions Unique 2: two channels, pump then fan; DMX overrides 0-10 V and stand-alone modes.<sup class="fn"><a href="#src-50" data-n="50">50</a></sup></li>
+<li>MDG ATMe: three DMX512 channels, haze output from 0 to 100 percent, RDM compliant, five-pin XLR.<sup class="fn"><a href="#src-15" data-n="15">15</a></sup></li>
+<li>Antari HZ-1000: two channels.<sup class="fn"><a href="#src-59" data-n="59">59</a></sup></li>
+<li>MAGIC FX PSYCO2JET: one safety address plus three or four operational addresses, and 10 preset patterns.<sup class="fn"><a href="#src-67" data-n="67">67</a></sup></li>
+</ul>
+<p>Rosco's machines cover the whole spread: on/off, a volume control that sets pump speed, timers, DMX and optional 0-10 V.<sup class="fn"><a href="#src-19" data-n="19">19</a></sup> MDG still ships a detachable wired remote on an 8-meter cable alongside the DMX option.<sup class="fn"><a href="#src-53" data-n="53">53</a></sup></p>
+<section class="mod" id="gear"><div class="mod-head"><p class="kick">On the deck</p><h3>28 machines</h3><p>As each maker describes it. Not a ranking or a recommendation.</p></div><div class="tools"><label class="sr" for="ge-q">Search</label><input id="ge-q" type="search" placeholder="hazer, Unique, low fog..." autocomplete="off"><div class="chips" role="group" aria-label="Filter"><button type="button" data-k="" aria-pressed="true">All</button><button type="button" data-k="Fogger" aria-pressed="false">Fogger</button><button type="button" data-k="Hazer" aria-pressed="false">Hazer</button><button type="button" data-k="Low fog" aria-pressed="false">Low fog</button><button type="button" data-k="CO2" aria-pressed="false">CO2</button><button type="button" data-k="Other" aria-pressed="false">Other</button></div><span class="cnt" id="ge-cnt"></span></div><div class="tbl"><table class="dc"><thead><tr><th>Machine</th><th>Kind</th><th>What it does</th></tr></thead><tbody id="ge-list"><tr data-k="Fogger" data-s="hurricane 1300 chauvet dj  fogger water-based fogger; 5-minute heat-up, 125 ml of fluid a minute, maker-rated 20,000 cfm."><td class="nm">Hurricane 1300<br><span class="ex">Chauvet DJ</span></td><td>Fogger</td><td>Water-based fogger; 5-minute heat-up, 125 ml of fluid a minute, maker-rated 20,000 cfm. <a class="s" href="https://www.chauvetdj.com/wp-content/uploads/pdf/en/hurricane-1300.pdf" rel="noopener" target="_blank">source</a></td></tr><tr data-k="Fogger" data-s="g300 le maitre  fogger dual-mode water-based smoke and haze machine; maker-rated 51,000 cubic meters an hour; power port for a freezefog pro or lsg low fog unit."><td class="nm">G300<br><span class="ex">Le Maitre</span></td><td>Fogger</td><td>Dual-mode water-based smoke and haze machine; maker-rated 51,000 cubic meters an hour; power port for a Freezefog Pro or LSG low fog unit. <a class="s" href="https://lemaitreltd.com/products/smoke-fog-haze/smoke-fog-haze-machines/g300/" rel="noopener" target="_blank">source</a></td></tr><tr data-k="Fogger" data-s="viper nt look solutions  fogger 1,300 w fogger; output in 99 steps, about 7 minutes to heat, dmx and 0-10 v control (retailer listing)."><td class="nm">Viper NT<br><span class="ex">Look Solutions</span></td><td>Fogger</td><td>1,300 W fogger; output in 99 steps, about 7 minutes to heat, DMX and 0-10 V control (retailer listing). <a class="s" href="https://www.thomannmusic.com/look_viper_nt_13_kw_fog_machine.htm" rel="noopener" target="_blank">source</a></td></tr><tr data-k="Fogger" data-s="vapour plus rosco  fogger runs about 60 seconds at maximum and continuously at around 45 percent output; air input for cleaning."><td class="nm">Vapour Plus<br><span class="ex">Rosco</span></td><td>Fogger</td><td>Runs about 60 seconds at maximum and continuously at around 45 percent output; air input for cleaning. <a class="s" href="https://spectrum.rosco.com/how-a-fog-machine-works" rel="noopener" target="_blank">source</a></td></tr><tr data-k="Fogger" data-s="max 3000 mdg 1980 fogger the first entry, dated 1980, on mdg&#x27;s museum timeline."><td class="nm">Max 3000<br><span class="ex">MDG · 1980</span></td><td>Fogger</td><td>The first entry, dated 1980, on MDG&#x27;s museum timeline. <a class="s" href="https://www.mdgfog.com/en/our-museum" rel="noopener" target="_blank">source</a></td></tr><tr data-k="Fogger" data-s="z-350 fazer antari  fogger sold under a &quot;fazer&quot; name; about 4.5 minutes warm-up, 3 ml of fluid a minute, dense or thin fluids."><td class="nm">Z-350 FAZER<br><span class="ex">Antari</span></td><td>Fogger</td><td>Sold under a &quot;fazer&quot; name; about 4.5 minutes warm-up, 3 ml of fluid a minute, dense or thin fluids. <a class="s" href="https://www.antari.com/products/z-350" rel="noopener" target="_blank">source</a></td></tr><tr data-k="Hazer" data-s="atmosphere aps mdg 1994 hazer mineral-oil haze fluid pushed by co2; 0.5 to 0.7 micron particles, 100 percent duty cycle, automatic purging system. the year is mdg&#x27;s date for the first atmosphere."><td class="nm">ATMOSPHERE APS<br><span class="ex">MDG · 1994</span></td><td>Hazer</td><td>Mineral-oil haze fluid pushed by CO2; 0.5 to 0.7 micron particles, 100 percent duty cycle, automatic purging system. The year is MDG&#x27;s date for the first Atmosphere. <a class="s" href="https://www.mdgfog.com/en/atmosphereaps?market=1" rel="noopener" target="_blank">source</a></td></tr><tr data-k="Hazer" data-s="atme mdg  hazer mdg&#x27;s evolution of the atmosphere aps; three dmx channels, rdm compliant, 0.5 to 0.7 micron particles."><td class="nm">ATMe<br><span class="ex">MDG</span></td><td>Hazer</td><td>MDG&#x27;s evolution of the ATMOSPHERE APS; three DMX channels, RDM compliant, 0.5 to 0.7 micron particles. <a class="s" href="https://www.mdgfog.com/en/atme" rel="noopener" target="_blank">source</a></td></tr><tr data-k="Hazer" data-s="unique 2 look solutions  hazer water-based hazer with separately controlled pump and fan, about 60 seconds warm-up, two dmx channels."><td class="nm">Unique 2<br><span class="ex">Look Solutions</span></td><td>Hazer</td><td>Water-based hazer with separately controlled pump and fan, about 60 seconds warm-up, two DMX channels. <a class="s" href="https://www.fullcompass.com/common/files/21364-LookSolutionsUnique2HazerOperatingManual.pdf" rel="noopener" target="_blank">source</a></td></tr><tr data-k="Hazer" data-s="neutron xs le maitre  hazer sugar-based haze fluid, s.t.a.r. technology, microprocessor controlled, self-cleaning on start-up, 25 cc of fluid an hour."><td class="nm">Neutron XS<br><span class="ex">Le Maitre</span></td><td>Hazer</td><td>Sugar-based haze fluid, S.T.A.R. technology, microprocessor controlled, self-cleaning on start-up, 25 cc of fluid an hour. <a class="s" href="https://www.jpleisure.co.uk/Data/lemaitre_NeutronXS_datasheet.pdf" rel="noopener" target="_blank">source</a></td></tr><tr data-k="Hazer" data-s="radiance le maitre 2005 hazer hazer with glycerol-based fluid and dmx control of output and fan; ldi 2005 product of the year; shipping began august 15, 2005."><td class="nm">Radiance<br><span class="ex">Le Maitre · 2005</span></td><td>Hazer</td><td>Hazer with glycerol-based fluid and DMX control of output and fan; LDI 2005 Product of the Year; shipping began August 15, 2005. <a class="s" href="https://www.livedesignonline.com/product-month-le-maitre-radiance-hazer" rel="noopener" target="_blank">source</a></td></tr><tr data-k="Hazer" data-s="hz-500 antari 2008 hazer compressor hazer with no warm-up; announced at 3,000 cubic feet per minute and one liter of fluid over 20 hours."><td class="nm">HZ-500<br><span class="ex">Antari · 2008</span></td><td>Hazer</td><td>Compressor hazer with no warm-up; announced at 3,000 cubic feet per minute and one liter of fluid over 20 hours. <a class="s" href="https://www.livedesignonline.com/staging/elation-introduces-antari-hz-500-dmx-hazer" rel="noopener" target="_blank">source</a></td></tr><tr data-k="Hazer" data-s="hz-1000 antari  hazer single or dual compressor modes, 6.4-liter tank, 2.2 ml of fluid a minute at full output."><td class="nm">HZ-1000<br><span class="ex">Antari</span></td><td>Hazer</td><td>Single or dual compressor modes, 6.4-liter tank, 2.2 ml of fluid a minute at full output. <a class="s" href="https://antari.com/products/hz-1000" rel="noopener" target="_blank">source</a></td></tr><tr data-k="Hazer" data-s="df-50 reel efx  hazer diffusion or &quot;cracked oil&quot; hazer; manual specifies food-grade mineral oil and droplets of about 1 micron or less."><td class="nm">DF-50<br><span class="ex">Reel EFX</span></td><td>Hazer</td><td>Diffusion or &quot;cracked oil&quot; hazer; manual specifies food-grade mineral oil and droplets of about 1 micron or less. <a class="s" href="https://manuals.online/reel-efx/fog-machine/df-50/user-manual/23sxh" rel="noopener" target="_blank">source</a></td></tr><tr data-k="Hazer" data-s="hazemaker rosco  hazer glycol fluid and compressed air instead of heat, as an alternative to mineral oil."><td class="nm">Hazemaker<br><span class="ex">Rosco</span></td><td>Hazer</td><td>Glycol fluid and compressed air instead of heat, as an alternative to mineral oil. <a class="s" href="https://au.rosco.com/node/707" rel="noopener" target="_blank">source</a></td></tr><tr data-k="Low fog" data-s="cryo-fog look solutions 2006 low fog low-fog fluid and an external liquid co2 tank, making low fog at the nozzle; introduced at ldi 2006."><td class="nm">Cryo-Fog<br><span class="ex">Look Solutions · 2006</span></td><td>Low fog</td><td>Low-Fog fluid and an external liquid CO2 tank, making low fog at the nozzle; introduced at LDI 2006. <a class="s" href="https://www.livedesignonline.com/staging/look-solutions-introduces-cryo-fog-at-ldi-2006" rel="noopener" target="_blank">source</a></td></tr><tr data-k="Low fog" data-s="ice fog q mdg  low fog low- or high-pressure liquid co2 versions; 0.5 to 4.5 micron particles, 100 percent duty cycle."><td class="nm">ICE FOG Q<br><span class="ex">MDG</span></td><td>Low fog</td><td>Low- or high-pressure liquid CO2 versions; 0.5 to 4.5 micron particles, 100 percent duty cycle. <a class="s" href="https://www.mdgfog.com/en/ice-fog-q" rel="noopener" target="_blank">source</a></td></tr><tr data-k="Low fog" data-s="freezefog pro le maitre  low fog liquid co2 chiller used with a g300, gforce-2 or gforce-3 fogger and low fog fluid; runs continuously."><td class="nm">Freezefog Pro<br><span class="ex">Le Maitre</span></td><td>Low fog</td><td>Liquid CO2 chiller used with a G300, GForce-2 or GForce-3 fogger and low fog fluid; runs continuously. <a class="s" href="https://lemaitreltd.com/products/smoke-fog-haze/smoke-fog-haze-machines/freezefog-pro/freezefog-pro-technical-specification1/" rel="noopener" target="_blank">source</a></td></tr><tr data-k="Low fog" data-s="lsg low smoke generator unclear; live design credits ultratec  low fog low fog unit paired with a le maitre g force 3; &quot;patented co2 conditioning process&quot; for fog curtains and waterfall effects."><td class="nm">LSG Low Smoke Generator<br><span class="ex">Unclear; Live Design credits Ultratec</span></td><td>Low fog</td><td>Low fog unit paired with a Le Maitre G Force 3; &quot;patented CO2 conditioning process&quot; for fog curtains and waterfall effects. <a class="s" href="https://www.jmfx.net/products/fog-haze-machines/lsg-low-smoke-generator" rel="noopener" target="_blank">source</a></td></tr><tr data-k="Low fog" data-s="glaciator x-stream jem 2004 low fog closed-loop refrigeration low fog in place of dry ice and co2."><td class="nm">Glaciator X-Stream<br><span class="ex">Jem · 2004</span></td><td>Low fog</td><td>Closed-loop refrigeration low fog in place of dry ice and CO2. <a class="s" href="https://www.livedesignonline.com/business-people-news/jem-glaxiator-x-stream-heavy-fog-solution" rel="noopener" target="_blank">source</a></td></tr><tr data-k="Low fog" data-s="dng-50 antari 2025 low fog ultrasonic low fog from distilled water and fog fluid, no dry ice or co2."><td class="nm">DNG-50<br><span class="ex">Antari · 2025</span></td><td>Low fog</td><td>Ultrasonic low fog from distilled water and fog fluid, no dry ice or CO2. <a class="s" href="https://www.usitt.org/news/the-dng-50-a-next-generation-low-lying-fog-without-dry-ice-or-co2-from-antari" rel="noopener" target="_blank">source</a></td></tr><tr data-k="Low fog" data-s="cloud 9 chauvet professional  low fog ultrasonic low fog combining water with standard fog fluid, continuous output."><td class="nm">Cloud 9<br><span class="ex">Chauvet Professional</span></td><td>Low fog</td><td>Ultrasonic low fog combining water with standard fog fluid, continuous output. <a class="s" href="https://chauvetprofessional.com/family/cloud-9/" rel="noopener" target="_blank">source</a></td></tr><tr data-k="Low fog" data-s="big bad lo fo blizzard lighting  low fog piezoelectric ultrasonic mister with water-based fog fluid, 3-channel dmx."><td class="nm">Big Bad Lo Fo<br><span class="ex">Blizzard Lighting</span></td><td>Low fog</td><td>Piezoelectric ultrasonic mister with water-based fog fluid, 3-channel DMX. <a class="s" href="https://www.fullcompass.com/common/files/40985-BigBadLoFoDatasheet.pdf" rel="noopener" target="_blank">source</a></td></tr><tr data-k="Low fog" data-s="nimbus chauvet dj  low fog dry ice in heated water; 17-liter tank, 10 pounds of dry ice per fill, about 6 minutes run time."><td class="nm">Nimbus<br><span class="ex">Chauvet DJ</span></td><td>Low fog</td><td>Dry ice in heated water; 17-liter tank, 10 pounds of dry ice per fill, about 6 minutes run time. <a class="s" href="https://www.chauvetdj.com/products/nimbus/" rel="noopener" target="_blank">source</a></td></tr><tr data-k="CO2" data-s="psyco2jet magicfx 2017 co2 liquid co2 jet with a motor-driven nozzle rotating 180 degrees, dmx with 10 presets; manual first released 2017."><td class="nm">PSYCO2JET<br><span class="ex">MAGICFX · 2017</span></td><td>CO2</td><td>Liquid CO2 jet with a motor-driven nozzle rotating 180 degrees, DMX with 10 presets; manual first released 2017. <a class="s" href="https://images.static-thomann.de/pics/atg/atgdata/document/manual/606148_magicfx_psyco2jet_manual.pdf" rel="noopener" target="_blank">source</a></td></tr><tr data-k="CO2" data-s="co2jet ii magicfx  co2 successor to magic fx&#x27;s first co2jet; output range up to 8 meters depending on humidity, manual on-off control."><td class="nm">CO2jet II<br><span class="ex">MAGICFX</span></td><td>CO2</td><td>Successor to MAGIC FX&#x27;s first CO2jet; output range up to 8 meters depending on humidity, manual on-off control. <a class="s" href="https://magicfx.com/products/co2jet-ii" rel="noopener" target="_blank">source</a></td></tr><tr data-k="CO2" data-s="co2 jet cannon cryofx  co2 siphon-fed solenoid jet; 35 to 50 foot column on a 50 lb siphon tank."><td class="nm">CO2 jet cannon<br><span class="ex">CryoFX</span></td><td>CO2</td><td>Siphon-fed solenoid jet; 35 to 50 foot column on a 50 lb siphon tank. <a class="s" href="https://www.cryofx.com/what-is-a-co2-jet-cannon" rel="noopener" target="_blank">source</a></td></tr><tr data-k="Other" data-s="handheld cryo gun various  other handheld gun that doubles as the regulator, on a hose to a co2 tank; a dj-booth effect."><td class="nm">Handheld cryo gun<br><span class="ex">Various</span></td><td>Other</td><td>Handheld gun that doubles as the regulator, on a hose to a CO2 tank; a DJ-booth effect. <a class="s" href="https://www.djtimes.com/2020/12/cryo-guns-mobile-dj/" rel="noopener" target="_blank">source</a></td></tr></tbody></table></div></section>
+<h3 id="how-do-makers-say-to-clean-and-maintain-a-fog-machine">How do makers say to clean and maintain a fog machine?<a class="anchor" href="#how-do-makers-say-to-clean-and-maintain-a-fog-machine" aria-label="Link to this">#</a></h3>
+<p>The enemy is a clogged heat exchanger, and the fix is in the manual. Rosco says falling output usually means the block is starting to clog, and its FAQ describes clearing it with compressed air; for the Model 1600 it sets the pressure at 35 psi or less, with the power off and the exchanger empty of fluid.<sup class="fn"><a href="#src-49" data-n="49">49</a></sup> After each use Rosco has owners remove the siphon hose, run the machine until no haze comes out, and wipe it down once cool with soap and water, not solvents.<sup class="fn"><a href="#src-49" data-n="49">49</a></sup></p>
+<p>Hazer makers build some of this in. MDG's Automatic Purging System clears the heating module after the first heating cycle and after each emission,<sup class="fn"><a href="#src-15" data-n="15">15</a></sup> the Neutron XS cleans itself on start-up,<sup class="fn"><a href="#src-58" data-n="58">58</a></sup> and the Antari HZ-500's net and filter need only a rinse in plain water.<sup class="fn"><a href="#src-54" data-n="54">54</a></sup> Look Solutions goes the other way: the Unique's vaporizer needs no cleaning, and cleaners sold for the job can damage it. Owners clean the fan's dust filter, check the fluid filter and never run the pump dry.<sup class="fn"><a href="#src-50" data-n="50">50</a></sup></p>
+<p>Then come the warnings. The Unique manual says "Fog may activate smoke detectors," wants at least 10 feet from the nozzle and 2 feet from anything flammable, and forbids running the machine from a dimmer.<sup class="fn"><a href="#src-50" data-n="50">50</a></sup> Ontario's guideline calls for a rigorous maintenance and cleaning schedule, an electrical approval label and no alterations.<sup class="fn"><a href="#src-1" data-n="1">1</a></sup> Detectors get <a href="/alarms/">their own chapter</a>, and the people breathing the haze get <a href="/health/">the health chapter</a>. For any specific machine, start with the maker's manual and safety data sheet.</p></article>
+<section class="qa"><h2>Quick answers</h2><dl><dt>Why does a fog machine keep stopping?</dt><dd>The pump runs only while the heat exchanger, the hot block inside, is hot enough. Cold fluid cools the block, so the machine stops or slows the pump until it recovers.</dd><dt>What is the difference between a fogger and a hazer?</dt><dd>A fogger makes a dense cloud by flashing fluid on a hot block. A hazer makes a much finer, longer-hanging mist meant to show light beams, sometimes using compressed air or CO2 instead of heat.</dd><dt>Is there a standard output rating for fog machines?</dt><dd>No. Rosco says there is no standard for fog machine output and rates its machines by how much fluid they use; other makers publish air-volume figures in units that do not line up.</dd><dt>Can you control a hazer from a lighting desk?</dt><dd>Yes. Most professional units take DMX512, the data signal that runs the lights, usually on two or three channels for output and fan. Some add RDM, which lets the desk find and address them remotely.</dd></dl></section>
+<p class="fix"><a href="mailto:hello@thirdpolararch.com?subject=fog.cold.fyi%20-%20machines">Spot a mistake? Tell us.</a></p>
+<nav class="pn"><a href="/history/"><span>Previous</span>From smoke pots to hazers</a><a class="nx" href="/low/"><span>Next</span>Low fog, dry ice and CO2</a></nav>
+<section class="refs"><h2>Sources for this chapter</h2><ol><li id="src-1" value="1"><a href="https://www.ontario.ca/document/safety-guidelines-live-performance-industry/fog-and-haze-effects" rel="noopener" target="_blank">Government of Ontario: Safety guidelines for the live performance industry - Fog and haze effects</a></li><li id="src-15" value="15"><a href="https://www.mdgfog.com/en/atme" rel="noopener" target="_blank">MDG: ATMe haze generator</a></li><li id="src-19" value="19"><a href="https://spectrum.rosco.com/how-a-fog-machine-works" rel="noopener" target="_blank">Rosco Spectrum (Brittney Pecor): How A Fog Machine Works</a></li><li id="src-43" value="43"><a href="https://www.mdgfog.com/en/our-museum" rel="noopener" target="_blank">MDG: Our Museum</a></li><li id="src-44" value="44"><a href="https://www.panavision.com/lighting/lighting-products/lighting-accessories/product-detail/xrf72a1-df-50-dmx-cracked-oil-machine" rel="noopener" target="_blank">Panavision: DF-50 DMX Cracked Oil Machine</a></li><li id="src-46" value="46"><a href="https://www.usitt.org/news/40-years-of-dmx512" rel="noopener" target="_blank">USITT: 40 Years of DMX512</a></li><li id="src-48" value="48"><a href="https://www.thomannmusic.com/onlineexpert_page_fog_machines_translate_funktionsprinzip.html" rel="noopener" target="_blank">Thomann: Operating principle (fog machine guide)</a></li><li id="src-49" value="49"><a href="https://au.rosco.com/node/707" rel="noopener" target="_blank">Rosco: Rosco Fog FAQs</a></li><li id="src-50" value="50"><a href="https://www.fullcompass.com/common/files/21364-LookSolutionsUnique2HazerOperatingManual.pdf" rel="noopener" target="_blank">Look Solutions: Unique2 Hazer Operating Manual</a></li><li id="src-51" value="51"><a href="https://www.chauvetdj.com/wp-content/uploads/pdf/en/hurricane-1300.pdf" rel="noopener" target="_blank">Chauvet DJ: Hurricane 1300 spec sheet</a></li><li id="src-52" value="52"><a href="https://www.thomannmusic.com/look_viper_nt_13_kw_fog_machine.htm" rel="noopener" target="_blank">Thomann (retailer listing): Look Viper NT 1.3 kW Fog Machine</a></li><li id="src-53" value="53"><a href="https://www.mdgfog.com/en/atmosphereaps?market=1" rel="noopener" target="_blank">MDG: ATMOSPHERE APS</a></li><li id="src-54" value="54"><a href="https://www.livedesignonline.com/staging/elation-introduces-antari-hz-500-dmx-hazer" rel="noopener" target="_blank">Live Design: Elation Introduces Antari HZ-500 DMX Hazer</a></li><li id="src-55" value="55"><a href="https://www.mdgfog.com/en/ice-fog-q" rel="noopener" target="_blank">MDG: ICE FOG Q</a></li><li id="src-56" value="56"><a href="https://lemaitreltd.com/products/smoke-fog-haze/smoke-fog-haze-machines/g300/" rel="noopener" target="_blank">Le Maitre: G300</a></li><li id="src-57" value="57"><a href="https://manuals.online/reel-efx/fog-machine/df-50/user-manual/23sxh" rel="noopener" target="_blank">Reel EFX: DF-50 Diffusion Hazer user manual (Manuals.online copy)</a></li><li id="src-58" value="58"><a href="https://www.jpleisure.co.uk/Data/lemaitre_NeutronXS_datasheet.pdf" rel="noopener" target="_blank">Le Maitre: Neutron XS Hazer datasheet</a></li><li id="src-59" value="59"><a href="https://antari.com/products/hz-1000" rel="noopener" target="_blank">Antari: HZ-1000 Haze Machine</a></li><li id="src-60" value="60"><a href="https://www.livedesignonline.com/product-month-le-maitre-radiance-hazer" rel="noopener" target="_blank">Live Design: Product Of The Month - Le Maitre Radiance Hazer</a></li><li id="src-61" value="61"><a href="https://www.antari.com/products/z-350" rel="noopener" target="_blank">Antari: Z-350 FAZER</a></li><li id="src-62" value="62"><a href="https://www.livedesignonline.com/news/ffp-relies-look-solutions-usa-north-american-atmospheric-effects" rel="noopener" target="_blank">Live Design (ffp announcement, June 25, 2026): ffp Relies On Look Solutions USA For North American Atmospheric Effects</a></li><li id="src-63" value="63"><a href="https://tsp.esta.org/tsp/news/news_details.php?newsID=136" rel="noopener" target="_blank">ESTA Technical Standards Program: ANSI E1.11 Is Now Available</a></li><li id="src-64" value="64"><a href="https://www.livedesignonline.com/ansi-approves-e1-11-new-dmx512" rel="noopener" target="_blank">Live Design: ANSI Approves E1.11, the New DMX512</a></li><li id="src-65" value="65"><a href="https://webstore.ansi.org/preview-pages/ESTA/preview_ANSI+E1.20-2006.pdf" rel="noopener" target="_blank">ANSI / ESTA: ANSI E1.20-2006, Entertainment Technology - RDM - Remote Device Management over DMX512 Networks (preview)</a></li><li id="src-66" value="66"><a href="https://tsp.esta.org/new/news/news_details.php?newsID=199" rel="noopener" target="_blank">ESTA Technical Standards Program: ANSI E1.20-2006 Remote Device Management (RDM) Is Here</a></li><li id="src-67" value="67"><a href="https://images.static-thomann.de/pics/atg/atgdata/document/manual/606148_magicfx_psyco2jet_manual.pdf" rel="noopener" target="_blank">MAGIC FX: PSYCO2JET user manual</a></li></ol></section>
+</main></div><footer class="foot"><div class="foot-in"><p class="k">More deep dives from cold.fyi</p><ul class="sis"><li><a href="https://alarm.cold.fyi/">The Alarm</a> <span>- how cities raise the alarm</span></li><li><a href="https://rider.cold.fyi/">The Rider</a> <span>- what&#x27;s really in an artist rider</span></li><li><a href="https://screen.cold.fyi/">The Screen</a> <span>- how screens and show visuals work</span></li><li><a href="https://tape.cold.fyi/">The Tape</a> <span>- how magnetic tape works</span></li><li><a href="https://neon.cold.fyi/">The Neon</a> <span>- how signs light up the world</span></li><li><a href="https://merch.cold.fyi/">The Merch</a> <span>- the band t-shirt economy</span></li><li><a href="https://split.cold.fyi/">The Split</a> <span>- how a song gets paid</span></li><li><a href="https://flyer.cold.fyi/">The Flyer</a> <span>- gig posters and party flyers</span></li><li><a href="https://stack.cold.fyi/">The Stack</a> <span>- how sound systems work</span></li><li><a href="https://run.cold.fyi/">The Run</a> <span>- how touring works</span></li><li><a href="https://exit.cold.fyi/">The Exit</a> <span>- the American highway exit and the strip mall</span></li><li><a href="https://finale.cold.fyi/">The Finale</a> <span>- how fireworks work</span></li><li><a href="https://beam.cold.fyi/">The Beam</a> <span>- how lasers work</span></li><li><a href="https://noise.cold.fyi/">The Noise</a> <span>- every sound in a city</span></li><li><a href="https://wristband.cold.fyi/">The Wristband</a> <span>- how music festivals work</span></li><li><a href="https://showfile.cold.fyi/">The Show File</a> <span>- how a dance music show is made</span></li><li><a href="https://flip.cold.fyi/">The Flip</a> <span>- how sampling works</span></li><li><a href="https://groove.cold.fyi/">The Groove</a> <span>- how a vinyl record is made</span></li><li><a href="https://radiowheel.cold.fyi/">The Radio Wheel</a> <span>- every GTA radio station, song and talk show</span></li><li><a href="https://polo.cold.fyi/">Polo</a> <span>- how Coachella works</span></li><li><a href="https://lastcall.cold.fyi/">Last Call</a> <span>- how nightlife works</span></li><li><a href="https://tickets.cold.fyi/">The Ticket</a> <span>- how a concert ticket gets from artist to fan</span></li><li><a href="https://airwaves.cold.fyi/">The Airwaves</a> <span>- every radio signal over a city</span></li><li><a href="https://streetcode.cold.fyi/">Street Code</a> <span>- every mark on the street</span></li><li><a href="https://works.cold.fyi/">How a City Works</a> <span>- the systems under every street</span></li><li><a href="https://penamnesty.cold.fyi/">The Pens Went Away</a> <span>- pharma swag</span></li></ul>
+<p>made with &lt;3 in boston · <a href="https://thirdpolararch.com">Third Polar Arch</a> · Independent. Not affiliated with any maker, venue, union or agency named here. General information, not medical, legal or safety advice. Follow the maker's manual, the safety data sheet and your local fire authority. General information, not legal advice.
+<a href="/corrections/">Corrections</a> · <a href="/sources/">All 218 sources</a> · <a href="/llms.txt">llms.txt</a> · <a href="mailto:hello@thirdpolararch.com?subject=fog.cold.fyi">hello@thirdpolararch.com</a></p><span class="px-note">A Meta pixel counts visits from our ads - <a href="https://thirdpolararch.com/privacy">what we collect</a>.</span></div></footer>
+<script>(function () {
+  "use strict";
+  var $ = function (id) { return document.getElementById(id); };
+  var all = function (sel, root) { return [].slice.call((root || document).querySelectorAll(sel)); };
+  var norm = function (s) { return (s || "").normalize("NFKD").replace(/[̀-ͯ]/g, "").toLowerCase(); };
+  function readJSON(id) { try { return JSON.parse($(id).textContent); } catch (e) { return null; } }
+  function store(k, v) { try { if (v === undefined) return localStorage.getItem(k); localStorage.setItem(k, v); } catch (e) { return null; } }
+
+  /* theme: system by default, remembered per viewer */
+  var tb = $("theme-btn"), root = document.documentElement;
+  function isDark() { var t = root.dataset.theme; return t ? t === "dark" : window.matchMedia("(prefers-color-scheme: dark)").matches; }
+  function label() { if (tb) tb.textContent = isDark() ? "House lights" : "Lights down"; }
+  if (tb) { label(); tb.addEventListener("click", function () { var n = isDark() ? "light" : "dark"; root.dataset.theme = n; store("fog-theme", n); label(); }); }
+
+  /* reading progress */
+  var pr = $("progress");
+  if (pr) window.addEventListener("scroll", function () {
+    var h = document.documentElement, max = h.scrollHeight - h.clientHeight;
+    pr.style.width = (max > 0 ? (h.scrollTop / max) * 100 : 0) + "%";
+  }, { passive: true });
+
+  /* footnotes: hover or focus shows the source title */
+  all("sup.fn a").forEach(function (a) {
+    var li = $("src-" + a.dataset.n); if (li) a.title = li.textContent.trim();
+  });
+
+  /* chip groups + search filter helper */
+  function filter(input, chipsSel, items, attrS, attrK) {
+    var q = $(input), k = "", chips = all(chipsSel);
+    function go() {
+      var t = norm(q ? q.value.trim() : ""), n = 0;
+      items.forEach(function (el) {
+        var m = (!t || norm(el.dataset[attrS] || el.textContent).indexOf(t) > -1) && (!k || el.dataset[attrK] === k);
+        el.classList.toggle("hide", !m); if (m) n++;
+      });
+      return n;
+    }
+    chips.forEach(function (b) { b.addEventListener("click", function () { k = b.dataset[attrK]; chips.forEach(function (x) { x.setAttribute("aria-pressed", x === b ? "true" : "false"); }); after(go()); }); });
+    var cnt = null, after = function (n) { if (cnt) cnt.textContent = n + " of " + items.length; };
+    if (q) q.addEventListener("input", function () { after(go()); });
+    return function (c) { cnt = c; after(go()); };
+  }
+  [["ge", "#gear"], ["fl", "#fluids"], ["ru", "#rules"], ["sc", "#scenes"]].forEach(function (t) {
+    var rows = all("#" + t[0] + "-list tr");
+    if (rows.length) filter(t[0] + "-q", t[1] + " .chips button", rows, "s", "k")($(t[0] + "-cnt"));
+  });
+  var gl = all("#gl-list li");
+  if (gl.length) filter("gl-q", "#glossary .chips button", gl, "s", "x")(null);
+  var tl = all("#tl-list li");
+  if (tl.length) filter(null, "#timeline .chips button", tl, "s", "era")(null);
+
+  /* the haze: one fixture over a dark stage; the beam only shows when there is something in the air */
+  var hz = $("hzc");
+  if (hz) {
+    var g = hz.getContext("2d"), W = hz.width, H = hz.height, rng = $("hz-r"), out = $("hz-o");
+    var still = window.matchMedia && window.matchMedia("(prefers-reduced-motion: reduce)").matches;
+    var level = 0, shown = 0, aim = 0.18, target = 0.18, t0 = performance.now(), last = 0;
+    /* a soft cloud texture, drawn once, scrolled for drift */
+    var tex = document.createElement("canvas"); tex.width = 256; tex.height = 192;
+    var tg = tex.getContext("2d"), seed = 7;
+    function rnd() { seed = (seed * 16807) % 2147483647; return seed / 2147483647; }
+    tg.fillStyle = "#000"; tg.fillRect(0, 0, 256, 192);
+    for (var k = 0; k < 180; k++) {
+      var x = rnd() * 256, y = rnd() * 192, r = 14 + rnd() * 46, a = .05 + rnd() * .09;
+      for (var ox = -256; ox <= 256; ox += 256) for (var oy = -192; oy <= 192; oy += 192) {
+        var gr = tg.createRadialGradient(x + ox, y + oy, 0, x + ox, y + oy, r);
+        gr.addColorStop(0, "rgba(255,255,255," + a + ")"); gr.addColorStop(1, "rgba(255,255,255,0)");
+        tg.fillStyle = gr; tg.fillRect(x + ox - r, y + oy - r, r * 2, r * 2);
+      }
+    }
+    function fog(x, y, w, h, off, alpha) {
+      g.globalAlpha = alpha;
+      var sx = ((off % 256) + 256) % 256;
+      for (var ix = -1; ix < Math.ceil(w / 512) + 1; ix++) g.drawImage(tex, x + ix * 512 - sx * 2, y, 512, h);
+      g.globalAlpha = 1;
+    }
+    function frame(now) {
+      var dt = Math.min(64, now - (last || now)); last = now;
+      shown += (level - shown) * Math.min(1, dt / 220);
+      aim += (target - aim) * Math.min(1, dt / 260);
+      var T = still ? 0 : (now - t0) / 1000, hzv = shown / 100;
+      g.globalCompositeOperation = "source-over";
+      g.fillStyle = "#050608"; g.fillRect(0, 0, W, H);
+      /* truss and fixture */
+      var fx = W * .5, fy = 34, ang = aim, floorY = H - 48, len = (floorY - fy) / Math.cos(ang);
+      var ex = fx + Math.sin(ang) * len, spread = .16;
+      var lx = fx + Math.sin(ang - spread) * len, rx = fx + Math.sin(ang + spread) * len;
+      g.fillStyle = "#14171d"; g.fillRect(0, 18, W, 8);
+      /* floor */
+      var fl = g.createLinearGradient(0, floorY, 0, H); fl.addColorStop(0, "#14161b"); fl.addColorStop(1, "#08090c");
+      g.fillStyle = fl; g.fillRect(0, floorY, W, H - floorY);
+      /* the pool of light on the floor always shows */
+      var pw = Math.abs(rx - lx) * .62 + 30;
+      var pool = g.createRadialGradient(ex, floorY + 6, 0, ex, floorY + 6, pw);
+      pool.addColorStop(0, "rgba(255,214,150,.85)"); pool.addColorStop(.55, "rgba(255,190,110,.25)"); pool.addColorStop(1, "rgba(255,190,110,0)");
+      g.save(); g.translate(0, floorY + 6); g.scale(1, .22); g.translate(0, -(floorY + 6)); g.fillStyle = pool; g.fillRect(ex - pw, floorY + 6 - pw, pw * 2, pw * 2); g.restore();
+      /* room haze: faint everywhere */
+      if (hzv > 0) { g.globalCompositeOperation = "screen"; fog(0, 0, W, floorY, T * 9, hzv * .1); }
+      /* the beam: only what the haze catches */
+      if (hzv > 0) {
+        g.save(); g.beginPath(); g.moveTo(fx - 6, fy); g.lineTo(fx + 6, fy); g.lineTo(rx, floorY + 4); g.lineTo(lx, floorY + 4); g.closePath(); g.clip();
+        var bg = g.createLinearGradient(fx, fy, ex, floorY);
+        bg.addColorStop(0, "rgba(255,226,180," + (.34 * hzv) + ")"); bg.addColorStop(1, "rgba(255,190,110," + (.2 * hzv) + ")");
+        g.globalCompositeOperation = "screen"; g.fillStyle = bg; g.fillRect(0, 0, W, H);
+        fog(0, 0, W, floorY + 4, T * 14, Math.min(1, hzv * 1.6)); fog(0, 0, W, floorY + 4, -T * 6 + 90, Math.min(1, hzv * .9));
+        g.restore();
+      }
+      g.globalCompositeOperation = "source-over";
+      /* the fixture itself */
+      g.save(); g.translate(fx, fy); g.rotate(-ang);
+      g.fillStyle = "#2a2e36"; g.fillRect(-13, -14, 26, 22); g.fillStyle = "#ffe2b4"; g.fillRect(-9, 6, 18, 4); g.restore();
+      g.fillStyle = "#3a3f49"; g.fillRect(fx - 3, 18, 6, 12);
+      if (!still || Math.abs(level - shown) > .5 || Math.abs(target - aim) > .002) requestAnimationFrame(frame);
+      else running = false;
+    }
+    var running = false;
+    function kick() { if (!running) { running = true; last = 0; requestAnimationFrame(frame); } }
+    rng.addEventListener("input", function () { level = +rng.value; out.textContent = rng.value + "%"; kick(); });
+    function point(e) { var b = hz.getBoundingClientRect(), x = ((e.clientX - b.left) / b.width) * W; target = Math.max(-.62, Math.min(.62, Math.atan2(x - W * .5, H - 82))); kick(); }
+    hz.addEventListener("pointermove", point); hz.addEventListener("pointerdown", point);
+    kick();
+  }
+  /* quiz */
+  var qd = readJSON("quiz-data"), qz = $("quiz");
+  if (qd && qz) {
+    var score = 0, done = 0;
+    qd.forEach(function (q, i) {
+      var d = document.createElement("div"); d.className = "q";
+      d.innerHTML = "<p><b>" + (i + 1) + ".</b> " + q.q.replace(/</g, "&lt;") + "</p>";
+      q.options.forEach(function (o, j) {
+        var b = document.createElement("button"); b.type = "button"; b.textContent = o;
+        b.addEventListener("click", function () {
+          if (d.dataset.done) return; d.dataset.done = 1; done++;
+          if (j === q.answer) { score++; b.classList.add("right"); } else { b.classList.add("wrong"); d.querySelectorAll("button")[q.answer].classList.add("right"); }
+          var w = document.createElement("p"); w.className = "why";
+          w.innerHTML = q.why.replace(/</g, "&lt;") + (q.section ? ' <a href="/' + q.section + '/">Read more</a>' : "") + (done === qd.length ? " <b>Score: " + score + " of " + qd.length + ".</b>" : "");
+          d.appendChild(w);
+        });
+        d.appendChild(b);
+      });
+      qz.appendChild(d);
+    });
+  }
+})();
+</script></body></html>

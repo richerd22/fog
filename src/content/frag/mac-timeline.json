@@ -1,0 +1,93 @@
+[
+ {
+  "date": "1977",
+  "label": "Le Maitre founded",
+  "detail": "Le Maitre describes itself as the home of pyrotechnics and special effects \"since 1977.\"",
+  "source_url": "https://lemaitreltd.com/products/smoke-fog-haze/smoke-fog-haze-machines/neutron/",
+  "era": "1960-1999"
+ },
+ {
+  "date": "1980",
+  "label": "MDG Max 3000",
+  "detail": "The first machine on MDG's museum timeline.",
+  "source_url": "https://www.mdgfog.com/en/our-museum",
+  "era": "1960-1999"
+ },
+ {
+  "date": "1986",
+  "label": "DMX512 conceived",
+  "detail": "DMX512 is conceived at the USITT conference in Oakland, California. The lighting signal later runs fog machines and hazers too.",
+  "source_url": "https://www.usitt.org/news/40-years-of-dmx512",
+  "era": "1960-1999"
+ },
+ {
+  "date": "1994",
+  "label": "MDG Atmosphere",
+  "detail": "First Atmosphere hazer on MDG's timeline.",
+  "source_url": "https://www.mdgfog.com/en/our-museum",
+  "era": "1960-1999"
+ },
+ {
+  "date": "1996",
+  "label": "MDG Ice Fog Cooling System",
+  "detail": "MDG adds a cooling system that turns its fog into low fog.",
+  "source_url": "https://www.mdgfog.com/en/our-museum",
+  "era": "1960-1999"
+ },
+ {
+  "date": "2004-01-26",
+  "label": "Jem Glaciator X-Stream",
+  "detail": "A low fogger that chills with refrigeration instead of dry ice or CO2.",
+  "source_url": "https://www.livedesignonline.com/business-people-news/jem-glaxiator-x-stream-heavy-fog-solution",
+  "era": "2000-now"
+ },
+ {
+  "date": "2004-11-08",
+  "label": "ANSI E1.11",
+  "detail": "The ANSI Board of Standards Review approves ANSI E1.11-2004, USITT DMX512-A.",
+  "source_url": "https://www.livedesignonline.com/ansi-approves-e1-11-new-dmx512",
+  "era": "2000-now"
+ },
+ {
+  "date": "2005-08-15",
+  "label": "Radiance ships",
+  "detail": "Le Maitre's glycerol-based Radiance hazer begins shipping; LDI 2005 Product of the Year.",
+  "source_url": "https://www.livedesignonline.com/product-month-le-maitre-radiance-hazer",
+  "era": "2000-now"
+ },
+ {
+  "date": "2006-03-31",
+  "label": "RDM approved",
+  "detail": "ANSI approves E1.20, Remote Device Management, adding two-way communication to DMX512.",
+  "source_url": "https://webstore.ansi.org/preview-pages/ESTA/preview_ANSI+E1.20-2006.pdf",
+  "era": "2000-now"
+ },
+ {
+  "date": "2006-11-02",
+  "label": "Look Solutions Cryo-Fog",
+  "detail": "Liquid CO2 low fogger introduced at LDI 2006.",
+  "source_url": "https://www.livedesignonline.com/staging/look-solutions-introduces-cryo-fog-at-ldi-2006",
+  "era": "2000-now"
+ },
+ {
+  "date": "2008-02-13",
+  "label": "Beauty and the Beast swap",
+  "detail": "The Mexico City production runs four Cryo-Fog units for low smoke, replacing the liquid nitrogen machines it opened with.",
+  "source_url": "https://www.livedesignonline.com/theatre/look-solutions-provides-smoke-beauty-and-beast",
+  "era": "2000-now"
+ },
+ {
+  "date": "2008-07-30",
+  "label": "Antari HZ-500",
+  "detail": "Elation announces Antari's compressor hazer, which needs no warm-up.",
+  "source_url": "https://www.livedesignonline.com/staging/elation-introduces-antari-hz-500-dmx-hazer",
+  "era": "2000-now"
+ },
+ {
+  "date": "2025-11-04",
+  "label": "Antari DNG-50",
+  "detail": "Ultrasonic low fog without dry ice or CO2 announced.",
+  "source_url": "https://www.usitt.org/news/the-dng-50-a-next-generation-low-lying-fog-without-dry-ice-or-co2-from-antari",
+  "era": "2000-now"
+ }
+]

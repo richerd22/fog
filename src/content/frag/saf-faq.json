@@ -1,0 +1,42 @@
+[
+ {
+  "q": "Is stage fog safe to breathe?",
+  "a": "NIOSH found no evidence that fog at the levels measured on Broadway caused occupational asthma, but noted it can irritate some people. Later studies linked peak or heavy exposure to throat and airway irritation, so the rules focus on keeping peaks down.",
+  "section": "health"
+ },
+ {
+  "q": "What are the Actors' Equity fog limits?",
+  "a": "Exposure limits of 40 mg per cubic meter for glycol, 25 for mineral oil and 50 for glycerol. Productions use time and distance charts or air sampling to stay under them.",
+  "section": "health"
+ },
+ {
+  "q": "Does fog affect singers' voices?",
+  "a": "The risk is in the peaks. The Mount Sinai and ENVIRON study, in Live Design's account, found risk at elevated or peak levels of glycol smoke and mineral oil; ENVIRON's 2001 guidelines say that if peaks are avoided, actors' health and vocal abilities should not be harmed.",
+  "section": "health"
+ },
+ {
+  "q": "Is dry ice fog dangerous?",
+  "a": "The danger is the carbon dioxide behind it, which can displace oxygen and pool in pits and low rooms. Official guidance warns against using dry ice in enclosed spaces and against crouching or lying down in the fog.",
+  "section": "health"
+ },
+ {
+  "q": "Will a fog machine set off a smoke detector?",
+  "a": "Often, yes. Smoke detectors respond to airborne particles, and haze is particles; photoelectric detectors are especially sensitive to light-colored ones.",
+  "section": "alarms"
+ },
+ {
+  "q": "Do you need a permit to use haze?",
+  "a": "In some places, yes. New York's fire department requires a permit for smoke, fog and haze effects, Miami Beach runs its own haze permit for assembly buildings, and Massachusetts lists fog and haze among the permits needed at film and TV production facilities.",
+  "section": "alarms"
+ },
+ {
+  "q": "Who can turn off a fire alarm for a show?",
+  "a": "Only people authorized by the building owner and the local fire authority, under that authority's procedure, usually with a fire watch posted. Disabling detection outside that process is prohibited.",
+  "section": "alarms"
+ },
+ {
+  "q": "What is a fire watch?",
+  "a": "People posted to look for fire while part of the automatic alarm system is interrupted. Fire authorities set how many are needed.",
+  "section": "alarms"
+ }
+]

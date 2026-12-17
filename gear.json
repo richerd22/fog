@@ -1,0 +1,226 @@
+[
+ {
+  "name": "Hurricane 1300",
+  "maker": "Chauvet DJ",
+  "kind": "Fogger",
+  "year": "",
+  "what": "Water-based fogger; 5-minute heat-up, 125 ml of fluid a minute, maker-rated 20,000 cfm.",
+  "source_url": "https://www.chauvetdj.com/wp-content/uploads/pdf/en/hurricane-1300.pdf"
+ },
+ {
+  "name": "G300",
+  "maker": "Le Maitre",
+  "kind": "Fogger",
+  "year": "",
+  "what": "Dual-mode water-based smoke and haze machine; maker-rated 51,000 cubic meters an hour; power port for a Freezefog Pro or LSG low fog unit.",
+  "source_url": "https://lemaitreltd.com/products/smoke-fog-haze/smoke-fog-haze-machines/g300/"
+ },
+ {
+  "name": "Viper NT",
+  "maker": "Look Solutions",
+  "kind": "Fogger",
+  "year": "",
+  "what": "1,300 W fogger; output in 99 steps, about 7 minutes to heat, DMX and 0-10 V control (retailer listing).",
+  "source_url": "https://www.thomannmusic.com/look_viper_nt_13_kw_fog_machine.htm"
+ },
+ {
+  "name": "Vapour Plus",
+  "maker": "Rosco",
+  "kind": "Fogger",
+  "year": "",
+  "what": "Runs about 60 seconds at maximum and continuously at around 45 percent output; air input for cleaning.",
+  "source_url": "https://spectrum.rosco.com/how-a-fog-machine-works"
+ },
+ {
+  "name": "Max 3000",
+  "maker": "MDG",
+  "kind": "Fogger",
+  "year": "1980",
+  "what": "The first entry, dated 1980, on MDG's museum timeline.",
+  "source_url": "https://www.mdgfog.com/en/our-museum"
+ },
+ {
+  "name": "Z-350 FAZER",
+  "maker": "Antari",
+  "kind": "Fogger",
+  "year": "",
+  "what": "Sold under a \"fazer\" name; about 4.5 minutes warm-up, 3 ml of fluid a minute, dense or thin fluids.",
+  "source_url": "https://www.antari.com/products/z-350"
+ },
+ {
+  "name": "ATMOSPHERE APS",
+  "maker": "MDG",
+  "kind": "Hazer",
+  "year": "1994",
+  "what": "Mineral-oil haze fluid pushed by CO2; 0.5 to 0.7 micron particles, 100 percent duty cycle, automatic purging system. The year is MDG's date for the first Atmosphere.",
+  "source_url": "https://www.mdgfog.com/en/atmosphereaps?market=1"
+ },
+ {
+  "name": "ATMe",
+  "maker": "MDG",
+  "kind": "Hazer",
+  "year": "",
+  "what": "MDG's evolution of the ATMOSPHERE APS; three DMX channels, RDM compliant, 0.5 to 0.7 micron particles.",
+  "source_url": "https://www.mdgfog.com/en/atme"
+ },
+ {
+  "name": "Unique 2",
+  "maker": "Look Solutions",
+  "kind": "Hazer",
+  "year": "",
+  "what": "Water-based hazer with separately controlled pump and fan, about 60 seconds warm-up, two DMX channels.",
+  "source_url": "https://www.fullcompass.com/common/files/21364-LookSolutionsUnique2HazerOperatingManual.pdf"
+ },
+ {
+  "name": "Neutron XS",
+  "maker": "Le Maitre",
+  "kind": "Hazer",
+  "year": "",
+  "what": "Sugar-based haze fluid, S.T.A.R. technology, microprocessor controlled, self-cleaning on start-up, 25 cc of fluid an hour.",
+  "source_url": "https://www.jpleisure.co.uk/Data/lemaitre_NeutronXS_datasheet.pdf"
+ },
+ {
+  "name": "Radiance",
+  "maker": "Le Maitre",
+  "kind": "Hazer",
+  "year": "2005",
+  "what": "Hazer with glycerol-based fluid and DMX control of output and fan; LDI 2005 Product of the Year; shipping began August 15, 2005.",
+  "source_url": "https://www.livedesignonline.com/product-month-le-maitre-radiance-hazer"
+ },
+ {
+  "name": "HZ-500",
+  "maker": "Antari",
+  "kind": "Hazer",
+  "year": "2008",
+  "what": "Compressor hazer with no warm-up; announced at 3,000 cubic feet per minute and one liter of fluid over 20 hours.",
+  "source_url": "https://www.livedesignonline.com/staging/elation-introduces-antari-hz-500-dmx-hazer"
+ },
+ {
+  "name": "HZ-1000",
+  "maker": "Antari",
+  "kind": "Hazer",
+  "year": "",
+  "what": "Single or dual compressor modes, 6.4-liter tank, 2.2 ml of fluid a minute at full output.",
+  "source_url": "https://antari.com/products/hz-1000"
+ },
+ {
+  "name": "DF-50",
+  "maker": "Reel EFX",
+  "kind": "Hazer",
+  "year": "",
+  "what": "Diffusion or \"cracked oil\" hazer; manual specifies food-grade mineral oil and droplets of about 1 micron or less.",
+  "source_url": "https://manuals.online/reel-efx/fog-machine/df-50/user-manual/23sxh"
+ },
+ {
+  "name": "Hazemaker",
+  "maker": "Rosco",
+  "kind": "Hazer",
+  "year": "",
+  "what": "Glycol fluid and compressed air instead of heat, as an alternative to mineral oil.",
+  "source_url": "https://au.rosco.com/node/707"
+ },
+ {
+  "name": "Cryo-Fog",
+  "maker": "Look Solutions",
+  "kind": "Low fog",
+  "year": "2006",
+  "what": "Low-Fog fluid and an external liquid CO2 tank, making low fog at the nozzle; introduced at LDI 2006.",
+  "source_url": "https://www.livedesignonline.com/staging/look-solutions-introduces-cryo-fog-at-ldi-2006"
+ },
+ {
+  "name": "ICE FOG Q",
+  "maker": "MDG",
+  "kind": "Low fog",
+  "year": "",
+  "what": "Low- or high-pressure liquid CO2 versions; 0.5 to 4.5 micron particles, 100 percent duty cycle.",
+  "source_url": "https://www.mdgfog.com/en/ice-fog-q"
+ },
+ {
+  "name": "Freezefog Pro",
+  "maker": "Le Maitre",
+  "kind": "Low fog",
+  "year": "",
+  "what": "Liquid CO2 chiller used with a G300, GForce-2 or GForce-3 fogger and low fog fluid; runs continuously.",
+  "source_url": "https://lemaitreltd.com/products/smoke-fog-haze/smoke-fog-haze-machines/freezefog-pro/freezefog-pro-technical-specification1/"
+ },
+ {
+  "name": "LSG Low Smoke Generator",
+  "maker": "Unclear; Live Design credits Ultratec",
+  "kind": "Low fog",
+  "year": "",
+  "what": "Low fog unit paired with a Le Maitre G Force 3; \"patented CO2 conditioning process\" for fog curtains and waterfall effects.",
+  "source_url": "https://www.jmfx.net/products/fog-haze-machines/lsg-low-smoke-generator"
+ },
+ {
+  "name": "Glaciator X-Stream",
+  "maker": "Jem",
+  "kind": "Low fog",
+  "year": "2004",
+  "what": "Closed-loop refrigeration low fog in place of dry ice and CO2.",
+  "source_url": "https://www.livedesignonline.com/business-people-news/jem-glaxiator-x-stream-heavy-fog-solution"
+ },
+ {
+  "name": "DNG-50",
+  "maker": "Antari",
+  "kind": "Low fog",
+  "year": "2025",
+  "what": "Ultrasonic low fog from distilled water and fog fluid, no dry ice or CO2.",
+  "source_url": "https://www.usitt.org/news/the-dng-50-a-next-generation-low-lying-fog-without-dry-ice-or-co2-from-antari"
+ },
+ {
+  "name": "Cloud 9",
+  "maker": "Chauvet Professional",
+  "kind": "Low fog",
+  "year": "",
+  "what": "Ultrasonic low fog combining water with standard fog fluid, continuous output.",
+  "source_url": "https://chauvetprofessional.com/family/cloud-9/"
+ },
+ {
+  "name": "Big Bad Lo Fo",
+  "maker": "Blizzard Lighting",
+  "kind": "Low fog",
+  "year": "",
+  "what": "Piezoelectric ultrasonic mister with water-based fog fluid, 3-channel DMX.",
+  "source_url": "https://www.fullcompass.com/common/files/40985-BigBadLoFoDatasheet.pdf"
+ },
+ {
+  "name": "Nimbus",
+  "maker": "Chauvet DJ",
+  "kind": "Low fog",
+  "year": "",
+  "what": "Dry ice in heated water; 17-liter tank, 10 pounds of dry ice per fill, about 6 minutes run time.",
+  "source_url": "https://www.chauvetdj.com/products/nimbus/"
+ },
+ {
+  "name": "PSYCO2JET",
+  "maker": "MAGICFX",
+  "kind": "CO2",
+  "year": "2017",
+  "what": "Liquid CO2 jet with a motor-driven nozzle rotating 180 degrees, DMX with 10 presets; manual first released 2017.",
+  "source_url": "https://images.static-thomann.de/pics/atg/atgdata/document/manual/606148_magicfx_psyco2jet_manual.pdf"
+ },
+ {
+  "name": "CO2jet II",
+  "maker": "MAGICFX",
+  "kind": "CO2",
+  "year": "",
+  "what": "Successor to MAGIC FX's first CO2jet; output range up to 8 meters depending on humidity, manual on-off control.",
+  "source_url": "https://magicfx.com/products/co2jet-ii"
+ },
+ {
+  "name": "CO2 jet cannon",
+  "maker": "CryoFX",
+  "kind": "CO2",
+  "year": "",
+  "what": "Siphon-fed solenoid jet; 35 to 50 foot column on a 50 lb siphon tank.",
+  "source_url": "https://www.cryofx.com/what-is-a-co2-jet-cannon"
+ },
+ {
+  "name": "Handheld cryo gun",
+  "maker": "Various",
+  "kind": "Other",
+  "year": "",
+  "what": "Handheld gun that doubles as the regulator, on a hose to a CO2 tank; a DJ-booth effect.",
+  "source_url": "https://www.djtimes.com/2020/12/cryo-guns-mobile-dj/"
+ }
+]

@@ -1,0 +1,32 @@
+[
+ {
+  "title": "HSE: Smoke and vapour effects used in entertainment",
+  "url": "https://www.hse.gov.uk/PUBNS/etis3.pdf",
+  "why": "The UK regulator's short sheet on fog, haze, dry ice and CO2 hazards."
+ },
+ {
+  "title": "Ontario: Fog and haze effects",
+  "url": "https://www.ontario.ca/document/safety-guidelines-live-performance-industry/fog-and-haze-effects",
+  "why": "A government checklist covering low fog, cryogens, machine upkeep and fire alarms."
+ },
+ {
+  "title": "ESTA: Monitoring Oxygen",
+  "url": "https://tsp.esta.org/tsp/working_groups/FS/docs/How_to_Monitor_Oxygen.pdf",
+  "why": "Where and when to measure oxygen around liquid nitrogen fog."
+ },
+ {
+  "title": "Rosco: How a fog machine works",
+  "url": "https://spectrum.rosco.com/how-a-fog-machine-works",
+  "why": "A maker's plain explainer of heat exchangers, pumps and fluid."
+ },
+ {
+  "title": "Compressed Gas Association: Dry Ice Safety",
+  "url": "https://cganet.com/dry-ice-safety/",
+  "why": "The gas industry's own dry ice facts and warnings."
+ },
+ {
+  "title": "NIOSH Pocket Guide: Carbon dioxide",
+  "url": "https://www.cdc.gov/niosh/npg/npgd0103.html",
+  "why": "The US exposure limits and symptoms for CO2."
+ }
+]

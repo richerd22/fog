@@ -1,0 +1,98 @@
+[
+ {
+  "term": "fog sculpture",
+  "definition": "An artwork made of artificial fog, shaped by nozzle placement, wind and weather instead of a fixed form.",
+  "section": "art",
+  "source_url": "https://nakaya.hausderkunst.de/art-and-nature"
+ },
+ {
+  "term": "E.A.T. (Experiments in Art and Technology)",
+  "definition": "Experiments in Art and Technology, a group of artists and engineers formed in 1966; Robert Rauschenberg and Billy Klüver were key founders, and Fujiko Nakaya joined that year.",
+  "section": "art",
+  "source_url": "https://www.getty.edu/podcasts/recording-artists/fujiko-nakaya/"
+ },
+ {
+  "term": "impaction-pin nozzle",
+  "definition": "A fog nozzle that sprays water through a tiny orifice onto the point of a pin, breaking it into droplets of about 15 to 20 microns.",
+  "section": "art",
+  "source_url": "https://www.meefog.com/2023/01/20/exploratorium"
+ },
+ {
+  "term": "micron",
+  "definition": "One millionth of a meter; droplet sizes for water fog sculptures are quoted around 15 to 20 microns.",
+  "section": "art",
+  "source_url": "https://www.smithsonianmag.com/science-nature/an-artist-creates-artificial-fog-in-san-francisco-24339206/"
+ },
+ {
+  "term": "fog screen",
+  "definition": "A thin, flat, translucent sheet of dry fog held in a non-turbulent airflow, used as a walk-through projection surface.",
+  "section": "art",
+  "source_url": "https://lemelson.mit.edu/resources/ismo-rakkolainen"
+ },
+ {
+  "term": "laminar airflow",
+  "definition": "Air moving in parallel streams that do not mix; it keeps a fog screen flat.",
+  "section": "art",
+  "source_url": "https://lemelson.mit.edu/resources/ismo-rakkolainen"
+ },
+ {
+  "term": "mist screen",
+  "definition": "A projection surface made of water spray, as used in Disneyland's Fantasmic! from 1992.",
+  "section": "art",
+  "source_url": "https://d23.com/a-to-z/fantasmic/"
+ },
+ {
+  "term": "special amusement building",
+  "definition": "The NFPA Life Safety Code term covering haunted houses, described as having confusing paths and exits by the nature of their design and effects.",
+  "section": "art",
+  "source_url": "https://sfm.illinois.gov/content/dam/soi/en/web/sfm/sfmdocuments/documents/special-amusement-buildings-fact-sheet.pdf"
+ },
+ {
+  "term": "e-button",
+  "definition": "An emergency stop button in a haunted attraction that, under Texas best-practice guidance, turns on house or emergency lighting and stops all sound and visual effects, including fog.",
+  "section": "art",
+  "source_url": "https://tdi.texas.gov/fire/haunted-house-builders-operators.html"
+ },
+ {
+  "term": "water-based fluid",
+  "definition": "Maker shorthand for fog or haze fluid whose active ingredients, usually glycols or sugar, are dissolved in water.",
+  "section": "next",
+  "source_url": "https://www.mdgfog.com/en/fluids"
+ },
+ {
+  "term": "white mineral oil",
+  "definition": "A highly refined oil used as the base of some haze fluids, such as MDG Neutral Fluid.",
+  "section": "next",
+  "source_url": "https://www.mdgfog.com/en/mdg-neutral-fluid"
+ },
+ {
+  "term": "triethylene glycol",
+  "definition": "A glycol listed in many fog fluid safety data sheets, including Rosco Fog Fluid and Ultratec Maxi Fog Fluid.",
+  "section": "next",
+  "source_url": "https://au.rosco.com/sites/default/files/content/resource/2023-08/Rosco_Fog_Fluid_SDS_063022_V1.pdf"
+ },
+ {
+  "term": "calibration factor",
+  "definition": "A multiplier that converts an aerosol monitor's dust-equivalent reading into the true concentration for a specific fog machine and fluid.",
+  "section": "next",
+  "source_url": "https://tsp.esta.org/tsp/working_groups/FS/docs/Ramboll_calibration_factors_Updated_June2023.pdf"
+ },
+ {
+  "term": "RDM",
+  "definition": "Remote Device Management, a two-way extension of DMX; MDG's theONE has a DMX/RDM connector.",
+  "section": "next",
+  "source_url": "https://www.mdgfog.com/en/theone"
+ },
+ {
+  "term": "reaffirmation",
+  "definition": "A standards review that keeps a standard in force without changing it; ANSI E1.5 and E1.29 went to public review for reaffirmation in 2018 and 2023.",
+  "section": "next",
+  "source_url": "https://tsp.esta.org/tsp/StandardsWatch/Swatch11a2023.pdf"
+ },
+ {
+  "term": "safety data sheet (SDS)",
+  "definition": "The maker's document listing a product's ingredients, hazards and handling; Washington State's school fog guidance says not to use a product whose SDS does not list specific ingredients.",
+  "section": "next",
+  "source_url": "https://doh.wa.gov/sites/default/files/2023-05/333-312.pdf"
+ }
+]

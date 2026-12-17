@@ -1,0 +1,482 @@
+[
+ {
+  "term": "Aerial perspective",
+  "definition": "The way distant objects look lighter and less contrasty through air; smoke on set imitates it to push backgrounds away.",
+  "section": "screen",
+  "source_url": "https://www.redsharknews.com/how-smoke-can-make-your-shots-look-magical"
+ },
+ {
+  "term": "Air sampling",
+  "definition": "Measuring airborne fog or haze with an approved monitor where actors stand, before, during and after a cue.",
+  "section": "stage",
+  "source_url": "https://actorsequity.org/resources/producers/safe-and-sanitary/smoke-and-haze/faqs"
+ },
+ {
+  "term": "APS",
+  "definition": "MDG's Automatic Purging System, which clears the heating module to prevent clogging.",
+  "section": "machines",
+  "source_url": "https://www.mdgfog.com/en/atme"
+ },
+ {
+  "term": "Asphyxiant",
+  "definition": "A gas such as carbon dioxide or nitrogen that harms by displacing the oxygen in the air rather than by toxicity alone.",
+  "section": "health",
+  "source_url": "https://www.hse.gov.uk/PUBNS/etis3.pdf"
+ },
+ {
+  "term": "Aspirating smoke detection (ASD)",
+  "definition": "A system that draws room air through sampling pipes into a central laser detection chamber for very early warning.",
+  "section": "alarms",
+  "source_url": "https://prod-edam.honeywell.com/content/dam/honeywell-edam/hbt/en-us/documents/manuals-and-guides/repair-and-maintenance-guides/35948-A4-VESDA-E-VES-A00-P-UL-Product-Guide-A4-IE-lores.pdf"
+ },
+ {
+  "term": "Atmosphere",
+  "definition": "Film and TV term for smoke, fog or haze put in the air on purpose for the camera.",
+  "section": "screen",
+  "source_url": "https://theasc.com/articles/uncanny-valley-blade-runner-2049"
+ },
+ {
+  "term": "Authority having jurisdiction (AHJ)",
+  "definition": "The official body, usually the fire department, whose approval is needed before an alarm is interrupted for effects.",
+  "section": "alarms",
+  "source_url": "https://www.ontario.ca/document/safety-guidelines-live-performance-industry/fog-and-haze-effects"
+ },
+ {
+  "term": "Backlight",
+  "definition": "Light from behind the subject; smoke and haze show beams best when backlit and barely when lit from the front.",
+  "section": "screen",
+  "source_url": "https://www.redsharknews.com/how-smoke-can-make-your-shots-look-magical"
+ },
+ {
+  "term": "calibration factor",
+  "definition": "A multiplier that converts an aerosol monitor's dust-equivalent reading into the true concentration for a specific fog machine and fluid.",
+  "section": "next",
+  "source_url": "https://tsp.esta.org/tsp/working_groups/FS/docs/Ramboll_calibration_factors_Updated_June2023.pdf"
+ },
+ {
+  "term": "CO2 jet",
+  "definition": "A valve and nozzle that fires liquid CO2 on a control signal, making a brief white plume.",
+  "section": "low",
+  "source_url": "https://www.cryofx.com/what-is-a-co2-jet-cannon"
+ },
+ {
+  "term": "COSHH",
+  "definition": "The UK regulations under which employers assess and control exposure to substances such as stage smoke and vapor.",
+  "section": "stage",
+  "source_url": "https://www.hse.gov.uk/PUBNS/etis3.pdf"
+ },
+ {
+  "term": "Cracker",
+  "definition": "An oil-based hazer that atomizes mineral oil mechanically, in the simplest designs by bubbling high-pressure air through it.",
+  "section": "basics",
+  "source_url": "https://www.av.technology/?p=80778"
+ },
+ {
+  "term": "Cryogen",
+  "definition": "A substance used to make low temperatures, such as dry ice, liquid carbon dioxide or liquid nitrogen.",
+  "section": "basics",
+  "source_url": "https://www.ontario.ca/document/safety-guidelines-live-performance-industry/fog-and-haze-effects"
+ },
+ {
+  "term": "Dewar",
+  "definition": "An insulated low-pressure container for liquid CO2 or nitrogen.",
+  "section": "low",
+  "source_url": "https://www.mdgfog.com/en/ice-fog-q"
+ },
+ {
+  "term": "Diffusion hazer",
+  "definition": "A hazer that breaks mineral oil into fine particles with air; also called a \"cracked oil\" machine.",
+  "section": "machines",
+  "source_url": "https://manuals.online/reel-efx/fog-machine/df-50/user-manual/23sxh"
+ },
+ {
+  "term": "DMX512",
+  "definition": "The data signal that runs stage lights, conceived at USITT's 1986 conference and standardized as ANSI E1.11; it runs fog machines and hazers from the same desk.",
+  "section": "machines",
+  "source_url": "https://www.usitt.org/news/40-years-of-dmx512"
+ },
+ {
+  "term": "Double knock",
+  "definition": "An alarm mode in which detectors in different zones must cross-check before an alarm is confirmed.",
+  "section": "alarms",
+  "source_url": "https://www.building.co.uk/fire-detection-in-theatres/3133610.article"
+ },
+ {
+  "term": "Dry fogger",
+  "definition": "A fog machine that passes cold, dry nitrogen over hot water to make cool fog, developed by Jim Doyle after the \"Thriller\" music video shoot.",
+  "section": "screen",
+  "source_url": "https://www.colorado.edu/coloradan/2015/03/01/origins-dry-fogger"
+ },
+ {
+  "term": "Dry ice",
+  "definition": "Solid carbon dioxide at -78.5 C that sublimates into gas at room temperature.",
+  "section": "low",
+  "source_url": "https://cganet.com/dry-ice-safety/"
+ },
+ {
+  "term": "Dry ice fog",
+  "definition": "Fog made by immersing solid carbon dioxide in water or steam, producing a cloud heavier than air.",
+  "section": "basics",
+  "source_url": "https://www.hse.gov.uk/PUBNS/etis3.pdf"
+ },
+ {
+  "term": "Dry ice fogger",
+  "definition": "A machine that drops dry ice into heated water to make low fog; Phantom of the Opera used six on Broadway.",
+  "section": "stage",
+  "source_url": "https://citytheatrical.com/company/blog/thoughts-on-lighting/2023/04/26/celebrating-phantom-broadway"
+ },
+ {
+  "term": "Duty cycle",
+  "definition": "The share of time a machine can keep producing at a given setting; MDG lists 100 percent for its ATMOSPHERE APS, ATMe and ICE FOG Q.",
+  "section": "machines",
+  "source_url": "https://www.mdgfog.com/en/atmosphereaps?market=1"
+ },
+ {
+  "term": "e-button",
+  "definition": "An emergency stop button in a haunted attraction that, under Texas best-practice guidance, turns on house or emergency lighting and stops all sound and visual effects, including fog.",
+  "section": "art",
+  "source_url": "https://tdi.texas.gov/fire/haunted-house-builders-operators.html"
+ },
+ {
+  "term": "E.A.T. (Experiments in Art and Technology)",
+  "definition": "Experiments in Art and Technology, a group of artists and engineers formed in 1966; Robert Rauschenberg and Billy Klüver were key founders, and Fujiko Nakaya joined that year.",
+  "section": "art",
+  "source_url": "https://www.getty.edu/podcasts/recording-artists/fujiko-nakaya/"
+ },
+ {
+  "term": "Effect Designer and Effect Operator",
+  "definition": "Named roles ANSI E1.23 requires for planning and running a fog effect.",
+  "section": "health",
+  "source_url": "https://tsp.esta.org/tsp/documents/docs/ESTA_ANSI_E1-23-2010-R2015.pdf"
+ },
+ {
+  "term": "Fazer",
+  "definition": "An Antari product-line name; its Z-350 FAZER is a fog machine that can run dense or thin, fast-dissipating fluid.",
+  "section": "machines",
+  "source_url": "https://www.antari.com/products/z-350"
+ },
+ {
+  "term": "Fire watch",
+  "definition": "People posted to watch for fire while part of an automatic alarm system is interrupted; codes require one before an alarm may be interrupted for effects.",
+  "section": "alarms",
+  "source_url": "https://www.ontario.ca/document/safety-guidelines-live-performance-industry/fog-and-haze-effects"
+ },
+ {
+  "term": "Flashing",
+  "definition": "The instant vaporization of fog fluid as it hits the hot heat exchanger.",
+  "section": "machines",
+  "source_url": "https://spectrum.rosco.com/how-a-fog-machine-works"
+ },
+ {
+  "term": "Fog",
+  "definition": "A mixture of liquid droplets in the air that reduces visibility and reflects light; on stage, a dense cloud meant to be seen.",
+  "section": "basics",
+  "source_url": "https://www.ontario.ca/document/safety-guidelines-live-performance-industry/fog-and-haze-effects"
+ },
+ {
+  "term": "Fog juice",
+  "definition": "Crew slang for glycol-based fog fluid made from water with glycerin or propylene glycol.",
+  "section": "screen",
+  "source_url": "https://theasc.com/blog/shot-craft/smoke-and-fog"
+ },
+ {
+  "term": "fog screen",
+  "definition": "A thin, flat, translucent sheet of dry fog held in a non-turbulent airflow, used as a walk-through projection surface.",
+  "section": "art",
+  "source_url": "https://lemelson.mit.edu/resources/ismo-rakkolainen"
+ },
+ {
+  "term": "fog sculpture",
+  "definition": "An artwork made of artificial fog, shaped by nozzle placement, wind and weather instead of a fixed form.",
+  "section": "art",
+  "source_url": "https://nakaya.hausderkunst.de/art-and-nature"
+ },
+ {
+  "term": "Haze",
+  "definition": "Very fine, widely dispersed solid or liquid particles that give the air a milky look; used to reveal light beams without being noticed.",
+  "section": "basics",
+  "source_url": "https://www.ontario.ca/document/safety-guidelines-live-performance-industry/fog-and-haze-effects"
+ },
+ {
+  "term": "Hazer",
+  "definition": "A machine that makes a fine, long-hanging mist to show light beams; MDG's run 0.5 to 0.7 micron.",
+  "section": "machines",
+  "source_url": "https://www.mdgfog.com/en/atmosphereaps?market=1"
+ },
+ {
+  "term": "Heat exchanger",
+  "definition": "The hot metal block inside a fog machine; fluid vaporizes the moment it touches it.",
+  "section": "machines",
+  "source_url": "https://spectrum.rosco.com/how-a-fog-machine-works"
+ },
+ {
+  "term": "Highly refined mineral oil",
+  "definition": "The only grade of mineral oil that Actsafe and the Colden review accept for fog; less refined oil can contain toxic impurities. Ontario's film guideline says mineral oils should not be used at all.",
+  "section": "health",
+  "source_url": "https://tsp.esta.org/tsp/working_groups/FS/docs/Colden-Phylmar_Theatrical%20Fog%20Review%20Final%20Report_for_CSATF.pdf"
+ },
+ {
+  "term": "IDLH",
+  "definition": "Immediately dangerous to life or health; NIOSH sets carbon dioxide's IDLH at 40,000 ppm.",
+  "section": "health",
+  "source_url": "https://www.cdc.gov/niosh/idlh/124389.html"
+ },
+ {
+  "term": "impaction-pin nozzle",
+  "definition": "A fog nozzle that sprays water through a tiny orifice onto the point of a pin, breaking it into droplets of about 15 to 20 microns.",
+  "section": "art",
+  "source_url": "https://www.meefog.com/2023/01/20/exploratorium"
+ },
+ {
+  "term": "Ionization detector",
+  "definition": "A smoke alarm that sounds when particles reduce a small current flowing between two plates through air made conductive by a shielded radioactive source.",
+  "section": "alarms",
+  "source_url": "https://www.nist.gov/node/1876376"
+ },
+ {
+  "term": "Isolation",
+  "definition": "Taking selected detectors out of service under an approved, recorded and time-limited arrangement; UK guidance says they should be reactivated immediately the smoke has passed.",
+  "section": "alarms",
+  "source_url": "https://assets.publishing.service.gov.uk/government/uploads/system/uploads/attachment_data/file/14890/fsra-theatre-cinema.pdf"
+ },
+ {
+  "term": "laminar airflow",
+  "definition": "Air moving in parallel streams that do not mix; it keeps a fog screen flat.",
+  "section": "art",
+  "source_url": "https://lemelson.mit.edu/resources/ismo-rakkolainen"
+ },
+ {
+  "term": "Low fog",
+  "definition": "Fog kept close to the floor so performers can move through it without it blocking sightlines.",
+  "section": "stage",
+  "source_url": "https://www.mdgfog.com/en/mdg-chuffed-to-see-icefog-q-and-theone-on-new-london-production-of-starlight-express"
+ },
+ {
+  "term": "Low-contrast filter",
+  "definition": "A camera filter Jordan Cronenweth used on Blade Runner to match the texture of smoke where less smoke was in the air.",
+  "section": "screen",
+  "source_url": "https://theasc.com/article/blade-runner-cronenweths-photography/"
+ },
+ {
+  "term": "Lycopodium",
+  "definition": "Dried clubmoss spores used on stage for lightning, flashes and torches, first at the Paris Opera in 1765.",
+  "section": "history",
+  "source_url": "https://folger.edu/blogs/collation/this-post-stinks"
+ },
+ {
+  "term": "micron",
+  "definition": "One millionth of a meter; droplet sizes for water fog sculptures are quoted around 15 to 20 microns.",
+  "section": "art",
+  "source_url": "https://www.smithsonianmag.com/science-nature/an-artist-creates-artificial-fog-in-san-francisco-24339206/"
+ },
+ {
+  "term": "Mie scattering",
+  "definition": "Scattering by particles larger than the wavelength of light, such as haze and cloud droplets; it depends only weakly on color, so clouds look white.",
+  "section": "basics",
+  "source_url": "https://acd-ext.gsfc.nasa.gov/anonftp/acd/daac_ozone/Lecture4/Text/Lecture_4/raymie.html"
+ },
+ {
+  "term": "mist screen",
+  "definition": "A projection surface made of water spray, as used in Disneyland's Fantasmic! from 1992.",
+  "section": "art",
+  "source_url": "https://d23.com/a-to-z/fantasmic/"
+ },
+ {
+  "term": "Obscuration",
+  "definition": "How much smoke blocks light, the measure beam and aspirating detectors use, often given in percent per meter.",
+  "section": "alarms",
+  "source_url": "https://prod-edam.honeywell.com/content/dam/honeywell-edam/hbt/en-us/documents/manuals-and-guides/repair-and-maintenance-guides/35948-A4-VESDA-E-VES-A00-P-UL-Product-Guide-A4-IE-lores.pdf"
+ },
+ {
+  "term": "Optical beam detector",
+  "definition": "A detector that sends an infrared beam across a large space to a reflector and alarms when smoke blocks the light.",
+  "section": "alarms",
+  "source_url": "https://buildings.honeywell.com/us/en/products/by-category/sensors/smoke-detectors/conventional-reflective-beam-smoke-detector"
+ },
+ {
+  "term": "Oxygen deficiency",
+  "definition": "Air below OSHA's minimum of 19.5 percent oxygen; normal air is about 20.9 percent.",
+  "section": "health",
+  "source_url": "https://tsp.esta.org/tsp/working_groups/FS/docs/How_to_Monitor_Oxygen.pdf"
+ },
+ {
+  "term": "Pea souper",
+  "definition": "Traditional low fog made by dropping dry ice into boiling water; also the name of Le Maitre's dry ice machine.",
+  "section": "history",
+  "source_url": "https://www.av.technology/?p=80778"
+ },
+ {
+  "term": "Peak exposure",
+  "definition": "The highest short-term concentration of fog in the air a person breathes; one review measures it as a one-minute average.",
+  "section": "health",
+  "source_url": "https://tsp.esta.org/tsp/working_groups/FS/docs/Colden-Phylmar_Theatrical%20Fog%20Review%20Final%20Report_for_CSATF.pdf"
+ },
+ {
+  "term": "Permissible exposure limit (PEL)",
+  "definition": "OSHA's legal airborne limit for a substance; for carbon dioxide it is 5,000 ppm.",
+  "section": "health",
+  "source_url": "https://www.osha.gov/annotated-pels/table-z-1"
+ },
+ {
+  "term": "Photoelectric detector",
+  "definition": "A smoke alarm that sounds when light inside its chamber scatters off particles onto a sensor; more sensitive to larger, light-colored particles.",
+  "section": "alarms",
+  "source_url": "https://www.nist.gov/node/1876376"
+ },
+ {
+  "term": "Piston pump",
+  "definition": "The pump type most common in professional fog machines, moving fluid from tank to heat exchanger.",
+  "section": "machines",
+  "source_url": "https://spectrum.rosco.com/how-a-fog-machine-works"
+ },
+ {
+  "term": "Rayleigh scattering",
+  "definition": "Scattering by particles much smaller than the wavelength, such as air molecules; it favors blue light and makes the sky blue.",
+  "section": "basics",
+  "source_url": "https://acd-ext.gsfc.nasa.gov/anonftp/acd/daac_ozone/Lecture4/Text/Lecture_4/raymie.html"
+ },
+ {
+  "term": "RDM",
+  "definition": "Remote Device Management, ANSI E1.20 (2006): two-way DMX512, so a desk can find devices and set their addresses remotely.",
+  "section": "machines",
+  "source_url": "https://tsp.esta.org/new/news/news_details.php?newsID=199"
+ },
+ {
+  "term": "reaffirmation",
+  "definition": "A standards review that keeps a standard in force without changing it; ANSI E1.5 and E1.29 went to public review for reaffirmation in 2018 and 2023.",
+  "section": "next",
+  "source_url": "https://tsp.esta.org/tsp/StandardsWatch/Swatch11a2023.pdf"
+ },
+ {
+  "term": "Safety Bulletin #10",
+  "definition": "The Industry Wide Labor-Management Safety Committee's guidelines for artificially created atmospheric fog and haze on US film and TV sets, last revised June 28, 2019.",
+  "section": "screen",
+  "source_url": "https://csatf.org/safety_bulletin_10"
+ },
+ {
+  "term": "safety data sheet (SDS)",
+  "definition": "The maker's document listing a product's ingredients, hazards and handling; Washington State's school fog guidance says not to use a product whose SDS does not list specific ingredients.",
+  "section": "next",
+  "source_url": "https://doh.wa.gov/sites/default/files/2023-05/333-312.pdf"
+ },
+ {
+  "term": "Sal ammoniac",
+  "definition": "Ammonium chloride, once heated in electric cones to make stage smoke.",
+  "section": "history",
+  "source_url": "https://webstore.ansi.org/preview-pages/ESTA/preview_Introduction+to+Modern+Atmospheric+Effects.pdf"
+ },
+ {
+  "term": "Siphon tank",
+  "definition": "A CO2 cylinder with an internal tube that draws liquid from the bottom; a CO2 jet needs one to make a plume.",
+  "section": "low",
+  "source_url": "https://www.cryofx.com/what-is-a-co2-jet-cannon"
+ },
+ {
+  "term": "Smoke",
+  "definition": "In safety guidance, small solid particles produced by burning; on stage, often a loose name for fog.",
+  "section": "basics",
+  "source_url": "https://www.ontario.ca/document/safety-guidelines-live-performance-industry/fog-and-haze-effects"
+ },
+ {
+  "term": "Smoke cookie",
+  "definition": "A combustion smoke effect; burning effects like this are generally illegal on set or need a special permit and a licensed effects artist.",
+  "section": "screen",
+  "source_url": "https://theasc.com/blog/shot-craft/smoke-and-fog"
+ },
+ {
+  "term": "Smoke gun",
+  "definition": "A studio machine that pushes oil, pressurized by bottled CO2, into a heated head to make smoke; described in Bernard Wilkie's 1971 TV effects handbook.",
+  "section": "screen",
+  "source_url": "https://www.worldradiohistory.com/BOOKSHELF-ARH/History/The-Technique-of-Special-Effects-in-Television-Wilkie-1971.pdf"
+ },
+ {
+  "term": "Smoke pot",
+  "definition": "A pyrotechnic smoke source that can spit fire and must never be held in the hand.",
+  "section": "screen",
+  "source_url": "https://www.worldradiohistory.com/BOOKSHELF-ARH/History/The-Technique-of-Special-Effects-in-Television-Wilkie-1971.pdf"
+ },
+ {
+  "term": "special amusement building",
+  "definition": "The NFPA Life Safety Code term covering haunted houses, described as having confusing paths and exits by the nature of their design and effects.",
+  "section": "art",
+  "source_url": "https://sfm.illinois.gov/content/dam/soi/en/web/sfm/sfmdocuments/documents/special-amusement-buildings-fact-sheet.pdf"
+ },
+ {
+  "term": "Squib",
+  "definition": "An early stage firework of sulfurous brimstone, coal and saltpeter, lit for thunder in productions including Macbeth.",
+  "section": "history",
+  "source_url": "https://folger.edu/blogs/collation/this-post-stinks"
+ },
+ {
+  "term": "Sublimation",
+  "definition": "A solid turning straight into gas with no liquid stage, as dry ice does at room temperature.",
+  "section": "low",
+  "source_url": "https://cganet.com/dry-ice-safety/"
+ },
+ {
+  "term": "Throughput",
+  "definition": "How much fluid a machine burns; Rosco rates its machines this way because no output standard exists.",
+  "section": "machines",
+  "source_url": "https://au.rosco.com/node/707"
+ },
+ {
+  "term": "Time and distance chart",
+  "definition": "A table giving how many seconds after a cue a performer may stand within a set distance of a fog machine without exceeding exposure limits.",
+  "section": "health",
+  "source_url": "https://www.actorsequity.org/resources/Producers/safe-and-sanitary/smoke-and-haze/equipment-based.pdf"
+ },
+ {
+  "term": "Time-and-distance chart",
+  "definition": "Actors' Equity's per-product table of maximum cue length, distance and wait time, which must be followed exactly when air is not sampled.",
+  "section": "stage",
+  "source_url": "https://actorsequity.org/resources/producers/safe-and-sanitary/smoke-and-haze/faqs"
+ },
+ {
+  "term": "Time-weighted average (TWA)",
+  "definition": "Average exposure over a work shift, usually eight hours; film guidance sets 10 mg per cubic meter for glycols and 5 for highly refined mineral oil.",
+  "section": "health",
+  "source_url": "https://tsp.esta.org/tsp/working_groups/FS/docs/Artificial-Smoke-and-Fog-Motion-Picture-Bulletin_10.pdf"
+ },
+ {
+  "term": "triethylene glycol",
+  "definition": "A glycol listed in many fog fluid safety data sheets, including Rosco Fog Fluid and Ultratec Maxi Fog Fluid.",
+  "section": "next",
+  "source_url": "https://au.rosco.com/sites/default/files/content/resource/2023-08/Rosco_Fog_Fluid_SDS_063022_V1.pdf"
+ },
+ {
+  "term": "Tube of Death",
+  "definition": "A perforated inflatable plastic tube fed by a fan and a smoke machine, used to spread smoke over large exteriors.",
+  "section": "screen",
+  "source_url": "https://www.redsharknews.com/how-smoke-can-make-your-shots-look-magical"
+ },
+ {
+  "term": "Tyndall effect",
+  "definition": "Scattering of light by particles in a colloid, which makes a beam visible along its path; named for the 19th-century physicist John Tyndall.",
+  "section": "basics",
+  "source_url": "https://www.chm.bris.ac.uk/webprojects2002/pdavies/Tyndall.html"
+ },
+ {
+  "term": "Ultrasonic low fog",
+  "definition": "Low fog made by vibrating water into mist with ultrasonic transducers, with fog fluid added.",
+  "section": "low",
+  "source_url": "https://www.fullcompass.com/common/files/40985-BigBadLoFoDatasheet.pdf"
+ },
+ {
+  "term": "water-based fluid",
+  "definition": "Maker shorthand for fog or haze fluid whose active ingredients, usually glycols or sugar, are dissolved in water.",
+  "section": "next",
+  "source_url": "https://www.mdgfog.com/en/fluids"
+ },
+ {
+  "term": "white mineral oil",
+  "definition": "A highly refined oil used as the base of some haze fluids, such as MDG Neutral Fluid.",
+  "section": "next",
+  "source_url": "https://www.mdgfog.com/en/mdg-neutral-fluid"
+ },
+ {
+  "term": "Workplace exposure limit (WEL)",
+  "definition": "The UK's legal exposure limit under COSHH, listed in HSE's EH40; carbon dioxide's is 5,000 ppm over eight hours and 15,000 over 15 minutes.",
+  "section": "health",
+  "source_url": "https://www.hse.gov.uk/COSHH/basics/carbondioxide.htm"
+ }
+]

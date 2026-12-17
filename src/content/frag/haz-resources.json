@@ -1,0 +1,32 @@
+[
+ {
+  "title": "ESTA: Introduction to Modern Atmospheric Effects",
+  "url": "https://webstore.ansi.org/preview-pages/ESTA/preview_Introduction+to+Modern+Atmospheric+Effects.pdf",
+  "why": "The industry's own primer on fog types, fluids and history."
+ },
+ {
+  "title": "HSE: Smoke and vapour effects used in entertainment",
+  "url": "https://www.hse.gov.uk/PUBNS/etis3.pdf",
+  "why": "The UK regulator's short information sheet on effect types and hazards."
+ },
+ {
+  "title": "Ontario: Fog and haze effects",
+  "url": "https://www.ontario.ca/document/safety-guidelines-live-performance-industry/fog-and-haze-effects",
+  "why": "Clear government definitions of fog, haze, smoke and cryogens, plus methods never to use."
+ },
+ {
+  "title": "Actors' Equity: Smoke and Haze FAQs",
+  "url": "https://actorsequity.org/resources/producers/safe-and-sanitary/smoke-and-haze/faqs",
+  "why": "The US stage actors' union's rules and exposure limits by fluid type."
+ },
+ {
+  "title": "Folger Shakespeare Library: This Post Stinks",
+  "url": "https://folger.edu/blogs/collation/this-post-stinks",
+  "why": "A history of smoke, fire and smell on stage, from 1579 to dry ice."
+ },
+ {
+  "title": "Rosco: How A Fog Machine Works",
+  "url": "https://spectrum.rosco.com/how-a-fog-machine-works",
+  "why": "A maker's plain explanation of heat exchangers, pumps and fluid."
+ }
+]

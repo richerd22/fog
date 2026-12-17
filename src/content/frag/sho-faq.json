@@ -1,0 +1,42 @@
+[
+ {
+  "q": "Why do concerts and theaters use haze?",
+  "a": "Light beams are invisible in clean air; haze gives the light something to scatter off, so beams, lasers and projection become visible shapes. Designers also use it to make a stage feel fuller and more three-dimensional.",
+  "section": "stage"
+ },
+ {
+  "q": "How did The Phantom of the Opera make its fog?",
+  "a": "The Broadway production used six dry ice foggers piping fog through 6-inch PVC pipe to make a layer six inches to a foot deep. Ice was loaded twice per show.",
+  "section": "stage"
+ },
+ {
+  "q": "Why does haze disappear at outdoor shows?",
+  "a": "Wind carries it away. Crews outdoors use higher-output machines and denser fluid and place machines so the breeze carries haze across the stage.",
+  "section": "stage"
+ },
+ {
+  "q": "Are there limits on stage haze for actors?",
+  "a": "In US theater, Actors' Equity sets exposure limits by fluid type and requires air sampling or a product's time-and-distance chart. The UK's HSE asks employers to assess and control exposure.",
+  "section": "stage"
+ },
+ {
+  "q": "What is atmosphere on a film set?",
+  "a": "Smoke, fog or haze put in the air for the camera. It lifts shadows, softens contrast and shows beams of light, especially when backlit.",
+  "section": "screen"
+ },
+ {
+  "q": "How did Blade Runner get its look?",
+  "a": "Cinematographer Jordan Cronenweth combined soft front light, hard backlight and smoke, with searchlight beams justified by airships in the story.",
+  "section": "screen"
+ },
+ {
+  "q": "What rules cover fog on US film sets?",
+  "a": "Safety Bulletin #10 calls for advance notice on the call sheet, safety data sheets on site, limited exposure, breaks and ventilation. SAG-AFTRA tells performers they can ask for the data sheet, a break and the set medic.",
+  "section": "screen"
+ },
+ {
+  "q": "Is fog in movies CGI?",
+  "a": "Often partly. Films still shoot practical fog on set, but visual effects teams may replace it with art-directed CG fog in post.",
+  "section": "screen"
+ }
+]

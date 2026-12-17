@@ -1,0 +1,178 @@
+[
+ {
+  "name": "ANSI E1.5",
+  "body": "ESTA / ANSI",
+  "place": "US (used internationally)",
+  "covers": "Ingredients of theatrical fog made from water and glycols or glycerin; what is permissible short and long term",
+  "year": "2009 (R2024)",
+  "source_url": "https://webstore.ansi.org/standards/esta/ANSIE12009R2024"
+ },
+ {
+  "name": "ANSI E1.23-2010 (R2015)",
+  "body": "ESTA / ANSI",
+  "place": "US",
+  "covers": "Design and execution of fog effects: named designer and operator, written plan, exposure and oxygen monitoring, coordination with fire detection",
+  "year": "2015",
+  "source_url": "https://tsp.esta.org/tsp/documents/docs/ESTA_ANSI_E1-23-2010-R2015.pdf"
+ },
+ {
+  "name": "ANSI E1.23-2023",
+  "body": "ESTA / ANSI",
+  "place": "US",
+  "covers": "Design, execution and maintenance of atmospheric effects, including film studios; adds a safety summary document",
+  "year": "2023",
+  "source_url": "https://webstore.ansi.org/standards/esta/ansie1232023"
+ },
+ {
+  "name": "Equity smoke and haze rules",
+  "body": "Actors' Equity Association",
+  "place": "US",
+  "covers": "Exposure limits of 40 (glycol), 25 (mineral oil) and 50 (glycerol) mg/m3; sampling, reporting and approved monitors",
+  "year": "",
+  "source_url": "https://actorsequity.org/resources/producers/safe-and-sanitary/smoke-and-haze/faqs"
+ },
+ {
+  "name": "Equipment-Based Guidelines for the Use of Theatrical Smoke and Haze",
+  "body": "ENVIRON for Equity-League trust funds",
+  "place": "US",
+  "covers": "Time and distance charts; 5 mg/m3 eight-hour oil mist level for chronic exposure",
+  "year": "2001",
+  "source_url": "https://www.actorsequity.org/resources/Producers/safe-and-sanitary/smoke-and-haze/equipment-based.pdf"
+ },
+ {
+  "name": "LORT-Equity smoke and haze guidelines",
+  "body": "League of Resident Theatres / Actors' Equity",
+  "place": "US",
+  "covers": "Smoke and haze rules for resident theaters under the collective bargaining agreement",
+  "year": "",
+  "source_url": "https://lort.org/smoke-and-haze"
+ },
+ {
+  "name": "Safety Bulletin #10",
+  "body": "Industry Wide Labor-Management Safety Committee (CSATF)",
+  "place": "US",
+  "covers": "Film and TV fog and haze: advance notice, call sheet, ventilation, cryogen asphyxiation risk",
+  "year": "2019",
+  "source_url": "https://csatf.org/safety_bulletin_10"
+ },
+ {
+  "name": "SAG-AFTRA smoke, fog and haze guidance",
+  "body": "SAG-AFTRA",
+  "place": "US",
+  "covers": "Members' rights to data sheets, call sheet notice, breaks and the set medic",
+  "year": "2019",
+  "source_url": "https://sagaftra.org/artificial-smoke-fog-and-haze"
+ },
+ {
+  "name": "Motion Picture Safety Bulletin 10",
+  "body": "Actsafe",
+  "place": "British Columbia, Canada",
+  "covers": "Banned ingredients and 8-hour/peak limits for glycols, glycerin and highly refined mineral oil",
+  "year": "2018",
+  "source_url": "https://tsp.esta.org/tsp/working_groups/FS/docs/Artificial-Smoke-and-Fog-Motion-Picture-Bulletin_10.pdf"
+ },
+ {
+  "name": "Fog and haze effects guideline",
+  "body": "Government of Ontario",
+  "place": "Ontario, Canada",
+  "covers": "Live performance: prohibited smokes, notice to workers and patrons, asthma, alarm interruption only with AHJ approval and fire watch",
+  "year": "2025",
+  "source_url": "https://www.ontario.ca/document/safety-guidelines-live-performance-industry/fog-and-haze-effects"
+ },
+ {
+  "name": "Guideline No. 9 Smoke and Fog",
+  "body": "Government of Ontario",
+  "place": "Ontario, Canada",
+  "covers": "Film and TV: substances that should not be used (incl. triethylene glycol and mineral oils), 290 C heating cap for glycols and glycerine, cryogen oxygen warning",
+  "year": "",
+  "source_url": "https://www.ontario.ca/document/safety-guidelines-film-and-television-industry/guideline-no-9-smoke-and-fog"
+ },
+ {
+  "name": "Entertainment Information Sheet No 3",
+  "body": "Health and Safety Executive",
+  "place": "UK",
+  "covers": "Smoke and vapour effects: risk and COSHH assessment, CO2 pooling in pits and stalls, audience warnings",
+  "year": "2017",
+  "source_url": "https://www.hse.gov.uk/PUBNS/etis3.pdf"
+ },
+ {
+  "name": "Carbon dioxide workplace exposure limits",
+  "body": "Health and Safety Executive",
+  "place": "UK",
+  "covers": "5,000 ppm over eight hours; 15,000 ppm over 15 minutes",
+  "year": "",
+  "source_url": "https://www.hse.gov.uk/COSHH/basics/carbondioxide.htm"
+ },
+ {
+  "name": "Fire safety risk assessment: theatres, cinemas and similar premises",
+  "body": "HM Government (DCLG)",
+  "place": "England and Wales",
+  "covers": "Detector isolation for smoke effects only where the risk assessment allows, limited in area and duration, recorded and reversed",
+  "year": "2006",
+  "source_url": "https://assets.publishing.service.gov.uk/government/uploads/system/uploads/attachment_data/file/14890/fsra-theatre-cinema.pdf"
+ },
+ {
+  "name": "Table Z-1 air contaminants (29 CFR 1910.1000)",
+  "body": "OSHA",
+  "place": "US",
+  "covers": "Carbon dioxide PEL 5,000 ppm; glycerin mist 15 mg/m3 total, 5 respirable",
+  "year": "",
+  "source_url": "https://www.osha.gov/annotated-pels/table-z-1"
+ },
+ {
+  "name": "Carbon dioxide IDLH",
+  "body": "NIOSH",
+  "place": "US",
+  "covers": "Immediately dangerous to life or health at 40,000 ppm",
+  "year": "",
+  "source_url": "https://www.cdc.gov/niosh/idlh/124389.html"
+ },
+ {
+  "name": "Health Hazard Evaluation HETA 90-0355-2449",
+  "body": "NIOSH",
+  "place": "US",
+  "covers": "Broadway smoke study: no evidence of occupational asthma; recommendations to reduce exposure",
+  "year": "1994",
+  "source_url": "https://stacks.cdc.gov/view/cdc/171278"
+ },
+ {
+  "name": "Certificate of Fitness E-06 and smoke/haze permit",
+  "body": "FDNY",
+  "place": "New York City, US",
+  "covers": "Permit required for smoke, fog and haze; certified operators; owner permission, FDNY notice and fireguards when alarms are out of service",
+  "year": "2026",
+  "source_url": "https://www.nyc.gov/assets/fdny/downloads/pdf/business/cof-spfx-e-series.pdf"
+ },
+ {
+  "name": "Haze permit",
+  "body": "Miami Beach Fire Department",
+  "place": "Miami Beach, US",
+  "covers": "Haze in assembly buildings; water-based fluid only; fire watch by a Fire Inspector before any zone is affected",
+  "year": "FY22-23",
+  "source_url": "https://www.miamibeachfl.gov/wp-content/uploads/2023/08/Haze-Permit-Application-Form-FY-22-23.pdf"
+ },
+ {
+  "name": "Automatic fire alarm attendance policy",
+  "body": "London Fire Brigade",
+  "place": "London, UK",
+  "covers": "No daytime attendance at most non-residential automatic alarms unless a fire is reported",
+  "year": "2024",
+  "source_url": "https://www.london-fire.gov.uk/news/2024-news/october/keeping-communities-safe-london-fire-brigade-introduces-new-policy-which-aims-to-reduce-attendance-at-false-alarms/"
+ },
+ {
+  "name": "NFPA 160",
+  "body": "NFPA",
+  "place": "US",
+  "covers": "Flame effects before an audience (not fog)",
+  "year": "2021",
+  "source_url": "https://webstore.ansi.org/standards/nfpa/nfpa1602021"
+ },
+ {
+  "name": "Liquid nitrogen fog oxygen monitoring protocol",
+  "body": "ESTA",
+  "place": "US",
+  "covers": "Oxygen monitoring for nitrogen fog; alarm at 19.5% or below",
+  "year": "",
+  "source_url": "https://tsp.esta.org/tsp/working_groups/FS/docs/How_to_Monitor_Oxygen.pdf"
+ }
+]

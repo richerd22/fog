@@ -1,0 +1,42 @@
+[
+ {
+  "q": "Who made the first fog sculpture?",
+  "a": "Fujiko Nakaya, by Haus der Kunst's account: she wrapped the Pepsi Pavilion at Expo '70 in Osaka, Japan, in fog made from pure water.",
+  "section": "art"
+ },
+ {
+  "q": "How does a fog sculpture make fog without chemicals?",
+  "a": "High-pressure pumps force pure water through tiny nozzles that hit a pin and break it into droplets of about 15 to 20 microns, fine enough to hang in the air like natural fog.",
+  "section": "art"
+ },
+ {
+  "q": "How does a fog screen work?",
+  "a": "A thin sheet of fog is carried inside a gentle, non-turbulent airflow so it stays flat enough to project on, and people can walk through it.",
+  "section": "art"
+ },
+ {
+  "q": "Are fog machines allowed in haunted houses?",
+  "a": "Within limits set by the local fire authority. As a best practice, Texas' state fire marshal recommends only low-lying or fast-dissipating fog, to cut down on false smoke detector activations.",
+  "section": "art"
+ },
+ {
+  "q": "Is dry ice safe for Halloween drinks?",
+  "a": "Poison Control says not to put dry ice directly in a drink because it can burn the mouth and throat, and to handle it with gloves.",
+  "section": "art"
+ },
+ {
+  "q": "What does water-based fog fluid mean?",
+  "a": "On maker pages and safety data sheets it usually means glycols or sugar dissolved in water, not plain water. The safety data sheet lists what is actually in it.",
+  "section": "next"
+ },
+ {
+  "q": "Can fog machines be controlled from a phone?",
+  "a": "Some can. Le Maitre's G300-SMART, shown in 2015, can be configured from a phone or tablet, monitored over the internet and reports when fluid is low or out.",
+  "section": "next"
+ },
+ {
+  "q": "Are fog machine standards changing?",
+  "a": "ANSI E1.5 and E1.29 went to public review for reaffirmation in late 2023, and ESTA's fog group lists no new fog projects in development.",
+  "section": "next"
+ }
+]

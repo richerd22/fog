@@ -1,0 +1,122 @@
+[
+ {
+  "term": "Peak exposure",
+  "definition": "The highest short-term concentration of fog in the air a person breathes; one review measures it as a one-minute average.",
+  "section": "health",
+  "source_url": "https://tsp.esta.org/tsp/working_groups/FS/docs/Colden-Phylmar_Theatrical%20Fog%20Review%20Final%20Report_for_CSATF.pdf"
+ },
+ {
+  "term": "Time-weighted average (TWA)",
+  "definition": "Average exposure over a work shift, usually eight hours; film guidance sets 10 mg per cubic meter for glycols and 5 for highly refined mineral oil.",
+  "section": "health",
+  "source_url": "https://tsp.esta.org/tsp/working_groups/FS/docs/Artificial-Smoke-and-Fog-Motion-Picture-Bulletin_10.pdf"
+ },
+ {
+  "term": "Permissible exposure limit (PEL)",
+  "definition": "OSHA's legal airborne limit for a substance; for carbon dioxide it is 5,000 ppm.",
+  "section": "health",
+  "source_url": "https://www.osha.gov/annotated-pels/table-z-1"
+ },
+ {
+  "term": "Workplace exposure limit (WEL)",
+  "definition": "The UK's legal exposure limit under COSHH, listed in HSE's EH40; carbon dioxide's is 5,000 ppm over eight hours and 15,000 over 15 minutes.",
+  "section": "health",
+  "source_url": "https://www.hse.gov.uk/COSHH/basics/carbondioxide.htm"
+ },
+ {
+  "term": "IDLH",
+  "definition": "Immediately dangerous to life or health; NIOSH sets carbon dioxide's IDLH at 40,000 ppm.",
+  "section": "health",
+  "source_url": "https://www.cdc.gov/niosh/idlh/124389.html"
+ },
+ {
+  "term": "Time and distance chart",
+  "definition": "A table giving how many seconds after a cue a performer may stand within a set distance of a fog machine without exceeding exposure limits.",
+  "section": "health",
+  "source_url": "https://www.actorsequity.org/resources/Producers/safe-and-sanitary/smoke-and-haze/equipment-based.pdf"
+ },
+ {
+  "term": "COSHH",
+  "definition": "The UK Control of Substances Hazardous to Health regulations, under which a fog effect needs its own assessment.",
+  "section": "health",
+  "source_url": "https://www.hse.gov.uk/PUBNS/etis3.pdf"
+ },
+ {
+  "term": "Effect Designer and Effect Operator",
+  "definition": "Named roles ANSI E1.23 requires for planning and running a fog effect.",
+  "section": "health",
+  "source_url": "https://tsp.esta.org/tsp/documents/docs/ESTA_ANSI_E1-23-2010-R2015.pdf"
+ },
+ {
+  "term": "Asphyxiant",
+  "definition": "A gas such as carbon dioxide or nitrogen that harms by displacing the oxygen in the air rather than by toxicity alone.",
+  "section": "health",
+  "source_url": "https://www.hse.gov.uk/PUBNS/etis3.pdf"
+ },
+ {
+  "term": "Oxygen deficiency",
+  "definition": "Air below OSHA's minimum of 19.5 percent oxygen; normal air is about 20.9 percent.",
+  "section": "health",
+  "source_url": "https://tsp.esta.org/tsp/working_groups/FS/docs/How_to_Monitor_Oxygen.pdf"
+ },
+ {
+  "term": "Highly refined mineral oil",
+  "definition": "The only grade of mineral oil that Actsafe and the Colden review accept for fog; less refined oil can contain toxic impurities. Ontario's film guideline says mineral oils should not be used at all.",
+  "section": "health",
+  "source_url": "https://tsp.esta.org/tsp/working_groups/FS/docs/Colden-Phylmar_Theatrical%20Fog%20Review%20Final%20Report_for_CSATF.pdf"
+ },
+ {
+  "term": "Ionization detector",
+  "definition": "A smoke alarm that sounds when particles reduce a small current flowing between two plates through air made conductive by a shielded radioactive source.",
+  "section": "alarms",
+  "source_url": "https://www.nist.gov/node/1876376"
+ },
+ {
+  "term": "Photoelectric detector",
+  "definition": "A smoke alarm that sounds when light inside its chamber scatters off particles onto a sensor; more sensitive to larger, light-colored particles.",
+  "section": "alarms",
+  "source_url": "https://www.nist.gov/node/1876376"
+ },
+ {
+  "term": "Optical beam detector",
+  "definition": "A detector that sends an infrared beam across a large space to a reflector and alarms when smoke blocks the light.",
+  "section": "alarms",
+  "source_url": "https://buildings.honeywell.com/us/en/products/by-category/sensors/smoke-detectors/conventional-reflective-beam-smoke-detector"
+ },
+ {
+  "term": "Aspirating smoke detection (ASD)",
+  "definition": "A system that draws room air through sampling pipes into a central laser detection chamber for very early warning.",
+  "section": "alarms",
+  "source_url": "https://prod-edam.honeywell.com/content/dam/honeywell-edam/hbt/en-us/documents/manuals-and-guides/repair-and-maintenance-guides/35948-A4-VESDA-E-VES-A00-P-UL-Product-Guide-A4-IE-lores.pdf"
+ },
+ {
+  "term": "Obscuration",
+  "definition": "How much smoke blocks light, the measure beam and aspirating detectors use, often given in percent per meter.",
+  "section": "alarms",
+  "source_url": "https://prod-edam.honeywell.com/content/dam/honeywell-edam/hbt/en-us/documents/manuals-and-guides/repair-and-maintenance-guides/35948-A4-VESDA-E-VES-A00-P-UL-Product-Guide-A4-IE-lores.pdf"
+ },
+ {
+  "term": "Fire watch",
+  "definition": "People posted to watch for fire while part of an automatic alarm system is interrupted; codes require one before an alarm may be interrupted for effects.",
+  "section": "alarms",
+  "source_url": "https://www.ontario.ca/document/safety-guidelines-live-performance-industry/fog-and-haze-effects"
+ },
+ {
+  "term": "Authority having jurisdiction (AHJ)",
+  "definition": "The official body, usually the fire department, whose approval is needed before an alarm is interrupted for effects.",
+  "section": "alarms",
+  "source_url": "https://www.ontario.ca/document/safety-guidelines-live-performance-industry/fog-and-haze-effects"
+ },
+ {
+  "term": "Isolation",
+  "definition": "Taking selected detectors out of service under an approved, recorded and time-limited arrangement; UK guidance says they should be reactivated immediately the smoke has passed.",
+  "section": "alarms",
+  "source_url": "https://assets.publishing.service.gov.uk/government/uploads/system/uploads/attachment_data/file/14890/fsra-theatre-cinema.pdf"
+ },
+ {
+  "term": "Double knock",
+  "definition": "An alarm mode in which detectors in different zones must cross-check before an alarm is confirmed.",
+  "section": "alarms",
+  "source_url": "https://www.building.co.uk/fire-detection-in-theatres/3133610.article"
+ }
+]
