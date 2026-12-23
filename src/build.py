@@ -294,7 +294,7 @@ WORDS = sum(s["words"] for s in sections) + len(re.sub(r"<[^>]+>", " ", lede_htm
 # ------------------------------------------------------------ shell
 CSS = open(os.path.join(HERE, "style.css"), encoding="utf-8").read()
 JS = open(os.path.join(HERE, "app.js"), encoding="utf-8").read()
-FONTS = [('Anton', 400, 'normal', 'anton-latin-400-normal'), ('IBM Plex Mono', 600, 'normal', 'ibm-plex-mono-latin-600-normal')]
+FONTS = [('Anton', 400, 'normal', 'anton-latin-400-normal'), ('IBM Plex Mono', 600, 'normal', 'ibm-plex-mono-latin-600-normal'), ('Source Serif 4', 400, 'normal', 'source-serif-4-latin-400-normal'), ('Source Serif 4', 400, 'italic', 'source-serif-4-latin-400-italic'), ('Source Serif 4', 600, 'normal', 'source-serif-4-latin-600-normal'), ('IBM Plex Mono', 400, 'normal', 'ibm-plex-mono-latin-400-normal')]
 FONT_CSS = "".join(f"@font-face{{font-family:'{f}';font-style:{st};font-weight:{w};font-display:swap;src:url(/fonts/{fn}.woff2) format('woff2')}}" for f, w, st, fn in FONTS)
 STAMP = datetime.date.fromisoformat(os.environ.get("FOG_UPDATED", PUBLISHED))
 UPDATED = STAMP.strftime("%B %Y")
@@ -335,7 +335,7 @@ SISTERS = [("library", "The Library", "how library music works"), ("hold", "The 
 def foot():
     sis = "".join(f'<li><a href="https://{h}.cold.fyi/">{E(n)}</a> <span>- {E(d)}</span></li>' for h, n, d in SISTERS)
     return f"""<footer class="foot"><div class="foot-in"><p class="k">More deep dives from cold.fyi</p><ul class="sis">{sis}</ul>
-<p>made with &lt;3 in boston · <a href="https://thirdpolararch.com">Third Polar Arch</a> · Independent. Not affiliated with any maker, venue, union or agency named here. General information, not medical, legal or safety advice. Follow the maker's manual, the safety data sheet and your local fire authority. General information, not legal advice.
+<p>made with &lt;3 in boston · <a href="https://thirdpolararch.com">Third Polar Arch</a> · Independent. Not affiliated with any maker, venue, union or agency named here. General information, not medical, legal or safety advice. Follow the maker's manual, the safety data sheet and your local fire authority.
 <a href="/corrections/">Corrections</a> · <a href="/sources/">All {len(nsrc)} sources</a> · <a href="/llms.txt">llms.txt</a> · <a href="mailto:hello@thirdpolararch.com?subject=fog.cold.fyi">hello@thirdpolararch.com</a></p></div></footer>
 <script>{JS}</script></body></html>
 """
