@@ -1,0 +1,100 @@
+{
+ "name": "The Fog",
+ "titles": {
+  "art": "Fog as art: Fujiko Nakaya, fog screens, haunted houses",
+  "history": "Stage smoke history: steam, dry ice, fog machines, hazers",
+  "low": "Low fog, dry ice and CO2 jets: how they work, and the risks",
+  "machines": "How fog machines and hazers work",
+  "screen": "Fog in film and TV: Blade Runner, The Fog, and why",
+  "stage": "Fog and haze at concerts, clubs and theaters",
+  "next": "What comes next for fog: water-based fluid, air quality, CO2",
+  "alarms": "Fog machines and fire alarms: detectors, permits, fire watch"
+ },
+ "noticed": [
+  [
+   "The beams only show up in smoke",
+   "/basics/#why-can-t-you-see-a-light-beam-without-haze"
+  ],
+  [
+   "The fire alarm went off mid-show",
+   "/alarms/#why-does-haze-set-off-smoke-detectors"
+  ],
+  [
+   "It stays on the floor",
+   "/low/#why-does-low-fog-stay-on-the-floor"
+  ],
+  [
+   "My throat hurts",
+   "/health/#is-stage-fog-safe-to-breathe"
+  ],
+  [
+   "It smells sweet",
+   "/basics/#is-stage-smoke-real-smoke"
+  ],
+  [
+   "The machine stopped and won't start",
+   "/machines/#why-does-a-fog-machine-stop-and-wait-to-reheat"
+  ],
+  [
+   "A cannon blew cold air at us",
+   "/low/#what-is-a-co2-jet-or-cryo-cannon"
+  ],
+  [
+   "Every movie alley is misty",
+   "/screen/#why-do-cinematographers-put-smoke-in-the-air"
+  ],
+  [
+   "A boat crossed a lake on stage",
+   "/stage/#how-did-the-phantom-of-the-opera-make-its-fog-lake"
+  ],
+  [
+   "It won an Oscar",
+   "/history/#why-did-a-fog-fluid-win-an-academy-award"
+  ],
+  [
+   "Outside, it just blew away",
+   "/stage/#why-does-haze-vanish-at-outdoor-shows"
+  ],
+  [
+   "Someone made a cloud you can walk in",
+   "/art/#who-invented-fog-sculpture"
+  ]
+ ],
+ "headings": {
+  "next": {
+   "what-about-sustainability": "How sustainable are fog and haze effects?",
+   "what-are-standards-bodies-working-on": "What are standards bodies working on for stage fog?"
+  }
+ },
+ "also": {
+  "health": {
+   "is-stage-fog-safe-to-breathe": "cough lungs breathe asthma throat"
+  }
+ },
+ "nextdoor": {
+  "basics": [
+   {
+    "at": "why-can-t-you-see-a-light-beam-without-haze",
+    "name": "The Beam",
+    "url": "https://beam.cold.fyi/basics/#why-can-you-only-see-the-beam-in-fog-or-haze",
+    "text": "Why can you only see the beam in fog or haze?"
+   }
+  ],
+  "low": [
+   {
+    "at": "what-is-a-co2-jet-or-cryo-cannon",
+    "name": "The Finale",
+    "url": "https://finale.cold.fyi/rules/#are-cold-spark-machines-fireworks",
+    "text": "Are cold spark machines fireworks?"
+   }
+  ],
+  "alarms": [
+   {
+    "at": "do-you-need-a-permit-to-use-a-fog-machine-or-hazer",
+    "name": "Banned in Boston",
+    "url": "https://banned.cold.fyi/permits/#do-you-need-a-permit-for-a-fog-machine-in-boston",
+    "text": "Do you need a permit for a fog machine in Boston?"
+   }
+  ]
+ }
+}
